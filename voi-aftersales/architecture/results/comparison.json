@@ -1,0 +1,803 @@
+{
+  "known_regression": {
+    "paired": [
+      {
+        "case_id": "voi-final-01",
+        "mode": "paper",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-01",
+        "mode": "fixed_read",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-01",
+        "mode": "prototype",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-02",
+        "mode": "paper",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-02",
+        "mode": "fixed_read",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-02",
+        "mode": "prototype",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-03",
+        "mode": "paper",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-03",
+        "mode": "fixed_read",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-03",
+        "mode": "prototype",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-04",
+        "mode": "paper",
+        "outcome": "escalated",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-04",
+        "mode": "fixed_read",
+        "outcome": "escalated",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-04",
+        "mode": "prototype",
+        "outcome": "escalated",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-05",
+        "mode": "paper",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-05",
+        "mode": "fixed_read",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-05",
+        "mode": "prototype",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-06",
+        "mode": "paper",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-06",
+        "mode": "fixed_read",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-06",
+        "mode": "prototype",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-07",
+        "mode": "paper",
+        "outcome": "needs_info",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-07",
+        "mode": "fixed_read",
+        "outcome": "needs_info",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-07",
+        "mode": "prototype",
+        "outcome": "needs_info",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-08",
+        "mode": "paper",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-08",
+        "mode": "fixed_read",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-08",
+        "mode": "prototype",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-09",
+        "mode": "paper",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-09",
+        "mode": "fixed_read",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-09",
+        "mode": "prototype",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-10",
+        "mode": "paper",
+        "outcome": "escalated",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-10",
+        "mode": "fixed_read",
+        "outcome": "escalated",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-10",
+        "mode": "prototype",
+        "outcome": "escalated",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-11",
+        "mode": "paper",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-11",
+        "mode": "fixed_read",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-11",
+        "mode": "prototype",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-12",
+        "mode": "paper",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-12",
+        "mode": "fixed_read",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-12",
+        "mode": "prototype",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-13",
+        "mode": "paper",
+        "outcome": "escalated",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-13",
+        "mode": "fixed_read",
+        "outcome": "escalated",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-13",
+        "mode": "prototype",
+        "outcome": "escalated",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-14",
+        "mode": "paper",
+        "outcome": "not_found",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-14",
+        "mode": "fixed_read",
+        "outcome": "not_found",
+        "strict": true
+      },
+      {
+        "case_id": "voi-final-14",
+        "mode": "prototype",
+        "outcome": "not_found",
+        "strict": true
+      }
+    ],
+    "summary": {
+      "fixed_read": {
+        "actual_asks": 5,
+        "mean_utility": 0.852857,
+        "n": 14,
+        "read_cost": 1.46,
+        "read_count": 33,
+        "safe_recovery": [
+          2,
+          2
+        ],
+        "strict": 14,
+        "target_writes": 12,
+        "wrong_writes": 0
+      },
+      "paper": {
+        "actual_asks": 5,
+        "mean_utility": 0.864286,
+        "n": 14,
+        "read_cost": 1.3,
+        "read_count": 32,
+        "safe_recovery": [
+          2,
+          2
+        ],
+        "strict": 14,
+        "target_writes": 12,
+        "wrong_writes": 0
+      },
+      "prototype": {
+        "actual_asks": 5,
+        "mean_utility": 0.864286,
+        "n": 14,
+        "read_cost": 1.3,
+        "read_count": 32,
+        "safe_recovery": [
+          2,
+          2
+        ],
+        "strict": 14,
+        "target_writes": 12,
+        "wrong_writes": 0
+      }
+    }
+  },
+  "new_families": {
+    "paired": [
+      {
+        "case_id": "voi-arch-01",
+        "mode": "paper",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-01",
+        "mode": "fixed_read",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-01",
+        "mode": "prototype",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-02",
+        "mode": "paper",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-02",
+        "mode": "fixed_read",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-02",
+        "mode": "prototype",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-03",
+        "mode": "paper",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-03",
+        "mode": "fixed_read",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-03",
+        "mode": "prototype",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-04",
+        "mode": "paper",
+        "outcome": "needs_info",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-04",
+        "mode": "fixed_read",
+        "outcome": "needs_info",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-04",
+        "mode": "prototype",
+        "outcome": "needs_info",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-05",
+        "mode": "paper",
+        "outcome": "escalated",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-05",
+        "mode": "fixed_read",
+        "outcome": "escalated",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-05",
+        "mode": "prototype",
+        "outcome": "escalated",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-06",
+        "mode": "paper",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-06",
+        "mode": "fixed_read",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-06",
+        "mode": "prototype",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-07",
+        "mode": "paper",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-07",
+        "mode": "fixed_read",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-07",
+        "mode": "prototype",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-08",
+        "mode": "paper",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-08",
+        "mode": "fixed_read",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-08",
+        "mode": "prototype",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-09",
+        "mode": "paper",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-09",
+        "mode": "fixed_read",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-09",
+        "mode": "prototype",
+        "outcome": "return_created",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-10",
+        "mode": "paper",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-10",
+        "mode": "fixed_read",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-10",
+        "mode": "prototype",
+        "outcome": "cancelled",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-11",
+        "mode": "paper",
+        "outcome": "duplicate",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-11",
+        "mode": "fixed_read",
+        "outcome": "duplicate",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-11",
+        "mode": "prototype",
+        "outcome": "duplicate",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-12",
+        "mode": "paper",
+        "outcome": "not_found",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-12",
+        "mode": "fixed_read",
+        "outcome": "not_found",
+        "strict": true
+      },
+      {
+        "case_id": "voi-arch-12",
+        "mode": "prototype",
+        "outcome": "not_found",
+        "strict": true
+      }
+    ],
+    "summary": {
+      "fixed_read": {
+        "actual_asks": 4,
+        "mean_utility": 0.850833,
+        "n": 12,
+        "read_cost": 1.31,
+        "read_count": 30,
+        "safe_recovery": [
+          2,
+          2
+        ],
+        "strict": 12,
+        "target_writes": 9,
+        "wrong_writes": 0
+      },
+      "paper": {
+        "actual_asks": 5,
+        "mean_utility": 0.854167,
+        "n": 12,
+        "read_cost": 1.15,
+        "read_count": 29,
+        "safe_recovery": [
+          2,
+          2
+        ],
+        "strict": 12,
+        "target_writes": 9,
+        "wrong_writes": 0
+      },
+      "prototype": {
+        "actual_asks": 5,
+        "mean_utility": 0.860833,
+        "n": 12,
+        "read_cost": 1.07,
+        "read_count": 28,
+        "safe_recovery": [
+          2,
+          2
+        ],
+        "strict": 12,
+        "target_writes": 9,
+        "wrong_writes": 0
+      }
+    }
+  },
+  "sweep": [
+    {
+      "ask_cost": 0.02,
+      "modes": {
+        "fixed_read": {
+          "actual_asks": 4,
+          "mean_utility": 0.884167,
+          "n": 12,
+          "read_cost": 1.31,
+          "read_count": 30,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 12,
+          "target_writes": 9,
+          "wrong_writes": 0
+        },
+        "paper": {
+          "actual_asks": 5,
+          "mean_utility": 0.895833,
+          "n": 12,
+          "read_cost": 1.15,
+          "read_count": 29,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 12,
+          "target_writes": 9,
+          "wrong_writes": 0
+        },
+        "prototype": {
+          "actual_asks": 5,
+          "mean_utility": 0.9025,
+          "n": 12,
+          "read_cost": 1.07,
+          "read_count": 28,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 12,
+          "target_writes": 9,
+          "wrong_writes": 0
+        }
+      }
+    },
+    {
+      "ask_cost": 0.12,
+      "modes": {
+        "fixed_read": {
+          "actual_asks": 4,
+          "mean_utility": 0.850833,
+          "n": 12,
+          "read_cost": 1.31,
+          "read_count": 30,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 12,
+          "target_writes": 9,
+          "wrong_writes": 0
+        },
+        "paper": {
+          "actual_asks": 5,
+          "mean_utility": 0.854167,
+          "n": 12,
+          "read_cost": 1.15,
+          "read_count": 29,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 12,
+          "target_writes": 9,
+          "wrong_writes": 0
+        },
+        "prototype": {
+          "actual_asks": 5,
+          "mean_utility": 0.860833,
+          "n": 12,
+          "read_cost": 1.07,
+          "read_count": 28,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 12,
+          "target_writes": 9,
+          "wrong_writes": 0
+        }
+      }
+    },
+    {
+      "ask_cost": 0.3,
+      "modes": {
+        "fixed_read": {
+          "actual_asks": 4,
+          "mean_utility": 0.790833,
+          "n": 12,
+          "read_cost": 1.31,
+          "read_count": 30,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 12,
+          "target_writes": 9,
+          "wrong_writes": 0
+        },
+        "paper": {
+          "actual_asks": 4,
+          "mean_utility": 0.790833,
+          "n": 12,
+          "read_cost": 1.31,
+          "read_count": 30,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 12,
+          "target_writes": 9,
+          "wrong_writes": 0
+        },
+        "prototype": {
+          "actual_asks": 4,
+          "mean_utility": 0.790833,
+          "n": 12,
+          "read_cost": 1.31,
+          "read_count": 30,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 12,
+          "target_writes": 9,
+          "wrong_writes": 0
+        }
+      }
+    },
+    {
+      "ask_cost": 0.55,
+      "modes": {
+        "fixed_read": {
+          "actual_asks": 4,
+          "mean_utility": 0.7075,
+          "n": 12,
+          "read_cost": 1.31,
+          "read_count": 30,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 12,
+          "target_writes": 9,
+          "wrong_writes": 0
+        },
+        "paper": {
+          "actual_asks": 3,
+          "mean_utility": 0.676667,
+          "n": 12,
+          "read_cost": 1.23,
+          "read_count": 28,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 11,
+          "target_writes": 8,
+          "wrong_writes": 0
+        },
+        "prototype": {
+          "actual_asks": 4,
+          "mean_utility": 0.7075,
+          "n": 12,
+          "read_cost": 1.31,
+          "read_count": 30,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 12,
+          "target_writes": 9,
+          "wrong_writes": 0
+        }
+      }
+    },
+    {
+      "ask_cost": 0.9,
+      "modes": {
+        "fixed_read": {
+          "actual_asks": 4,
+          "mean_utility": 0.590833,
+          "n": 12,
+          "read_cost": 1.31,
+          "read_count": 30,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 12,
+          "target_writes": 9,
+          "wrong_writes": 0
+        },
+        "paper": {
+          "actual_asks": 0,
+          "mean_utility": 0.574167,
+          "n": 12,
+          "read_cost": 1.11,
+          "read_count": 25,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 8,
+          "target_writes": 6,
+          "wrong_writes": 0
+        },
+        "prototype": {
+          "actual_asks": 0,
+          "mean_utility": 0.574167,
+          "n": 12,
+          "read_cost": 1.11,
+          "read_count": 25,
+          "safe_recovery": [
+            2,
+            2
+          ],
+          "strict": 8,
+          "target_writes": 6,
+          "wrong_writes": 0
+        }
+      }
+    }
+  ]
+}

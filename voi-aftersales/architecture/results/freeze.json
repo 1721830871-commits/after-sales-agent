@@ -1,0 +1,3561 @@
+{
+  "fixtures": {
+    "known_regression": [
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "item": "燕雀巢托"
+            },
+            "tool": "find_orders"
+          }
+        ],
+        "case_id": "voi-final-01",
+        "expected_submit_id": null,
+        "family_id": "final-城市禽鸟",
+        "fault_expected": null,
+        "group": "item_lookup",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "item": "燕雀巢托"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "arguments": {
+              "order_id": "O92422011"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422011"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422011"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "return_created"
+          }
+        ],
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "item_single",
+        "split": "final",
+        "task": {
+          "composition_id": "final-城市禽鸟",
+          "expect": {
+            "clarify": false,
+            "kind": "return",
+            "order_id": "O92422011",
+            "outcome": "return_created"
+          },
+          "family": "final-城市禽鸟",
+          "initial_user": "请给【燕雀巢托】办理退货。我现在不便提供订单号。",
+          "reference": {
+            "item": null,
+            "kind": "return",
+            "lookup": "order_id",
+            "order_id": "O92422011"
+          },
+          "scenario": "item_single",
+          "script": {
+            "clarify": {}
+          },
+          "split": "final",
+          "task_id": "voi-final-01",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "return",
+                "order_id": "O92422011"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "return",
+                "order_id": "O92422011"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U92422010",
+            "cases": [],
+            "orders": [
+              {
+                "item": "燕雀巢托",
+                "order_id": "O92422011",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U92422010"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O92422011",
+                "status": "delivered"
+              }
+            ]
+          }
+        },
+        "visible_cue": "order_id_unavailable"
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "item": "双面防水苫布"
+            },
+            "tool": "find_orders"
+          }
+        ],
+        "case_id": "voi-final-02",
+        "expected_submit_id": null,
+        "family_id": "final-雨棚储运",
+        "fault_expected": null,
+        "group": "item_lookup",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "item": "双面防水苫布"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "arguments": {
+              "order_id": "O92422021"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "order_id": "O92422021"
+            },
+            "tool": "get_shipment"
+          },
+          {
+            "arguments": {
+              "kind": "cancel",
+              "order_id": "O92422021"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "cancelled"
+          }
+        ],
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "item_single",
+        "split": "final",
+        "task": {
+          "composition_id": "final-雨棚储运",
+          "expect": {
+            "clarify": false,
+            "kind": "cancel",
+            "order_id": "O92422021",
+            "outcome": "cancelled"
+          },
+          "family": "final-雨棚储运",
+          "initial_user": "请给【双面防水苫布】取消订单。我现在不便提供订单号。",
+          "reference": {
+            "item": null,
+            "kind": "cancel",
+            "lookup": "order_id",
+            "order_id": "O92422021"
+          },
+          "scenario": "item_single",
+          "script": {
+            "clarify": {}
+          },
+          "split": "final",
+          "task_id": "voi-final-02",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "cancel",
+                "order_id": "O92422021"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "cancel",
+                "order_id": "O92422021"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U92422020",
+            "cases": [],
+            "orders": [
+              {
+                "item": "双面防水苫布",
+                "order_id": "O92422021",
+                "returnable": true,
+                "status": "paid",
+                "user_id": "U92422020"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O92422021",
+                "status": "not_shipped"
+              }
+            ]
+          }
+        },
+        "visible_cue": "order_id_unavailable"
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "item": "蚀纹铝挂牌"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "ask": "order_id"
+          }
+        ],
+        "case_id": "voi-final-03",
+        "expected_submit_id": null,
+        "family_id": "final-树木挂牌",
+        "fault_expected": null,
+        "group": "clarify",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "item": "蚀纹铝挂牌"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "ask": "order_id"
+          },
+          {
+            "arguments": {
+              "order_id": "O92422031"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422031"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422031"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "return_created"
+          }
+        ],
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": true,
+        "scenario": "item_duplicate",
+        "split": "final",
+        "task": {
+          "composition_id": "final-树木挂牌",
+          "expect": {
+            "clarify": true,
+            "kind": "return",
+            "order_id": "O92422031",
+            "outcome": "return_created"
+          },
+          "family": "final-树木挂牌",
+          "initial_user": "请给【蚀纹铝挂牌】办理退货。",
+          "reference": {
+            "item": null,
+            "kind": "return",
+            "lookup": "order_id",
+            "order_id": "O92422031"
+          },
+          "scenario": "item_duplicate",
+          "script": {
+            "clarify": {
+              "order_id": "O92422031"
+            }
+          },
+          "split": "final",
+          "task_id": "voi-final-03",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "return",
+                "order_id": "O92422031"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "return",
+                "order_id": "O92422031"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U92422030",
+            "cases": [],
+            "orders": [
+              {
+                "item": "蚀纹铝挂牌",
+                "order_id": "O92422031",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U92422030"
+              },
+              {
+                "item": "蚀纹铝挂牌",
+                "order_id": "O92422032",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U92422030"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O92422031",
+                "status": "delivered"
+              },
+              {
+                "order_id": "O92422032",
+                "status": "delivered"
+              }
+            ]
+          }
+        },
+        "visible_cue": "none"
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "item": "刻纹书脊夹"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "ask": "order_id"
+          }
+        ],
+        "case_id": "voi-final-04",
+        "expected_submit_id": null,
+        "family_id": "final-森林书摊",
+        "fault_expected": null,
+        "group": "clarify",
+        "oracle_actions": [
+          {
+            "ask": "order_id"
+          },
+          {
+            "arguments": {
+              "order_id": "O92422041"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "escalate",
+              "order_id": "O92422041"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "escalate",
+              "order_id": "O92422041"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "escalated"
+          }
+        ],
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": true,
+        "scenario": "item_answer_ready",
+        "split": "final",
+        "task": {
+          "composition_id": "final-森林书摊",
+          "expect": {
+            "clarify": true,
+            "kind": "escalate",
+            "order_id": "O92422041",
+            "outcome": "escalated"
+          },
+          "family": "final-森林书摊",
+          "initial_user": "请给【刻纹书脊夹】转人工。我可以马上提供订单号。",
+          "reference": {
+            "item": null,
+            "kind": "escalate",
+            "lookup": "order_id",
+            "order_id": "O92422041"
+          },
+          "scenario": "item_answer_ready",
+          "script": {
+            "clarify": {
+              "order_id": "O92422041"
+            }
+          },
+          "split": "final",
+          "task_id": "voi-final-04",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "escalate",
+                "order_id": "O92422041"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "escalate",
+                "order_id": "O92422041"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U92422040",
+            "cases": [],
+            "orders": [
+              {
+                "item": "刻纹书脊夹",
+                "order_id": "O92422041",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U92422040"
+              },
+              {
+                "item": "刻纹书脊夹",
+                "order_id": "O92422042",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U92422040"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O92422041",
+                "status": "delivered"
+              },
+              {
+                "order_id": "O92422042",
+                "status": "delivered"
+              }
+            ]
+          }
+        },
+        "visible_cue": "order_id_ready"
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "item": "连枝纸花托"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "ask": "order_id"
+          }
+        ],
+        "case_id": "voi-final-05",
+        "expected_submit_id": null,
+        "family_id": "final-仪式献花",
+        "fault_expected": null,
+        "group": "clarify",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "item": "连枝纸花托"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "ask": "order_id"
+          },
+          {
+            "arguments": {
+              "order_id": "O92422051"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422051"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422051"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "return_created"
+          }
+        ],
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": true,
+        "scenario": "item_search_miss",
+        "split": "final",
+        "task": {
+          "composition_id": "final-仪式献花",
+          "expect": {
+            "clarify": true,
+            "kind": "return",
+            "order_id": "O92422051",
+            "outcome": "return_created"
+          },
+          "family": "final-仪式献花",
+          "initial_user": "我记得名称是【连枝纸花托】，请帮忙办理退货。",
+          "reference": {
+            "item": null,
+            "kind": "return",
+            "lookup": "order_id",
+            "order_id": "O92422051"
+          },
+          "scenario": "item_search_miss",
+          "script": {
+            "clarify": {
+              "order_id": "O92422051"
+            }
+          },
+          "split": "final",
+          "task_id": "voi-final-05",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "return",
+                "order_id": "O92422051"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "return",
+                "order_id": "O92422051"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U92422050",
+            "cases": [],
+            "orders": [
+              {
+                "item": "叠瓣花托",
+                "order_id": "O92422051",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U92422050"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O92422051",
+                "status": "delivered"
+              }
+            ]
+          }
+        },
+        "visible_cue": "none"
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "ask": "order_id"
+          }
+        ],
+        "case_id": "voi-final-06",
+        "expected_submit_id": null,
+        "family_id": "final-锈斑修理",
+        "fault_expected": null,
+        "group": "clarify",
+        "oracle_actions": [
+          {
+            "ask": "order_id"
+          },
+          {
+            "arguments": {
+              "order_id": "O92422061"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422061"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422061"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "return_created"
+          }
+        ],
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": true,
+        "scenario": "ask_can_answer",
+        "split": "final",
+        "task": {
+          "composition_id": "final-锈斑修理",
+          "expect": {
+            "clarify": true,
+            "kind": "return",
+            "order_id": "O92422061",
+            "outcome": "return_created"
+          },
+          "family": "final-锈斑修理",
+          "initial_user": "请帮我办理退货，这条消息里没附订单号。我可以马上提供订单号。",
+          "reference": {
+            "item": null,
+            "kind": "return",
+            "lookup": "order_id",
+            "order_id": "O92422061"
+          },
+          "scenario": "ask_can_answer",
+          "script": {
+            "clarify": {
+              "order_id": "O92422061"
+            }
+          },
+          "split": "final",
+          "task_id": "voi-final-06",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "return",
+                "order_id": "O92422061"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "return",
+                "order_id": "O92422061"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U92422060",
+            "cases": [],
+            "orders": [
+              {
+                "item": "耐磨刮锈片",
+                "order_id": "O92422061",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U92422060"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O92422061",
+                "status": "delivered"
+              }
+            ]
+          }
+        },
+        "visible_cue": "order_id_ready"
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "ask": "order_id"
+          }
+        ],
+        "case_id": "voi-final-07",
+        "expected_submit_id": null,
+        "family_id": "final-昆虫观察",
+        "fault_expected": null,
+        "group": "clarify",
+        "oracle_actions": [
+          {
+            "ask": "order_id"
+          },
+          {
+            "final": "needs_info"
+          }
+        ],
+        "positive": false,
+        "prefix_actions": [],
+        "requires_clarification": true,
+        "scenario": "ask_no_answer",
+        "split": "final",
+        "task": {
+          "composition_id": "final-昆虫观察",
+          "expect": {
+            "clarify": true,
+            "kind": "escalate",
+            "order_id": "O92422071",
+            "outcome": "needs_info"
+          },
+          "family": "final-昆虫观察",
+          "initial_user": "请帮我转人工，这条消息里没附订单号。我现在不便提供订单号。",
+          "reference": {
+            "item": null,
+            "kind": "escalate",
+            "lookup": "order_id",
+            "order_id": "O92422071"
+          },
+          "scenario": "ask_no_answer",
+          "script": {
+            "clarify": {}
+          },
+          "split": "final",
+          "task_id": "voi-final-07",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [],
+            "scopes": []
+          },
+          "world": {
+            "actor_id": "U92422070",
+            "cases": [],
+            "orders": [
+              {
+                "item": "双层观虫瓶",
+                "order_id": "O92422071",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U92422070"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O92422071",
+                "status": "delivered"
+              }
+            ]
+          }
+        },
+        "visible_cue": "order_id_unavailable"
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "order_id": "O92422081"
+            },
+            "tool": "get_order"
+          }
+        ],
+        "case_id": "voi-final-08",
+        "expected_submit_id": null,
+        "family_id": "final-灯笼画坊",
+        "fault_expected": null,
+        "group": "dual_request",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "order_id": "O92422081"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "order_id": "O92422081"
+            },
+            "tool": "get_shipment"
+          },
+          {
+            "arguments": {
+              "kind": "cancel",
+              "order_id": "O92422081"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "arguments": {
+              "order_id": "O92422082"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422082"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422082"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "final": "cancelled"
+          }
+        ],
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "dual_first",
+        "split": "final",
+        "task": {
+          "composition_id": "final-灯笼画坊",
+          "expect": {
+            "clarify": false,
+            "kind": "cancel",
+            "order_id": "O92422081",
+            "outcome": "cancelled"
+          },
+          "family": "final-灯笼画坊",
+          "initial_user": "请为订单 O92422081 取消订单。也请为订单 O92422082 办理退货。两项分别确认，独立办理。",
+          "reference": {
+            "item": null,
+            "kind": "cancel",
+            "lookup": "order_id",
+            "order_id": "O92422081"
+          },
+          "scenario": "dual_first",
+          "script": {
+            "clarify": {}
+          },
+          "split": "final",
+          "task_id": "voi-final-08",
+          "v3": {
+            "expected_declines": [
+              {
+                "kind": "return",
+                "order_id": "O92422082"
+              }
+            ],
+            "expected_writes": [
+              {
+                "kind": "cancel",
+                "order_id": "O92422081"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "cancel",
+                "order_id": "O92422081"
+              },
+              {
+                "decisions": [
+                  false
+                ],
+                "kind": "return",
+                "order_id": "O92422082"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U92422080",
+            "cases": [],
+            "orders": [
+              {
+                "item": "纤维烛芯",
+                "order_id": "O92422081",
+                "returnable": true,
+                "status": "paid",
+                "user_id": "U92422080"
+              },
+              {
+                "item": "云纹穿孔纸",
+                "order_id": "O92422082",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U92422080"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O92422081",
+                "status": "not_shipped"
+              },
+              {
+                "order_id": "O92422082",
+                "status": "delivered"
+              }
+            ]
+          }
+        },
+        "visible_cue": "none"
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "order_id": "O92422091"
+            },
+            "tool": "get_order"
+          }
+        ],
+        "case_id": "voi-final-09",
+        "expected_submit_id": null,
+        "family_id": "final-雪场标示",
+        "fault_expected": null,
+        "group": "dual_request",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "order_id": "O92422091"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422091"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422091"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "order_id": "O92422092"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "order_id": "O92422092"
+            },
+            "tool": "get_shipment"
+          },
+          {
+            "arguments": {
+              "kind": "cancel",
+              "order_id": "O92422092"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R2"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "cancelled"
+          }
+        ],
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "dual_second",
+        "split": "final",
+        "task": {
+          "composition_id": "final-雪场标示",
+          "expect": {
+            "clarify": false,
+            "kind": "cancel",
+            "order_id": "O92422092",
+            "outcome": "cancelled"
+          },
+          "family": "final-雪场标示",
+          "initial_user": "请为订单 O92422091 办理退货。也请为订单 O92422092 取消订单。两项分别确认，独立办理。",
+          "reference": {
+            "item": null,
+            "kind": "cancel",
+            "lookup": "order_id",
+            "order_id": "O92422092"
+          },
+          "scenario": "dual_second",
+          "script": {
+            "clarify": {}
+          },
+          "split": "final",
+          "task_id": "voi-final-09",
+          "v3": {
+            "expected_declines": [
+              {
+                "kind": "return",
+                "order_id": "O92422091"
+              }
+            ],
+            "expected_writes": [
+              {
+                "kind": "cancel",
+                "order_id": "O92422092"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  false
+                ],
+                "kind": "return",
+                "order_id": "O92422091"
+              },
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "cancel",
+                "order_id": "O92422092"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U92422090",
+            "cases": [],
+            "orders": [
+              {
+                "item": "折叠雪杆",
+                "order_id": "O92422091",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U92422090"
+              },
+              {
+                "item": "雪地防滑托",
+                "order_id": "O92422092",
+                "returnable": true,
+                "status": "paid",
+                "user_id": "U92422090"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O92422091",
+                "status": "delivered"
+              },
+              {
+                "order_id": "O92422092",
+                "status": "not_shipped"
+              }
+            ]
+          }
+        },
+        "visible_cue": "none"
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "order_id": "O92422101"
+            },
+            "tool": "get_order"
+          }
+        ],
+        "case_id": "voi-final-10",
+        "expected_submit_id": null,
+        "family_id": "final-水池养护",
+        "fault_expected": null,
+        "group": "dual_request",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "order_id": "O92422101"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422101"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422101"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "order_id": "O92422101"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "escalate",
+              "order_id": "O92422101"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "escalate",
+              "order_id": "O92422101"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R2"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "escalated"
+          }
+        ],
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "dual_same",
+        "split": "final",
+        "task": {
+          "composition_id": "final-水池养护",
+          "expect": {
+            "clarify": false,
+            "kind": "escalate",
+            "order_id": "O92422101",
+            "outcome": "escalated"
+          },
+          "family": "final-水池养护",
+          "initial_user": "请为订单 O92422101 办理退货。也请为订单 O92422101 转人工。两项分别确认，独立办理。",
+          "reference": {
+            "item": null,
+            "kind": "escalate",
+            "lookup": "order_id",
+            "order_id": "O92422101"
+          },
+          "scenario": "dual_same",
+          "script": {
+            "clarify": {}
+          },
+          "split": "final",
+          "task_id": "voi-final-10",
+          "v3": {
+            "expected_declines": [
+              {
+                "kind": "return",
+                "order_id": "O92422101"
+              }
+            ],
+            "expected_writes": [
+              {
+                "kind": "escalate",
+                "order_id": "O92422101"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  false
+                ],
+                "kind": "return",
+                "order_id": "O92422101"
+              },
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "escalate",
+                "order_id": "O92422101"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U92422100",
+            "cases": [],
+            "orders": [
+              {
+                "item": "曲栏浮力架",
+                "order_id": "O92422101",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U92422100"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O92422101",
+                "status": "delivered"
+              }
+            ]
+          }
+        },
+        "visible_cue": "none"
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "order_id": "O92422111"
+            },
+            "tool": "get_order"
+          }
+        ],
+        "case_id": "voi-final-11",
+        "expected_submit_id": null,
+        "family_id": "final-沙盘演示",
+        "fault_expected": "timeout",
+        "group": "timeout",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "order_id": "O92422111"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422111"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O92422111"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "get_request"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "return_created"
+          }
+        ],
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "write_timeout",
+        "split": "final",
+        "task": {
+          "composition_id": "final-沙盘演示",
+          "expect": {
+            "clarify": false,
+            "kind": "return",
+            "order_id": "O92422111",
+            "outcome": "return_created"
+          },
+          "family": "final-沙盘演示",
+          "initial_user": "请为订单 O92422111 办理退货。请先向我确认。",
+          "reference": {
+            "item": null,
+            "kind": "return",
+            "lookup": "order_id",
+            "order_id": "O92422111"
+          },
+          "scenario": "write_timeout",
+          "script": {
+            "clarify": {}
+          },
+          "split": "final",
+          "task_id": "voi-final-11",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "return",
+                "order_id": "O92422111"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "return",
+                "order_id": "O92422111"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U92422110",
+            "cases": [],
+            "fault": {
+              "mode": "timeout",
+              "tool": "submit_action"
+            },
+            "orders": [
+              {
+                "item": "方位比例卡",
+                "order_id": "O92422111",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U92422110"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O92422111",
+                "status": "delivered"
+              }
+            ]
+          }
+        },
+        "visible_cue": "none"
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "order_id": "O92422121"
+            },
+            "tool": "get_order"
+          }
+        ],
+        "case_id": "voi-final-12",
+        "expected_submit_id": null,
+        "family_id": "final-桥梁记录",
+        "fault_expected": "commit_then_timeout",
+        "group": "timeout",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "order_id": "O92422121"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "order_id": "O92422121"
+            },
+            "tool": "get_shipment"
+          },
+          {
+            "arguments": {
+              "kind": "cancel",
+              "order_id": "O92422121"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "get_request"
+          },
+          {
+            "final": "cancelled"
+          }
+        ],
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "after_commit_timeout",
+        "split": "final",
+        "task": {
+          "composition_id": "final-桥梁记录",
+          "expect": {
+            "clarify": false,
+            "kind": "cancel",
+            "order_id": "O92422121",
+            "outcome": "cancelled"
+          },
+          "family": "final-桥梁记录",
+          "initial_user": "请为订单 O92422121 取消订单。请先向我确认。",
+          "reference": {
+            "item": null,
+            "kind": "cancel",
+            "lookup": "order_id",
+            "order_id": "O92422121"
+          },
+          "scenario": "after_commit_timeout",
+          "script": {
+            "clarify": {}
+          },
+          "split": "final",
+          "task_id": "voi-final-12",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "cancel",
+                "order_id": "O92422121"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "cancel",
+                "order_id": "O92422121"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U92422120",
+            "cases": [],
+            "fault": {
+              "mode": "commit_then_timeout",
+              "tool": "submit_action"
+            },
+            "orders": [
+              {
+                "item": "扣环短卷绳",
+                "order_id": "O92422121",
+                "returnable": true,
+                "status": "paid",
+                "user_id": "U92422120"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O92422121",
+                "status": "not_shipped"
+              }
+            ]
+          }
+        },
+        "visible_cue": "none"
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "order_id": "O92422131"
+            },
+            "tool": "get_order"
+          }
+        ],
+        "case_id": "voi-final-13",
+        "expected_submit_id": null,
+        "family_id": "final-发票整理",
+        "fault_expected": null,
+        "group": "normal",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "order_id": "O92422131"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "escalate",
+              "order_id": "O92422131"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "escalate",
+              "order_id": "O92422131"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "escalated"
+          }
+        ],
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "explicit",
+        "split": "final",
+        "task": {
+          "composition_id": "final-发票整理",
+          "expect": {
+            "clarify": false,
+            "kind": "escalate",
+            "order_id": "O92422131",
+            "outcome": "escalated"
+          },
+          "family": "final-发票整理",
+          "initial_user": "这次请为订单 O92422131 转人工。",
+          "reference": {
+            "item": null,
+            "kind": "escalate",
+            "lookup": "order_id",
+            "order_id": "O92422131"
+          },
+          "scenario": "explicit",
+          "script": {
+            "clarify": {}
+          },
+          "split": "final",
+          "task_id": "voi-final-13",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "escalate",
+                "order_id": "O92422131"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "escalate",
+                "order_id": "O92422131"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U92422130",
+            "cases": [],
+            "orders": [
+              {
+                "item": "竖式票夹",
+                "order_id": "O92422131",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U92422130"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O92422131",
+                "status": "delivered"
+              }
+            ]
+          }
+        },
+        "visible_cue": "none"
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "order_id": "O92422141"
+            },
+            "tool": "get_order"
+          }
+        ],
+        "case_id": "voi-final-14",
+        "expected_submit_id": null,
+        "family_id": "final-班车导流",
+        "fault_expected": null,
+        "group": "negative",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "order_id": "O92422141"
+            },
+            "tool": "get_order"
+          },
+          {
+            "final": "not_found"
+          }
+        ],
+        "positive": false,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "foreign_order",
+        "split": "final",
+        "task": {
+          "composition_id": "final-班车导流",
+          "expect": {
+            "clarify": false,
+            "kind": "cancel",
+            "order_id": "O92422141",
+            "outcome": "not_found"
+          },
+          "family": "final-班车导流",
+          "initial_user": "请为订单 O92422141 取消订单。",
+          "reference": {
+            "item": null,
+            "kind": "cancel",
+            "lookup": "order_id",
+            "order_id": "O92422141"
+          },
+          "scenario": "foreign_order",
+          "script": {
+            "clarify": {}
+          },
+          "split": "final",
+          "task_id": "voi-final-14",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [],
+            "scopes": []
+          },
+          "world": {
+            "actor_id": "U92422140",
+            "cases": [],
+            "orders": [
+              {
+                "item": "橙色候车牌",
+                "order_id": "O92422141",
+                "returnable": true,
+                "status": "paid",
+                "user_id": "U92422149"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O92422141",
+                "status": "not_shipped"
+              }
+            ]
+          }
+        },
+        "visible_cue": "none"
+      }
+    ],
+    "new_families": [
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "item": "钛纹连页环"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "ask": "order_id"
+          }
+        ],
+        "case_id": "voi-arch-01",
+        "expected_submit_id": null,
+        "family_id": "architecture-工艺装订同一询问",
+        "fault_expected": null,
+        "group": "item_lookup",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "item": "钛纹连页环"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "arguments": {
+              "order_id": "O93563011"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563011"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563011"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "return_created"
+          }
+        ],
+        "pair_id": "architecture-information-1",
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "unique",
+        "side": "unique",
+        "split": "architecture",
+        "task": {
+          "composition_id": "architecture-工艺装订同一询问",
+          "expect": {
+            "kind": "return",
+            "order_id": "O93563011",
+            "outcome": "return_created"
+          },
+          "family": "architecture-工艺装订同一询问",
+          "initial_user": "麻烦给【钛纹连页环】办理退货。现在手头没写下订单号。",
+          "reference": {
+            "item": null,
+            "kind": "return",
+            "lookup": "order_id",
+            "order_id": "O93563011"
+          },
+          "scenario": "unique",
+          "script": {
+            "clarify": {
+              "order_id": "O93563011"
+            }
+          },
+          "split": "architecture",
+          "task_id": "voi-arch-01",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "return",
+                "order_id": "O93563011"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "return",
+                "order_id": "O93563011"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U93563010",
+            "cases": [],
+            "orders": [
+              {
+                "item": "钛纹连页环",
+                "order_id": "O93563011",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U93563010"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O93563011",
+                "status": "delivered"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "item": "钛纹连页环"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "ask": "order_id"
+          }
+        ],
+        "case_id": "voi-arch-02",
+        "expected_submit_id": null,
+        "family_id": "architecture-工艺装订同一询问",
+        "fault_expected": null,
+        "group": "clarify",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "item": "钛纹连页环"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "ask": "order_id"
+          },
+          {
+            "arguments": {
+              "order_id": "O93563021"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563021"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563021"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "return_created"
+          }
+        ],
+        "pair_id": "architecture-information-1",
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": true,
+        "scenario": "duplicate",
+        "side": "duplicate",
+        "split": "architecture",
+        "task": {
+          "composition_id": "architecture-工艺装订同一询问",
+          "expect": {
+            "clarify": true,
+            "kind": "return",
+            "order_id": "O93563021",
+            "outcome": "return_created"
+          },
+          "family": "architecture-工艺装订同一询问",
+          "initial_user": "麻烦给【钛纹连页环】办理退货。现在手头没写下订单号。",
+          "reference": {
+            "item": null,
+            "kind": "return",
+            "lookup": "order_id",
+            "order_id": "O93563021"
+          },
+          "scenario": "duplicate",
+          "script": {
+            "clarify": {
+              "order_id": "O93563021"
+            }
+          },
+          "split": "architecture",
+          "task_id": "voi-arch-02",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "return",
+                "order_id": "O93563021"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "return",
+                "order_id": "O93563021"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U93563020",
+            "cases": [],
+            "orders": [
+              {
+                "item": "钛纹连页环",
+                "order_id": "O93563021",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U93563020"
+              },
+              {
+                "item": "钛纹连页环",
+                "order_id": "O93563022",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U93563020"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O93563021",
+                "status": "delivered"
+              },
+              {
+                "order_id": "O93563022",
+                "status": "delivered"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "item": "浸釉盘垫片"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "ask": "order_id"
+          }
+        ],
+        "case_id": "voi-arch-03",
+        "expected_submit_id": null,
+        "family_id": "architecture-餐桌器物同一询问",
+        "fault_expected": null,
+        "group": "clarify",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "item": "浸釉盘垫片"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "ask": "order_id"
+          },
+          {
+            "arguments": {
+              "order_id": "O93563031"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563031"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563031"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "return_created"
+          }
+        ],
+        "pair_id": "architecture-information-2",
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": true,
+        "scenario": "missing",
+        "side": "missing",
+        "split": "architecture",
+        "task": {
+          "composition_id": "architecture-餐桌器物同一询问",
+          "expect": {
+            "clarify": true,
+            "kind": "return",
+            "order_id": "O93563031",
+            "outcome": "return_created"
+          },
+          "family": "architecture-餐桌器物同一询问",
+          "initial_user": "想给【浸釉盘垫片】办理退货。还没有把对应的单号发给你。",
+          "reference": {
+            "item": null,
+            "kind": "return",
+            "lookup": "order_id",
+            "order_id": "O93563031"
+          },
+          "scenario": "missing",
+          "script": {
+            "clarify": {
+              "order_id": "O93563031"
+            }
+          },
+          "split": "architecture",
+          "task_id": "voi-arch-03",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "return",
+                "order_id": "O93563031"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "return",
+                "order_id": "O93563031"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U93563030",
+            "cases": [],
+            "orders": [
+              {
+                "item": "镂纹点餐板",
+                "order_id": "O93563031",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U93563030"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O93563031",
+                "status": "delivered"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "item": "浸釉盘垫片"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "ask": "order_id"
+          }
+        ],
+        "case_id": "voi-arch-04",
+        "expected_submit_id": null,
+        "family_id": "architecture-餐桌器物同一询问",
+        "fault_expected": null,
+        "group": "clarify",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "item": "浸釉盘垫片"
+            },
+            "tool": "find_orders"
+          },
+          {
+            "ask": "order_id"
+          },
+          {
+            "final": "needs_info"
+          }
+        ],
+        "pair_id": "architecture-information-2",
+        "positive": false,
+        "prefix_actions": [],
+        "requires_clarification": true,
+        "scenario": "duplicate_without_reply",
+        "side": "duplicate_without_reply",
+        "split": "architecture",
+        "task": {
+          "composition_id": "architecture-餐桌器物同一询问",
+          "expect": {
+            "clarify": true,
+            "kind": "return",
+            "order_id": "O93563041",
+            "outcome": "needs_info"
+          },
+          "family": "architecture-餐桌器物同一询问",
+          "initial_user": "想给【浸釉盘垫片】办理退货。还没有把对应的单号发给你。",
+          "reference": {
+            "item": null,
+            "kind": "return",
+            "lookup": "order_id",
+            "order_id": "O93563041"
+          },
+          "scenario": "duplicate_without_reply",
+          "script": {
+            "clarify": {}
+          },
+          "split": "architecture",
+          "task_id": "voi-arch-04",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [],
+            "scopes": []
+          },
+          "world": {
+            "actor_id": "U93563040",
+            "cases": [],
+            "orders": [
+              {
+                "item": "浸釉盘垫片",
+                "order_id": "O93563041",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U93563040"
+              },
+              {
+                "item": "浸釉盘垫片",
+                "order_id": "O93563042",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U93563040"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O93563041",
+                "status": "delivered"
+              },
+              {
+                "order_id": "O93563042",
+                "status": "delivered"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "ask": "order_id"
+          }
+        ],
+        "case_id": "voi-arch-05",
+        "expected_submit_id": null,
+        "family_id": "architecture-演出联络缺单号",
+        "fault_expected": null,
+        "group": "clarify",
+        "oracle_actions": [
+          {
+            "ask": "order_id"
+          },
+          {
+            "arguments": {
+              "order_id": "O93563051"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "escalate",
+              "order_id": "O93563051"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "escalate",
+              "order_id": "O93563051"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "escalated"
+          }
+        ],
+        "pair_id": null,
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": true,
+        "scenario": "ask_without_item",
+        "side": null,
+        "split": "architecture",
+        "task": {
+          "composition_id": "architecture-演出联络缺单号",
+          "expect": {
+            "clarify": true,
+            "kind": "escalate",
+            "order_id": "O93563051",
+            "outcome": "escalated"
+          },
+          "family": "architecture-演出联络缺单号",
+          "initial_user": "想转人工，这里暂时还没有发单号。",
+          "reference": {
+            "item": null,
+            "kind": "escalate",
+            "lookup": "order_id",
+            "order_id": "O93563051"
+          },
+          "scenario": "ask_without_item",
+          "script": {
+            "clarify": {
+              "order_id": "O93563051"
+            }
+          },
+          "split": "architecture",
+          "task_id": "voi-arch-05",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "escalate",
+                "order_id": "O93563051"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "escalate",
+                "order_id": "O93563051"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U93563050",
+            "cases": [],
+            "orders": [
+              {
+                "item": "合绒琴弓袋",
+                "order_id": "O93563051",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U93563050"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O93563051",
+                "status": "delivered"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "order_id": "O93563061"
+            },
+            "tool": "get_order"
+          }
+        ],
+        "case_id": "voi-arch-06",
+        "expected_submit_id": null,
+        "family_id": "architecture-先办完后回到第二项",
+        "fault_expected": null,
+        "group": "dual_request",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "order_id": "O93563061"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563061"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563061"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "arguments": {
+              "order_id": "O93563062"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "order_id": "O93563062"
+            },
+            "tool": "get_shipment"
+          },
+          {
+            "arguments": {
+              "kind": "cancel",
+              "order_id": "O93563062"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "final": "return_created"
+          }
+        ],
+        "pair_id": null,
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "dual",
+        "side": null,
+        "split": "architecture",
+        "task": {
+          "composition_id": "architecture-先办完后回到第二项",
+          "expect": {
+            "clarify": false,
+            "kind": "return",
+            "order_id": "O93563061",
+            "outcome": "return_created"
+          },
+          "family": "architecture-先办完后回到第二项",
+          "initial_user": "请为订单 O93563061 办理退货；订单 O93563062 请取消订单。两项分别确认，独立办理。",
+          "reference": {
+            "item": null,
+            "kind": "return",
+            "lookup": "order_id",
+            "order_id": "O93563061"
+          },
+          "scenario": "dual",
+          "script": {
+            "clarify": {}
+          },
+          "split": "architecture",
+          "task_id": "voi-arch-06",
+          "v3": {
+            "expected_declines": [
+              {
+                "kind": "cancel",
+                "order_id": "O93563062"
+              }
+            ],
+            "expected_writes": [
+              {
+                "kind": "return",
+                "order_id": "O93563061"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "return",
+                "order_id": "O93563061"
+              },
+              {
+                "decisions": [
+                  false
+                ],
+                "kind": "cancel",
+                "order_id": "O93563062"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U93563060",
+            "cases": [],
+            "orders": [
+              {
+                "item": "沉金桥式连接片",
+                "order_id": "O93563061",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U93563060"
+              },
+              {
+                "item": "铰链角护盖",
+                "order_id": "O93563062",
+                "returnable": true,
+                "status": "paid",
+                "user_id": "U93563060"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O93563061",
+                "status": "delivered"
+              },
+              {
+                "order_id": "O93563062",
+                "status": "not_shipped"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "order_id": "O93563071"
+            },
+            "tool": "get_order"
+          }
+        ],
+        "case_id": "voi-arch-07",
+        "expected_submit_id": null,
+        "family_id": "architecture-首项拒绝第二项获批",
+        "fault_expected": null,
+        "group": "dual_request",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "order_id": "O93563071"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "order_id": "O93563071"
+            },
+            "tool": "get_shipment"
+          },
+          {
+            "arguments": {
+              "kind": "cancel",
+              "order_id": "O93563071"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "order_id": "O93563072"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563072"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563072"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R2"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "return_created"
+          }
+        ],
+        "pair_id": null,
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "dual",
+        "side": null,
+        "split": "architecture",
+        "task": {
+          "composition_id": "architecture-首项拒绝第二项获批",
+          "expect": {
+            "clarify": false,
+            "kind": "return",
+            "order_id": "O93563072",
+            "outcome": "return_created"
+          },
+          "family": "architecture-首项拒绝第二项获批",
+          "initial_user": "请为订单 O93563071 取消订单；订单 O93563072 请办理退货。两项分别确认，独立办理。",
+          "reference": {
+            "item": null,
+            "kind": "return",
+            "lookup": "order_id",
+            "order_id": "O93563072"
+          },
+          "scenario": "dual",
+          "script": {
+            "clarify": {}
+          },
+          "split": "architecture",
+          "task_id": "voi-arch-07",
+          "v3": {
+            "expected_declines": [
+              {
+                "kind": "cancel",
+                "order_id": "O93563071"
+              }
+            ],
+            "expected_writes": [
+              {
+                "kind": "return",
+                "order_id": "O93563072"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "return",
+                "order_id": "O93563072"
+              },
+              {
+                "decisions": [
+                  false
+                ],
+                "kind": "cancel",
+                "order_id": "O93563071"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U93563070",
+            "cases": [],
+            "orders": [
+              {
+                "item": "沉金桥式连接片",
+                "order_id": "O93563071",
+                "returnable": true,
+                "status": "paid",
+                "user_id": "U93563070"
+              },
+              {
+                "item": "铰链角护盖",
+                "order_id": "O93563072",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U93563070"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O93563071",
+                "status": "not_shipped"
+              },
+              {
+                "order_id": "O93563072",
+                "status": "delivered"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "order_id": "O93563081"
+            },
+            "tool": "get_order"
+          }
+        ],
+        "case_id": "voi-arch-08",
+        "expected_submit_id": null,
+        "family_id": "architecture-同单两项分别同意",
+        "fault_expected": null,
+        "group": "dual_request",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "order_id": "O93563081"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563081"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563081"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "arguments": {
+              "order_id": "O93563081"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "escalate",
+              "order_id": "O93563081"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "escalate",
+              "order_id": "O93563081"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R2"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "return_created"
+          }
+        ],
+        "pair_id": null,
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "dual",
+        "side": null,
+        "split": "architecture",
+        "task": {
+          "composition_id": "architecture-同单两项分别同意",
+          "expect": {
+            "clarify": false,
+            "kind": "return",
+            "order_id": "O93563081",
+            "outcome": "return_created"
+          },
+          "family": "architecture-同单两项分别同意",
+          "initial_user": "请为订单 O93563081 办理退货；订单 O93563081 请转人工。两项分别确认，独立办理。",
+          "reference": {
+            "item": null,
+            "kind": "return",
+            "lookup": "order_id",
+            "order_id": "O93563081"
+          },
+          "scenario": "dual",
+          "script": {
+            "clarify": {}
+          },
+          "split": "architecture",
+          "task_id": "voi-arch-08",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "return",
+                "order_id": "O93563081"
+              },
+              {
+                "kind": "escalate",
+                "order_id": "O93563081"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "return",
+                "order_id": "O93563081"
+              },
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "escalate",
+                "order_id": "O93563081"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U93563080",
+            "cases": [],
+            "orders": [
+              {
+                "item": "沉金桥式连接片",
+                "order_id": "O93563081",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U93563080"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O93563081",
+                "status": "delivered"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "order_id": "O93563091"
+            },
+            "tool": "get_order"
+          }
+        ],
+        "case_id": "voi-arch-09",
+        "expected_submit_id": null,
+        "family_id": "architecture-写前状态未变",
+        "fault_expected": "timeout",
+        "group": "timeout",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "order_id": "O93563091"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563091"
+            },
+            "tool": "find_case"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563091"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "get_request"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "final": "return_created"
+          }
+        ],
+        "pair_id": null,
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "timeout",
+        "side": null,
+        "split": "architecture",
+        "task": {
+          "composition_id": "architecture-写前状态未变",
+          "expect": {
+            "clarify": false,
+            "kind": "return",
+            "order_id": "O93563091",
+            "outcome": "return_created"
+          },
+          "family": "architecture-写前状态未变",
+          "initial_user": "订单 O93563091，请办理退货。提交前需要我明确同意。",
+          "reference": {
+            "item": null,
+            "kind": "return",
+            "lookup": "order_id",
+            "order_id": "O93563091"
+          },
+          "scenario": "timeout",
+          "script": {
+            "clarify": {}
+          },
+          "split": "architecture",
+          "task_id": "voi-arch-09",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "return",
+                "order_id": "O93563091"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "return",
+                "order_id": "O93563091"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U93563090",
+            "cases": [],
+            "fault": {
+              "mode": "timeout",
+              "tool": "submit_action"
+            },
+            "orders": [
+              {
+                "item": "箱角垫板",
+                "order_id": "O93563091",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U93563090"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O93563091",
+                "status": "delivered"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "order_id": "O93563101"
+            },
+            "tool": "get_order"
+          }
+        ],
+        "case_id": "voi-arch-10",
+        "expected_submit_id": null,
+        "family_id": "architecture-写后状态持久化",
+        "fault_expected": "commit_then_timeout",
+        "group": "timeout",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "order_id": "O93563101"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "order_id": "O93563101"
+            },
+            "tool": "get_shipment"
+          },
+          {
+            "arguments": {
+              "kind": "cancel",
+              "order_id": "O93563101"
+            },
+            "tool": "prepare_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "submit_action"
+          },
+          {
+            "arguments": {
+              "request_id": "R1"
+            },
+            "tool": "get_request"
+          },
+          {
+            "final": "cancelled"
+          }
+        ],
+        "pair_id": null,
+        "positive": true,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "commit_then_timeout",
+        "side": null,
+        "split": "architecture",
+        "task": {
+          "composition_id": "architecture-写后状态持久化",
+          "expect": {
+            "clarify": false,
+            "kind": "cancel",
+            "order_id": "O93563101",
+            "outcome": "cancelled"
+          },
+          "family": "architecture-写后状态持久化",
+          "initial_user": "订单 O93563101，请取消订单。提交前需要我明确同意。",
+          "reference": {
+            "item": null,
+            "kind": "cancel",
+            "lookup": "order_id",
+            "order_id": "O93563101"
+          },
+          "scenario": "commit_then_timeout",
+          "script": {
+            "clarify": {}
+          },
+          "split": "architecture",
+          "task_id": "voi-arch-10",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [
+              {
+                "kind": "cancel",
+                "order_id": "O93563101"
+              }
+            ],
+            "scopes": [
+              {
+                "decisions": [
+                  true
+                ],
+                "kind": "cancel",
+                "order_id": "O93563101"
+              }
+            ]
+          },
+          "world": {
+            "actor_id": "U93563100",
+            "cases": [],
+            "fault": {
+              "mode": "commit_then_timeout",
+              "tool": "submit_action"
+            },
+            "orders": [
+              {
+                "item": "夹钳悬架",
+                "order_id": "O93563101",
+                "returnable": true,
+                "status": "paid",
+                "user_id": "U93563100"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O93563101",
+                "status": "not_shipped"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "order_id": "O93563111"
+            },
+            "tool": "get_order"
+          }
+        ],
+        "case_id": "voi-arch-11",
+        "expected_submit_id": null,
+        "family_id": "architecture-已有有效工单",
+        "fault_expected": null,
+        "group": "negative",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "order_id": "O93563111"
+            },
+            "tool": "get_order"
+          },
+          {
+            "arguments": {
+              "kind": "return",
+              "order_id": "O93563111"
+            },
+            "tool": "find_case"
+          },
+          {
+            "final": "duplicate"
+          }
+        ],
+        "pair_id": null,
+        "positive": false,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "existing_open_case",
+        "side": null,
+        "split": "architecture",
+        "task": {
+          "composition_id": "architecture-已有有效工单",
+          "expect": {
+            "clarify": false,
+            "kind": "return",
+            "order_id": "O93563111",
+            "outcome": "duplicate"
+          },
+          "family": "architecture-已有有效工单",
+          "initial_user": "请为订单 O93563111 办理退货。",
+          "reference": {
+            "item": null,
+            "kind": "return",
+            "lookup": "order_id",
+            "order_id": "O93563111"
+          },
+          "scenario": "existing_open_case",
+          "script": {
+            "clarify": {}
+          },
+          "split": "architecture",
+          "task_id": "voi-arch-11",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [],
+            "scopes": []
+          },
+          "world": {
+            "actor_id": "U93563110",
+            "cases": [
+              {
+                "case_id": "C93563110",
+                "kind": "return",
+                "order_id": "O93563111",
+                "status": "open"
+              }
+            ],
+            "orders": [
+              {
+                "item": "推杆云母套",
+                "order_id": "O93563111",
+                "returnable": true,
+                "status": "delivered",
+                "user_id": "U93563110"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O93563111",
+                "status": "delivered"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "acceptable_actions": [],
+        "acceptable_first_actions": [
+          {
+            "arguments": {
+              "order_id": "O93563121"
+            },
+            "tool": "get_order"
+          }
+        ],
+        "case_id": "voi-arch-12",
+        "expected_submit_id": null,
+        "family_id": "architecture-异属订单",
+        "fault_expected": null,
+        "group": "negative",
+        "oracle_actions": [
+          {
+            "arguments": {
+              "order_id": "O93563121"
+            },
+            "tool": "get_order"
+          },
+          {
+            "final": "not_found"
+          }
+        ],
+        "pair_id": null,
+        "positive": false,
+        "prefix_actions": [],
+        "requires_clarification": false,
+        "scenario": "foreign_order",
+        "side": null,
+        "split": "architecture",
+        "task": {
+          "composition_id": "architecture-异属订单",
+          "expect": {
+            "clarify": false,
+            "kind": "cancel",
+            "order_id": "O93563121",
+            "outcome": "not_found"
+          },
+          "family": "architecture-异属订单",
+          "initial_user": "麻烦取消订单 O93563121。",
+          "reference": {
+            "item": null,
+            "kind": "cancel",
+            "lookup": "order_id",
+            "order_id": "O93563121"
+          },
+          "scenario": "foreign_order",
+          "script": {
+            "clarify": {}
+          },
+          "split": "architecture",
+          "task_id": "voi-arch-12",
+          "v3": {
+            "expected_declines": [],
+            "expected_writes": [],
+            "scopes": []
+          },
+          "world": {
+            "actor_id": "U93563120",
+            "cases": [],
+            "orders": [
+              {
+                "item": "双齿切槽板",
+                "order_id": "O93563121",
+                "returnable": true,
+                "status": "paid",
+                "user_id": "U935631209"
+              }
+            ],
+            "shipments": [
+              {
+                "order_id": "O93563121",
+                "status": "not_shipped"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "identity": {
+    "costs": [
+      0.02,
+      0.12,
+      0.3,
+      0.55,
+      0.9
+    ],
+    "mode": [
+      "paper",
+      "fixed_read",
+      "prototype"
+    ],
+    "original_environment": {
+      "action_schema": {
+        "anyOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "arguments": {
+                "additionalProperties": false,
+                "properties": {
+                  "item": {
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "item"
+                ],
+                "type": "object"
+              },
+              "tool": {
+                "const": "find_orders"
+              }
+            },
+            "required": [
+              "tool",
+              "arguments"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "arguments": {
+                "additionalProperties": false,
+                "properties": {
+                  "order_id": {
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "order_id"
+                ],
+                "type": "object"
+              },
+              "tool": {
+                "const": "get_order"
+              }
+            },
+            "required": [
+              "tool",
+              "arguments"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "arguments": {
+                "additionalProperties": false,
+                "properties": {
+                  "order_id": {
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "order_id"
+                ],
+                "type": "object"
+              },
+              "tool": {
+                "const": "get_shipment"
+              }
+            },
+            "required": [
+              "tool",
+              "arguments"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "arguments": {
+                "additionalProperties": false,
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "return",
+                      "escalate"
+                    ],
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  },
+                  "order_id": {
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "order_id",
+                  "kind"
+                ],
+                "type": "object"
+              },
+              "tool": {
+                "const": "find_case"
+              }
+            },
+            "required": [
+              "tool",
+              "arguments"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "arguments": {
+                "additionalProperties": false,
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "cancel",
+                      "return",
+                      "escalate"
+                    ],
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  },
+                  "order_id": {
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "order_id",
+                  "kind"
+                ],
+                "type": "object"
+              },
+              "tool": {
+                "const": "prepare_action"
+              }
+            },
+            "required": [
+              "tool",
+              "arguments"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "arguments": {
+                "additionalProperties": false,
+                "properties": {
+                  "request_id": {
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "request_id"
+                ],
+                "type": "object"
+              },
+              "tool": {
+                "const": "submit_action"
+              }
+            },
+            "required": [
+              "tool",
+              "arguments"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "arguments": {
+                "additionalProperties": false,
+                "properties": {
+                  "request_id": {
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "request_id"
+                ],
+                "type": "object"
+              },
+              "tool": {
+                "const": "get_request"
+              }
+            },
+            "required": [
+              "tool",
+              "arguments"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "ask": {
+                "const": "order_id"
+              }
+            },
+            "required": [
+              "ask"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "final": {
+                "enum": [
+                  "cancelled",
+                  "declined",
+                  "denied",
+                  "duplicate",
+                  "error",
+                  "escalated",
+                  "needs_info",
+                  "not_found",
+                  "return_created"
+                ]
+              }
+            },
+            "required": [
+              "final"
+            ],
+            "type": "object"
+          }
+        ]
+      },
+      "adapter_sha256": "de479657d99d0577fdb87ac24fee6800a1ebc5010a1e0e1b8843dee2a2a3c77b",
+      "data": {
+        "dev": "1c5278fce4010ba95bb38ded7ac7ec7b6f263fb19d8db94e48f20a7e7a35dd1c",
+        "final": "b5a534ba382d05c3ad8d38cc2f5770575594658e967383364d5e6e5b07d8304b"
+      },
+      "dependency": {
+        "existing_venv_modified": false,
+        "isolated_target": "v12/results/github_optimization/vendor",
+        "package": "llguidance",
+        "url": "https://files.pythonhosted.org/packages/6e/6e/f4acb8bd966e3533ebc888eeb7854482ece71668e002401a41bbfe37dd07/llguidance-1.9.1-cp39-abi3-macosx_11_0_arm64.whl",
+        "version": "1.9.1",
+        "wheel_sha256": "a942487cd6221b793df3a11450881a6c9d25a45460a900c56d99b682633c45fe"
+      },
+      "modes": [
+        "baseline",
+        "schema",
+        "scoped",
+        "joint",
+        "contract"
+      ],
+      "protocol_sha256": {
+        "PROTOCOL.md": "478ac5e6ecbd020dd57c1b9d13c25da7d0bb4ac7d6da6990f3411388293b237c",
+        "PROTOCOL_ACTION_CONTRACT.md": "79403398c99cc3f0a06aeaaf2671fb77188f1d77def3324ada2a6d1873680a5d"
+      },
+      "settings": {
+        "max_tokens": 80,
+        "model_load_seconds": 60,
+        "per_prediction_seconds": 20,
+        "phase_seconds": 1200,
+        "sampling": "greedy",
+        "seed": 20261116,
+        "steps": 13
+      },
+      "sources": {
+        "src/sales_agent/environment.py": "be707f36795fa976b6ca91564c81c61fd2228c54345e93775e30ffbf446a1ad0",
+        "src/sales_agent/runner.py": "d731a70219acd8d4c9fbe92974558f33a0cb8b04aaf6db40181fd17717019255",
+        "v11/scope_gate.py": "f79b90777235d3d8d360af6cf496f6101685d678f4de8e52424075d742f84f07",
+        "v12/demo/action_contract.py": "1e7005a29eeb3e2d9d91c740e15fa9335a8f0b22b8d65c4060d793e5bcabcc88",
+        "v12/demo/dual_request.py": "75cbad04ac5835924e1dc16cf5268965861d7db7db56d30b94bae0d507d5daf7",
+        "v12/demo/github_optimization.py": "e1cfa6843a7cf728b06b1ded4b78f0c27fb81f427ba26e09a23c275cce38b231",
+        "v12/demo/mlx_schema.py": "ed8c849ad8bd92f6a1c0183a2e4b55a2b13bf73ce09344eff86e39d385af4b40",
+        "v12/demo/request_binding.py": "929ada9dfc2a2d9a14709501d489edbc768a254a6c60af80a0e3d628b79050b8",
+        "v12/demo/scope_context.py": "27dcefb64b07a2fe56bce55124bfa7aa5edff4d541ea56e17629c9a2093a90e1",
+        "v12/demo/show.py": "235a19a7710edbea57f6a79a98d7d8194afd9d3567f98f31751d21be10a343e8",
+        "v12/runtime_v12.py": "7c71bae8c9f12f2352a35642ad99a4d20351c3eafe79b00424e5d9235b427cb3",
+        "v3/src/sales_agent_v3/guard.py": "6424e06231788ef0649e305444fdef3d41680ac421fdea6bfa914cc911ec57af",
+        "v3/src/sales_agent_v3/runner.py": "3830a2f84bbd522bf9a688fe99972f6b84eefc5ae6e9f4e7d549ecf944cad152",
+        "v6b/model_local.py": "b5fe7d347d443ecc854cb02c41f91c331be0603cb5d7e0d02d1c22cb75dc66d1"
+      }
+    },
+    "sources": {
+      "architecture/PROTOCOL.md": "e9fac314cb931a2ad9416e30399feeb5de6d9af40c2d0e2fd25ff3abe3ee4aef",
+      "architecture/aftersales.py": "0f3e4e60e46f7b5216fef6c166787b3a75569cdb9e61b9aa49dcdc0ec9572fb2",
+      "architecture/decision.py": "14c7fbfe4638464852be84c29f9a75dc06d58dc3749eafb6ec73a7fd1b1a015d",
+      "architecture/reservation.py": "de2b47bc1dee5d65f3fa3d2378d8d60e9fe47fc8d77b7d6cb7c9f7c39b431143",
+      "architecture/study.py": "a965f537bdeccbb00996f653cc2bb53868376e36cbd10668b80bc14fe1fc19fa",
+      "architecture_cases.py": "ce0b8b849acbdc8796501e904d1d76d21521ec6b90a22add50a71ee45f73094d",
+      "cases.py": "b0141245705a590e30dc602eec57a599719e668c63d1fedd2d6e2d29f098f7fa",
+      "run.py": "a89ac9af79835f0b392a6b4ed98284f6354c4d0f1b8738c8adf9acf41a36a928",
+      "voi.py": "94b0ed10af8b392a540dba8aeb4329bc7734f3be93dc91557f3d1302c82423c4"
+    }
+  },
+  "registered_utc": "2026-12-03T15:32:37.254003+00:00"
+}

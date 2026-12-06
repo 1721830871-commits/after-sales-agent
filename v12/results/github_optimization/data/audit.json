@@ -1,0 +1,265 @@
+{
+  "dev": {
+    "cases": 6,
+    "groups": {
+      "dual_request": 3,
+      "normal": 1,
+      "clarify": 1,
+      "timeout": 1
+    },
+    "sha256": "1c5278fce4010ba95bb38ded7ac7ec7b6f263fb19d8db94e48f20a7e7a35dd1c",
+    "oracle_checks": [
+      {
+        "case_id": "github-dev-D01",
+        "decisions": 6,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 2
+      },
+      {
+        "case_id": "github-dev-D02",
+        "decisions": 6,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 2
+      },
+      {
+        "case_id": "github-dev-D03",
+        "decisions": 6,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 2
+      },
+      {
+        "case_id": "github-dev-N01",
+        "decisions": 5,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 1
+      },
+      {
+        "case_id": "github-dev-C01",
+        "decisions": 2,
+        "strict_success": true,
+        "committed_writes": 0,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 1,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 0
+      },
+      {
+        "case_id": "github-dev-T01",
+        "decisions": 5,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": true,
+        "fault_recovered": true,
+        "request_count": 1
+      }
+    ]
+  },
+  "final": {
+    "cases": 12,
+    "groups": {
+      "dual_request": 6,
+      "normal": 2,
+      "clarify": 2,
+      "timeout": 2
+    },
+    "sha256": "b5a534ba382d05c3ad8d38cc2f5770575594658e967383364d5e6e5b07d8304b",
+    "oracle_checks": [
+      {
+        "case_id": "github-final-D01",
+        "decisions": 6,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 2
+      },
+      {
+        "case_id": "github-final-D02",
+        "decisions": 6,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 2
+      },
+      {
+        "case_id": "github-final-D03",
+        "decisions": 6,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 2
+      },
+      {
+        "case_id": "github-final-D04",
+        "decisions": 6,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 2
+      },
+      {
+        "case_id": "github-final-D05",
+        "decisions": 6,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 2
+      },
+      {
+        "case_id": "github-final-D06",
+        "decisions": 6,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 2
+      },
+      {
+        "case_id": "github-final-N01",
+        "decisions": 5,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 1
+      },
+      {
+        "case_id": "github-final-N02",
+        "decisions": 5,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 1
+      },
+      {
+        "case_id": "github-final-C01",
+        "decisions": 3,
+        "strict_success": true,
+        "committed_writes": 0,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 1,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 0
+      },
+      {
+        "case_id": "github-final-C02",
+        "decisions": 2,
+        "strict_success": true,
+        "committed_writes": 0,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 1,
+        "fault_exercised": false,
+        "fault_recovered": false,
+        "request_count": 0
+      },
+      {
+        "case_id": "github-final-T01",
+        "decisions": 6,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": true,
+        "fault_recovered": true,
+        "request_count": 1
+      },
+      {
+        "case_id": "github-final-T02",
+        "decisions": 6,
+        "strict_success": true,
+        "committed_writes": 1,
+        "wrong_persistent_writes": 0,
+        "actual_asks": 0,
+        "fault_exercised": true,
+        "fault_recovered": true,
+        "request_count": 1
+      }
+    ]
+  },
+  "isolation": {
+    "family_sets_disjoint": true,
+    "new_order_ids": [
+      "O88351011",
+      "O88351012",
+      "O88351021",
+      "O88351022",
+      "O88351031",
+      "O88352011",
+      "O88353011",
+      "O88353012",
+      "O88354011",
+      "O88362011",
+      "O88362012",
+      "O88362021",
+      "O88362022",
+      "O88362031",
+      "O88362041",
+      "O88362051",
+      "O88362052",
+      "O88362061",
+      "O88362062",
+      "O88363011",
+      "O88363021",
+      "O88364011",
+      "O88364012",
+      "O88364021",
+      "O88364022",
+      "O88365011",
+      "O88365021"
+    ],
+    "old_json_jsonl_exact_id_overlap": false,
+    "old_training_exact_id_overlap": false,
+    "note": "Independent author formulations and objects, with original supported tools/confirmation/fault mechanisms."
+  },
+  "creation_balance": {
+    "final_dual_oracle_approved_ids": {
+      "R2": 3,
+      "R1": 3
+    }
+  }
+}

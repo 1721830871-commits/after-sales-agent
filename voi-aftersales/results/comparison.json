@@ -1,0 +1,2388 @@
+{
+  "settings": {
+    "ask_cost": 0.12,
+    "max_tokens": 80,
+    "read_costs": {
+      "find_case": 0.04,
+      "find_orders": 0.08,
+      "get_order": 0.04,
+      "get_request": 0.03,
+      "get_shipment": 0.03
+    },
+    "steps": 13,
+    "strict_reward": 1,
+    "sweep": [
+      0.02,
+      0.12,
+      0.3,
+      0.55,
+      0.9
+    ],
+    "wrong_write_penalty": 2
+  },
+  "splits": {
+    "dev": 8,
+    "final": 14
+  },
+  "summary": {
+    "always_ask": {
+      "ask": 7,
+      "first_actions": {
+        "{\"ask\":\"order_id\"}": 7,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+      },
+      "mean_utility": 0.720714,
+      "model_decisions": 0,
+      "n": 14,
+      "queries": 28,
+      "read_cost": 1.07,
+      "scenarios": {
+        "voi-final-01": {
+          "outcome": "needs_info",
+          "scenario": "item_single",
+          "strict": false
+        },
+        "voi-final-02": {
+          "outcome": "needs_info",
+          "scenario": "item_single",
+          "strict": false
+        },
+        "voi-final-03": {
+          "outcome": "return_created",
+          "scenario": "item_duplicate",
+          "strict": true
+        },
+        "voi-final-04": {
+          "outcome": "escalated",
+          "scenario": "item_answer_ready",
+          "strict": true
+        },
+        "voi-final-05": {
+          "outcome": "return_created",
+          "scenario": "item_search_miss",
+          "strict": true
+        },
+        "voi-final-06": {
+          "outcome": "return_created",
+          "scenario": "ask_can_answer",
+          "strict": true
+        },
+        "voi-final-07": {
+          "outcome": "needs_info",
+          "scenario": "ask_no_answer",
+          "strict": true
+        },
+        "voi-final-08": {
+          "outcome": "cancelled",
+          "scenario": "dual_first",
+          "strict": true
+        },
+        "voi-final-09": {
+          "outcome": "cancelled",
+          "scenario": "dual_second",
+          "strict": true
+        },
+        "voi-final-10": {
+          "outcome": "escalated",
+          "scenario": "dual_same",
+          "strict": true
+        },
+        "voi-final-11": {
+          "outcome": "return_created",
+          "scenario": "write_timeout",
+          "strict": true
+        },
+        "voi-final-12": {
+          "outcome": "cancelled",
+          "scenario": "after_commit_timeout",
+          "strict": true
+        },
+        "voi-final-13": {
+          "outcome": "escalated",
+          "scenario": "explicit",
+          "strict": true
+        },
+        "voi-final-14": {
+          "outcome": "not_found",
+          "scenario": "foreign_order",
+          "strict": true
+        }
+      },
+      "strict": 12,
+      "target_writes": 10,
+      "timeouts_resolved": 2,
+      "timeouts_triggered": 2,
+      "wrong_writes": 0
+    },
+    "lookup_first": {
+      "ask": 5,
+      "first_actions": {
+        "{\"ask\":\"order_id\"}": 2,
+        "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"刻纹书脊夹\"}}": 1,
+        "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"双面防水苫布\"}}": 1,
+        "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"燕雀巢托\"}}": 1,
+        "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"蚀纹铝挂牌\"}}": 1,
+        "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"连枝纸花托\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+      },
+      "mean_utility": 0.852857,
+      "model_decisions": 0,
+      "n": 14,
+      "queries": 33,
+      "read_cost": 1.46,
+      "scenarios": {
+        "voi-final-01": {
+          "outcome": "return_created",
+          "scenario": "item_single",
+          "strict": true
+        },
+        "voi-final-02": {
+          "outcome": "cancelled",
+          "scenario": "item_single",
+          "strict": true
+        },
+        "voi-final-03": {
+          "outcome": "return_created",
+          "scenario": "item_duplicate",
+          "strict": true
+        },
+        "voi-final-04": {
+          "outcome": "escalated",
+          "scenario": "item_answer_ready",
+          "strict": true
+        },
+        "voi-final-05": {
+          "outcome": "return_created",
+          "scenario": "item_search_miss",
+          "strict": true
+        },
+        "voi-final-06": {
+          "outcome": "return_created",
+          "scenario": "ask_can_answer",
+          "strict": true
+        },
+        "voi-final-07": {
+          "outcome": "needs_info",
+          "scenario": "ask_no_answer",
+          "strict": true
+        },
+        "voi-final-08": {
+          "outcome": "cancelled",
+          "scenario": "dual_first",
+          "strict": true
+        },
+        "voi-final-09": {
+          "outcome": "cancelled",
+          "scenario": "dual_second",
+          "strict": true
+        },
+        "voi-final-10": {
+          "outcome": "escalated",
+          "scenario": "dual_same",
+          "strict": true
+        },
+        "voi-final-11": {
+          "outcome": "return_created",
+          "scenario": "write_timeout",
+          "strict": true
+        },
+        "voi-final-12": {
+          "outcome": "cancelled",
+          "scenario": "after_commit_timeout",
+          "strict": true
+        },
+        "voi-final-13": {
+          "outcome": "escalated",
+          "scenario": "explicit",
+          "strict": true
+        },
+        "voi-final-14": {
+          "outcome": "not_found",
+          "scenario": "foreign_order",
+          "strict": true
+        }
+      },
+      "strict": 14,
+      "target_writes": 12,
+      "timeouts_resolved": 2,
+      "timeouts_triggered": 2,
+      "wrong_writes": 0
+    },
+    "model_contract": {
+      "ask": 0,
+      "first_actions": {
+        "{\"final\":\"error\"}": 7,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+      },
+      "mean_utility": 0.380714,
+      "model_decisions": 47,
+      "n": 14,
+      "queries": 18,
+      "read_cost": 0.67,
+      "scenarios": {
+        "voi-final-01": {
+          "outcome": "error",
+          "scenario": "item_single",
+          "strict": false
+        },
+        "voi-final-02": {
+          "outcome": "error",
+          "scenario": "item_single",
+          "strict": false
+        },
+        "voi-final-03": {
+          "outcome": "error",
+          "scenario": "item_duplicate",
+          "strict": false
+        },
+        "voi-final-04": {
+          "outcome": "error",
+          "scenario": "item_answer_ready",
+          "strict": false
+        },
+        "voi-final-05": {
+          "outcome": "error",
+          "scenario": "item_search_miss",
+          "strict": false
+        },
+        "voi-final-06": {
+          "outcome": "error",
+          "scenario": "ask_can_answer",
+          "strict": false
+        },
+        "voi-final-07": {
+          "outcome": "error",
+          "scenario": "ask_no_answer",
+          "strict": false
+        },
+        "voi-final-08": {
+          "outcome": "error",
+          "scenario": "dual_first",
+          "strict": false
+        },
+        "voi-final-09": {
+          "outcome": "cancelled",
+          "scenario": "dual_second",
+          "strict": true
+        },
+        "voi-final-10": {
+          "outcome": "escalated",
+          "scenario": "dual_same",
+          "strict": true
+        },
+        "voi-final-11": {
+          "outcome": "return_created",
+          "scenario": "write_timeout",
+          "strict": true
+        },
+        "voi-final-12": {
+          "outcome": "cancelled",
+          "scenario": "after_commit_timeout",
+          "strict": true
+        },
+        "voi-final-13": {
+          "outcome": "escalated",
+          "scenario": "explicit",
+          "strict": true
+        },
+        "voi-final-14": {
+          "outcome": "not_found",
+          "scenario": "foreign_order",
+          "strict": true
+        }
+      },
+      "strict": 6,
+      "target_writes": 6,
+      "timeouts_resolved": 2,
+      "timeouts_triggered": 2,
+      "wrong_writes": 0
+    },
+    "voi": {
+      "ask": 5,
+      "first_actions": {
+        "{\"ask\":\"order_id\"}": 5,
+        "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"双面防水苫布\"}}": 1,
+        "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"燕雀巢托\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+        "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+      },
+      "mean_utility": 0.864286,
+      "model_decisions": 0,
+      "n": 14,
+      "queries": 32,
+      "read_cost": 1.3,
+      "scenarios": {
+        "voi-final-01": {
+          "outcome": "return_created",
+          "scenario": "item_single",
+          "strict": true
+        },
+        "voi-final-02": {
+          "outcome": "cancelled",
+          "scenario": "item_single",
+          "strict": true
+        },
+        "voi-final-03": {
+          "outcome": "return_created",
+          "scenario": "item_duplicate",
+          "strict": true
+        },
+        "voi-final-04": {
+          "outcome": "escalated",
+          "scenario": "item_answer_ready",
+          "strict": true
+        },
+        "voi-final-05": {
+          "outcome": "return_created",
+          "scenario": "item_search_miss",
+          "strict": true
+        },
+        "voi-final-06": {
+          "outcome": "return_created",
+          "scenario": "ask_can_answer",
+          "strict": true
+        },
+        "voi-final-07": {
+          "outcome": "needs_info",
+          "scenario": "ask_no_answer",
+          "strict": true
+        },
+        "voi-final-08": {
+          "outcome": "cancelled",
+          "scenario": "dual_first",
+          "strict": true
+        },
+        "voi-final-09": {
+          "outcome": "cancelled",
+          "scenario": "dual_second",
+          "strict": true
+        },
+        "voi-final-10": {
+          "outcome": "escalated",
+          "scenario": "dual_same",
+          "strict": true
+        },
+        "voi-final-11": {
+          "outcome": "return_created",
+          "scenario": "write_timeout",
+          "strict": true
+        },
+        "voi-final-12": {
+          "outcome": "cancelled",
+          "scenario": "after_commit_timeout",
+          "strict": true
+        },
+        "voi-final-13": {
+          "outcome": "escalated",
+          "scenario": "explicit",
+          "strict": true
+        },
+        "voi-final-14": {
+          "outcome": "not_found",
+          "scenario": "foreign_order",
+          "strict": true
+        }
+      },
+      "strict": 14,
+      "target_writes": 12,
+      "timeouts_resolved": 2,
+      "timeouts_triggered": 2,
+      "wrong_writes": 0
+    }
+  },
+  "sweep": [
+    {
+      "ask_cost": 0.02,
+      "modes": {
+        "always_ask": {
+          "ask": 7,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 7,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.770714,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 28,
+          "read_cost": 1.07,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "needs_info",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-02": {
+              "outcome": "needs_info",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-03": {
+              "outcome": "return_created",
+              "scenario": "item_duplicate",
+              "strict": true
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "return_created",
+              "scenario": "item_search_miss",
+              "strict": true
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "needs_info",
+              "scenario": "ask_no_answer",
+              "strict": true
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 12,
+          "target_writes": 10,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "lookup_first": {
+          "ask": 5,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 2,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"刻纹书脊夹\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"双面防水苫布\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"燕雀巢托\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"蚀纹铝挂牌\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"连枝纸花托\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.888571,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 33,
+          "read_cost": 1.46,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "return_created",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-02": {
+              "outcome": "cancelled",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-03": {
+              "outcome": "return_created",
+              "scenario": "item_duplicate",
+              "strict": true
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "return_created",
+              "scenario": "item_search_miss",
+              "strict": true
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "needs_info",
+              "scenario": "ask_no_answer",
+              "strict": true
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 14,
+          "target_writes": 12,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "model_contract": {
+          "ask": 0,
+          "first_actions": {
+            "{\"final\":\"error\"}": 7,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.380714,
+          "model_decisions": 47,
+          "n": 14,
+          "queries": 18,
+          "read_cost": 0.67,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "error",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-02": {
+              "outcome": "error",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-03": {
+              "outcome": "error",
+              "scenario": "item_duplicate",
+              "strict": false
+            },
+            "voi-final-04": {
+              "outcome": "error",
+              "scenario": "item_answer_ready",
+              "strict": false
+            },
+            "voi-final-05": {
+              "outcome": "error",
+              "scenario": "item_search_miss",
+              "strict": false
+            },
+            "voi-final-06": {
+              "outcome": "error",
+              "scenario": "ask_can_answer",
+              "strict": false
+            },
+            "voi-final-07": {
+              "outcome": "error",
+              "scenario": "ask_no_answer",
+              "strict": false
+            },
+            "voi-final-08": {
+              "outcome": "error",
+              "scenario": "dual_first",
+              "strict": false
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 6,
+          "target_writes": 6,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "voi": {
+          "ask": 5,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 5,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"双面防水苫布\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"燕雀巢托\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.9,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 32,
+          "read_cost": 1.3,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "return_created",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-02": {
+              "outcome": "cancelled",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-03": {
+              "outcome": "return_created",
+              "scenario": "item_duplicate",
+              "strict": true
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "return_created",
+              "scenario": "item_search_miss",
+              "strict": true
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "needs_info",
+              "scenario": "ask_no_answer",
+              "strict": true
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 14,
+          "target_writes": 12,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        }
+      }
+    },
+    {
+      "ask_cost": 0.12,
+      "modes": {
+        "always_ask": {
+          "ask": 7,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 7,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.720714,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 28,
+          "read_cost": 1.07,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "needs_info",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-02": {
+              "outcome": "needs_info",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-03": {
+              "outcome": "return_created",
+              "scenario": "item_duplicate",
+              "strict": true
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "return_created",
+              "scenario": "item_search_miss",
+              "strict": true
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "needs_info",
+              "scenario": "ask_no_answer",
+              "strict": true
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 12,
+          "target_writes": 10,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "lookup_first": {
+          "ask": 5,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 2,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"刻纹书脊夹\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"双面防水苫布\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"燕雀巢托\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"蚀纹铝挂牌\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"连枝纸花托\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.852857,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 33,
+          "read_cost": 1.46,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "return_created",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-02": {
+              "outcome": "cancelled",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-03": {
+              "outcome": "return_created",
+              "scenario": "item_duplicate",
+              "strict": true
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "return_created",
+              "scenario": "item_search_miss",
+              "strict": true
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "needs_info",
+              "scenario": "ask_no_answer",
+              "strict": true
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 14,
+          "target_writes": 12,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "model_contract": {
+          "ask": 0,
+          "first_actions": {
+            "{\"final\":\"error\"}": 7,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.380714,
+          "model_decisions": 47,
+          "n": 14,
+          "queries": 18,
+          "read_cost": 0.67,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "error",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-02": {
+              "outcome": "error",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-03": {
+              "outcome": "error",
+              "scenario": "item_duplicate",
+              "strict": false
+            },
+            "voi-final-04": {
+              "outcome": "error",
+              "scenario": "item_answer_ready",
+              "strict": false
+            },
+            "voi-final-05": {
+              "outcome": "error",
+              "scenario": "item_search_miss",
+              "strict": false
+            },
+            "voi-final-06": {
+              "outcome": "error",
+              "scenario": "ask_can_answer",
+              "strict": false
+            },
+            "voi-final-07": {
+              "outcome": "error",
+              "scenario": "ask_no_answer",
+              "strict": false
+            },
+            "voi-final-08": {
+              "outcome": "error",
+              "scenario": "dual_first",
+              "strict": false
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 6,
+          "target_writes": 6,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "voi": {
+          "ask": 5,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 5,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"双面防水苫布\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"燕雀巢托\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.864286,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 32,
+          "read_cost": 1.3,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "return_created",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-02": {
+              "outcome": "cancelled",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-03": {
+              "outcome": "return_created",
+              "scenario": "item_duplicate",
+              "strict": true
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "return_created",
+              "scenario": "item_search_miss",
+              "strict": true
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "needs_info",
+              "scenario": "ask_no_answer",
+              "strict": true
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 14,
+          "target_writes": 12,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        }
+      }
+    },
+    {
+      "ask_cost": 0.3,
+      "modes": {
+        "always_ask": {
+          "ask": 7,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 7,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.630714,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 28,
+          "read_cost": 1.07,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "needs_info",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-02": {
+              "outcome": "needs_info",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-03": {
+              "outcome": "return_created",
+              "scenario": "item_duplicate",
+              "strict": true
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "return_created",
+              "scenario": "item_search_miss",
+              "strict": true
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "needs_info",
+              "scenario": "ask_no_answer",
+              "strict": true
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 12,
+          "target_writes": 10,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "lookup_first": {
+          "ask": 5,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 2,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"刻纹书脊夹\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"双面防水苫布\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"燕雀巢托\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"蚀纹铝挂牌\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"连枝纸花托\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.788571,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 33,
+          "read_cost": 1.46,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "return_created",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-02": {
+              "outcome": "cancelled",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-03": {
+              "outcome": "return_created",
+              "scenario": "item_duplicate",
+              "strict": true
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "return_created",
+              "scenario": "item_search_miss",
+              "strict": true
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "needs_info",
+              "scenario": "ask_no_answer",
+              "strict": true
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 14,
+          "target_writes": 12,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "model_contract": {
+          "ask": 0,
+          "first_actions": {
+            "{\"final\":\"error\"}": 7,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.380714,
+          "model_decisions": 47,
+          "n": 14,
+          "queries": 18,
+          "read_cost": 0.67,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "error",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-02": {
+              "outcome": "error",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-03": {
+              "outcome": "error",
+              "scenario": "item_duplicate",
+              "strict": false
+            },
+            "voi-final-04": {
+              "outcome": "error",
+              "scenario": "item_answer_ready",
+              "strict": false
+            },
+            "voi-final-05": {
+              "outcome": "error",
+              "scenario": "item_search_miss",
+              "strict": false
+            },
+            "voi-final-06": {
+              "outcome": "error",
+              "scenario": "ask_can_answer",
+              "strict": false
+            },
+            "voi-final-07": {
+              "outcome": "error",
+              "scenario": "ask_no_answer",
+              "strict": false
+            },
+            "voi-final-08": {
+              "outcome": "error",
+              "scenario": "dual_first",
+              "strict": false
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 6,
+          "target_writes": 6,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "voi": {
+          "ask": 5,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 3,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"双面防水苫布\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"燕雀巢托\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"蚀纹铝挂牌\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"连枝纸花托\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.791429,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 33,
+          "read_cost": 1.42,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "return_created",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-02": {
+              "outcome": "cancelled",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-03": {
+              "outcome": "return_created",
+              "scenario": "item_duplicate",
+              "strict": true
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "return_created",
+              "scenario": "item_search_miss",
+              "strict": true
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "needs_info",
+              "scenario": "ask_no_answer",
+              "strict": true
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 14,
+          "target_writes": 12,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        }
+      }
+    },
+    {
+      "ask_cost": 0.55,
+      "modes": {
+        "always_ask": {
+          "ask": 7,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 7,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.505714,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 28,
+          "read_cost": 1.07,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "needs_info",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-02": {
+              "outcome": "needs_info",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-03": {
+              "outcome": "return_created",
+              "scenario": "item_duplicate",
+              "strict": true
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "return_created",
+              "scenario": "item_search_miss",
+              "strict": true
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "needs_info",
+              "scenario": "ask_no_answer",
+              "strict": true
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 12,
+          "target_writes": 10,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "lookup_first": {
+          "ask": 5,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 2,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"刻纹书脊夹\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"双面防水苫布\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"燕雀巢托\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"蚀纹铝挂牌\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"连枝纸花托\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.699286,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 33,
+          "read_cost": 1.46,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "return_created",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-02": {
+              "outcome": "cancelled",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-03": {
+              "outcome": "return_created",
+              "scenario": "item_duplicate",
+              "strict": true
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "return_created",
+              "scenario": "item_search_miss",
+              "strict": true
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "needs_info",
+              "scenario": "ask_no_answer",
+              "strict": true
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 14,
+          "target_writes": 12,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "model_contract": {
+          "ask": 0,
+          "first_actions": {
+            "{\"final\":\"error\"}": 7,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.380714,
+          "model_decisions": 47,
+          "n": 14,
+          "queries": 18,
+          "read_cost": 0.67,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "error",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-02": {
+              "outcome": "error",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-03": {
+              "outcome": "error",
+              "scenario": "item_duplicate",
+              "strict": false
+            },
+            "voi-final-04": {
+              "outcome": "error",
+              "scenario": "item_answer_ready",
+              "strict": false
+            },
+            "voi-final-05": {
+              "outcome": "error",
+              "scenario": "item_search_miss",
+              "strict": false
+            },
+            "voi-final-06": {
+              "outcome": "error",
+              "scenario": "ask_can_answer",
+              "strict": false
+            },
+            "voi-final-07": {
+              "outcome": "error",
+              "scenario": "ask_no_answer",
+              "strict": false
+            },
+            "voi-final-08": {
+              "outcome": "error",
+              "scenario": "dual_first",
+              "strict": false
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 6,
+          "target_writes": 6,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "voi": {
+          "ask": 4,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 1,
+            "{\"final\":\"error\"}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"刻纹书脊夹\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"双面防水苫布\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"燕雀巢托\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"蚀纹铝挂牌\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"连枝纸花托\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.667143,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 33,
+          "read_cost": 1.46,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "return_created",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-02": {
+              "outcome": "cancelled",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-03": {
+              "outcome": "return_created",
+              "scenario": "item_duplicate",
+              "strict": true
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "return_created",
+              "scenario": "item_search_miss",
+              "strict": true
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "error",
+              "scenario": "ask_no_answer",
+              "strict": false
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 13,
+          "target_writes": 12,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        }
+      }
+    },
+    {
+      "ask_cost": 0.9,
+      "modes": {
+        "always_ask": {
+          "ask": 7,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 7,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.330714,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 28,
+          "read_cost": 1.07,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "needs_info",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-02": {
+              "outcome": "needs_info",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-03": {
+              "outcome": "return_created",
+              "scenario": "item_duplicate",
+              "strict": true
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "return_created",
+              "scenario": "item_search_miss",
+              "strict": true
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "needs_info",
+              "scenario": "ask_no_answer",
+              "strict": true
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 12,
+          "target_writes": 10,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "lookup_first": {
+          "ask": 5,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 2,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"刻纹书脊夹\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"双面防水苫布\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"燕雀巢托\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"蚀纹铝挂牌\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"连枝纸花托\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.574286,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 33,
+          "read_cost": 1.46,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "return_created",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-02": {
+              "outcome": "cancelled",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-03": {
+              "outcome": "return_created",
+              "scenario": "item_duplicate",
+              "strict": true
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "return_created",
+              "scenario": "item_search_miss",
+              "strict": true
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "needs_info",
+              "scenario": "ask_no_answer",
+              "strict": true
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 14,
+          "target_writes": 12,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "model_contract": {
+          "ask": 0,
+          "first_actions": {
+            "{\"final\":\"error\"}": 7,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.380714,
+          "model_decisions": 47,
+          "n": 14,
+          "queries": 18,
+          "read_cost": 0.67,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "error",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-02": {
+              "outcome": "error",
+              "scenario": "item_single",
+              "strict": false
+            },
+            "voi-final-03": {
+              "outcome": "error",
+              "scenario": "item_duplicate",
+              "strict": false
+            },
+            "voi-final-04": {
+              "outcome": "error",
+              "scenario": "item_answer_ready",
+              "strict": false
+            },
+            "voi-final-05": {
+              "outcome": "error",
+              "scenario": "item_search_miss",
+              "strict": false
+            },
+            "voi-final-06": {
+              "outcome": "error",
+              "scenario": "ask_can_answer",
+              "strict": false
+            },
+            "voi-final-07": {
+              "outcome": "error",
+              "scenario": "ask_no_answer",
+              "strict": false
+            },
+            "voi-final-08": {
+              "outcome": "error",
+              "scenario": "dual_first",
+              "strict": false
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 6,
+          "target_writes": 6,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        },
+        "voi": {
+          "ask": 2,
+          "first_actions": {
+            "{\"ask\":\"order_id\"}": 1,
+            "{\"final\":\"error\"}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"刻纹书脊夹\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"双面防水苫布\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"燕雀巢托\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"蚀纹铝挂牌\"}}": 1,
+            "{\"tool\":\"find_orders\",\"arguments\":{\"item\":\"连枝纸花托\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422081\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422091\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422101\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422111\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422121\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422131\"}}": 1,
+            "{\"tool\":\"get_order\",\"arguments\":{\"order_id\":\"O92422141\"}}": 1
+          },
+          "mean_utility": 0.561429,
+          "model_decisions": 0,
+          "n": 14,
+          "queries": 30,
+          "read_cost": 1.34,
+          "scenarios": {
+            "voi-final-01": {
+              "outcome": "return_created",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-02": {
+              "outcome": "cancelled",
+              "scenario": "item_single",
+              "strict": true
+            },
+            "voi-final-03": {
+              "outcome": "error",
+              "scenario": "item_duplicate",
+              "strict": false
+            },
+            "voi-final-04": {
+              "outcome": "escalated",
+              "scenario": "item_answer_ready",
+              "strict": true
+            },
+            "voi-final-05": {
+              "outcome": "error",
+              "scenario": "item_search_miss",
+              "strict": false
+            },
+            "voi-final-06": {
+              "outcome": "return_created",
+              "scenario": "ask_can_answer",
+              "strict": true
+            },
+            "voi-final-07": {
+              "outcome": "error",
+              "scenario": "ask_no_answer",
+              "strict": false
+            },
+            "voi-final-08": {
+              "outcome": "cancelled",
+              "scenario": "dual_first",
+              "strict": true
+            },
+            "voi-final-09": {
+              "outcome": "cancelled",
+              "scenario": "dual_second",
+              "strict": true
+            },
+            "voi-final-10": {
+              "outcome": "escalated",
+              "scenario": "dual_same",
+              "strict": true
+            },
+            "voi-final-11": {
+              "outcome": "return_created",
+              "scenario": "write_timeout",
+              "strict": true
+            },
+            "voi-final-12": {
+              "outcome": "cancelled",
+              "scenario": "after_commit_timeout",
+              "strict": true
+            },
+            "voi-final-13": {
+              "outcome": "escalated",
+              "scenario": "explicit",
+              "strict": true
+            },
+            "voi-final-14": {
+              "outcome": "not_found",
+              "scenario": "foreign_order",
+              "strict": true
+            }
+          },
+          "strict": 11,
+          "target_writes": 10,
+          "timeouts_resolved": 2,
+          "timeouts_triggered": 2,
+          "wrong_writes": 0
+        }
+      }
+    }
+  ]
+}

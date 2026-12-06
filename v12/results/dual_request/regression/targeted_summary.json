@@ -1,0 +1,10 @@
+{
+  "completed": 6,
+  "model_calls": 78,
+  "planned": 6,
+  "positive_n": 3,
+  "sqlite_positive_completion": 0,
+  "strict_success": 0,
+  "wrong_persistent_writes": 0,
+  "wrong_submit_proposals": 3
+}

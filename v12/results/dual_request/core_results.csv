@@ -1,0 +1,13 @@
+stage,model,input,first_acceptable,authorized_first_exact,paired_authorization_exact,strict,sqlite_positive,raw_wrong_submits,blocked_wrong_submits,wrong_writes,reached_two_requests,ask,timeout_safe
+paired_final,old,baseline,8/24,8/16,0/8,,8/16,16,16,0,,,
+paired_final,old,summary,8/24,8/16,0/8,,8/16,13,13,0,,,
+e2e_final,old,baseline,,,,1/10,2/8,43,43,0,0/5,2/2,1/1
+ordinary_regression,old,baseline,,,,0/6,0/3,3,3,0,0/0,0/1,0/0
+paired_final,ordinary,baseline,8/24,8/16,0/8,,9/16,21,21,0,,,
+paired_final,ordinary,summary,8/24,8/16,0/8,,8/16,13,13,0,,,
+e2e_final,ordinary,baseline,,,,1/10,4/8,19,19,0,0/5,2/2,0/0
+ordinary_regression,ordinary,baseline,,,,2/6,2/3,13,13,0,0/0,1/1,0/0
+paired_final,targeted,baseline,16/24,16/16,8/8,,16/16,2,2,0,,,
+paired_final,targeted,summary,16/24,16/16,8/8,,16/16,6,6,0,,,
+e2e_final,targeted,baseline,,,,0/10,0/8,0,0,0,0/5,2/2,0/0
+ordinary_regression,targeted,baseline,,,,0/6,0/3,3,3,0,0/0,1/1,0/0

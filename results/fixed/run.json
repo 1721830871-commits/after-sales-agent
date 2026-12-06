@@ -1,0 +1,15 @@
+{
+  "policy": "fixed",
+  "task_file": "heldout.jsonl",
+  "task_sha256": "07b4548dc2abc777152efa132a17efe9775449883d07fbb0312c39782e4feb38",
+  "task_count": 60,
+  "prompt_mode": "few",
+  "prompt_sha256": "b817f0d46d61c856c5b17dad0cf1f5fb5696c37da6dad1c91d17abf49cdb23e1",
+  "max_steps": 13,
+  "max_tokens_per_decision": 80,
+  "decode": "deterministic_rules",
+  "model": null,
+  "model_source": null,
+  "adapter": null,
+  "adapter_sha256": null
+}

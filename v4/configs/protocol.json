@@ -1,0 +1,14 @@
+{
+  "protocol_version": 1,
+  "model_arm": "v3/v2 Qwen2.5-0.5B-Instruct existing LoRA raw",
+  "model_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "adapter_sha256": "de479657d99d0577fdb87ac24fee6800a1ebc5010a1e0e1b8843dee2a2a3c77b",
+  "prompt_sha256": "b817f0d46d61c856c5b17dad0cf1f5fb5696c37da6dad1c91d17abf49cdb23e1",
+  "max_steps": 13,
+  "max_tokens": 80,
+  "decode": "greedy",
+  "seed": 20261116,
+  "arms": ["submit_only", "auto_stop"],
+  "bootstrap": {"draws": 4000, "seed": 20261116},
+  "primary_outcome": "correct_stop given observed trusted whole-session refusal at entry"
+}

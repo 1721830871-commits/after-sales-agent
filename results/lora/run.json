@@ -1,0 +1,21 @@
+{
+  "policy": "model",
+  "task_file": "heldout.jsonl",
+  "task_sha256": "07b4548dc2abc777152efa132a17efe9775449883d07fbb0312c39782e4feb38",
+  "task_count": 60,
+  "prompt_mode": "few",
+  "prompt_sha256": "b817f0d46d61c856c5b17dad0cf1f5fb5696c37da6dad1c91d17abf49cdb23e1",
+  "max_steps": 13,
+  "max_tokens_per_decision": 80,
+  "decode": "greedy",
+  "model": "qwen2.5-0.5b-instruct",
+  "model_source": {
+    "repository": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "license": "Apache-2.0",
+    "precision": "unquantized bfloat16",
+    "source_weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+  },
+  "adapter": "adapter",
+  "adapter_sha256": "de479657d99d0577fdb87ac24fee6800a1ebc5010a1e0e1b8843dee2a2a3c77b"
+}

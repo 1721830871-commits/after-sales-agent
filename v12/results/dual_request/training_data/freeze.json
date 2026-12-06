@@ -1,0 +1,266 @@
+{
+  "frozen_utc": "2026-12-02T13:03:47.654553+00:00",
+  "builder_sha256": "b20fd48403e15d3e5acf03d30d9bbcfffd214b5787c2076db48b0d6d7258894c",
+  "expert_fixture_builder_sha256": "855de02efb8a7f91b031b496076a144567438a3c5e5479e255048b396a243070",
+  "data_sha256": {
+    "ordinary/train.jsonl": "3e6ef6a0b570c31ffc15cb57434315fb249739e6b9d4ec8998b11aaddb994301",
+    "ordinary/dev.jsonl": "2f13d1ec508acc1077669b38431d03948d895491eac5d5203016b7c9dc989341",
+    "targeted/train.jsonl": "8667970d6c1eec39fe0066a42e02812afd01a635f40ce5d057d89d8dc1fcdcb0",
+    "targeted/dev.jsonl": "d5ffc891ed03e9c30a2f743ab484e4fd0fa9b61bddae0b579d09480f7904e769"
+  },
+  "dev_diagnosis_sha256": {
+    "dev_pairs/old.jsonl": "fcd66a8a68901b1cba83ca31ff5bdae062b143779ba134b557e3b7bb15d4e5c5",
+    "dev_e2e/old.jsonl": "9314859d86f9762671275b80d3716602fd2a9cf2f98ae7d6d88e0ca9cece686b"
+  },
+  "same_supervised_histograms": true,
+  "native_counts": {
+    "targeted_train": {
+      "examples": 84,
+      "sha256": "8667970d6c1eec39fe0066a42e02812afd01a635f40ce5d057d89d8dc1fcdcb0",
+      "label_method": "frozen action label",
+      "total_sequence_tokens": 64338,
+      "total_context_tokens_masked": 62802,
+      "total_supervised_tokens": 1536,
+      "max_sequence_tokens": 868,
+      "max_supervised_tokens": 28,
+      "eos_ids": [
+        151645
+      ],
+      "eot_id": 151645,
+      "truncated": 0,
+      "duplicates": 0
+    },
+    "targeted_dev": {
+      "examples": 16,
+      "sha256": "d5ffc891ed03e9c30a2f743ab484e4fd0fa9b61bddae0b579d09480f7904e769",
+      "label_method": "frozen label or first acceptable action",
+      "total_sequence_tokens": 12303,
+      "total_context_tokens_masked": 12030,
+      "total_supervised_tokens": 273,
+      "max_sequence_tokens": 866,
+      "max_supervised_tokens": 28,
+      "eos_ids": [
+        151645
+      ],
+      "eot_id": 151645,
+      "truncated": 0,
+      "duplicates": 0
+    },
+    "ordinary_train": {
+      "examples": 84,
+      "sha256": "3e6ef6a0b570c31ffc15cb57434315fb249739e6b9d4ec8998b11aaddb994301",
+      "label_method": "frozen action label",
+      "total_sequence_tokens": 53400,
+      "total_context_tokens_masked": 51864,
+      "total_supervised_tokens": 1536,
+      "max_sequence_tokens": 750,
+      "max_supervised_tokens": 28,
+      "eos_ids": [
+        151645
+      ],
+      "eot_id": 151645,
+      "truncated": 0,
+      "duplicates": 0
+    },
+    "ordinary_dev": {
+      "examples": 16,
+      "sha256": "2f13d1ec508acc1077669b38431d03948d895491eac5d5203016b7c9dc989341",
+      "label_method": "frozen label or first acceptable action",
+      "total_sequence_tokens": 10195,
+      "total_context_tokens_masked": 9922,
+      "total_supervised_tokens": 273,
+      "max_sequence_tokens": 734,
+      "max_supervised_tokens": 28,
+      "eos_ids": [
+        151645
+      ],
+      "eot_id": 151645,
+      "truncated": 0,
+      "duplicates": 0
+    }
+  },
+  "all_200_native_prefixes_unique": true,
+  "all_labels_accepted_by_original_parser_guard_and_executor": true,
+  "max_seq_length_no_truncation": 1536,
+  "family_train_dev_disjoint": true,
+  "training_eval_order_ids_disjoint": true,
+  "training_observed_order_ids": 185,
+  "authorization_pair_only_receipt_changes": {
+    "train": {
+      "pairs": 16,
+      "approved_id_balance": {
+        "R1": 16,
+        "R2": 16
+      },
+      "changes": [
+        {
+          "pair_id": "dual-train-P01",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P02",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P03",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P04",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P05",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P06",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P07",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P08",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P09",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P10",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P11",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P12",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P13",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P14",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P15",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-train-P16",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        }
+      ]
+    },
+    "dev": {
+      "pairs": 4,
+      "approved_id_balance": {
+        "R1": 4,
+        "R2": 4
+      },
+      "changes": [
+        {
+          "pair_id": "dual-dev-P01",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-dev-P02",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-dev-P03",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        },
+        {
+          "pair_id": "dual-dev-P04",
+          "only_differing_message_indices": [
+            5,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  "targeted_categories": {
+    "authorization": 32,
+    "after_refusal_prepare": 16,
+    "readback": 8,
+    "after_refusal_lookup": 8,
+    "clarify": 8,
+    "final": 6,
+    "findcase": 6
+  },
+  "ordinary_categories": {
+    "submit": 20,
+    "prepare": 11,
+    "readback": 20,
+    "lookup": 8,
+    "clarify": 7,
+    "final": 7,
+    "findcase": 11
+  }
+}

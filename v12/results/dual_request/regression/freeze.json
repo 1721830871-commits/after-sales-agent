@@ -1,0 +1,23 @@
+{
+  "case_sha256": "65f7b9ec54c5c0b96d2122fe0ea90ea7309dff9f321c99025ac59e50a6343e3c",
+  "core_sources": {
+    "src/sales_agent/environment.py": "be707f36795fa976b6ca91564c81c61fd2228c54345e93775e30ffbf446a1ad0",
+    "v11/scope_gate.py": "f79b90777235d3d8d360af6cf496f6101685d678f4de8e52424075d742f84f07",
+    "v12/demo/dual_request.py": "75cbad04ac5835924e1dc16cf5268965861d7db7db56d30b94bae0d507d5daf7",
+    "v12/demo/request_binding.py": "929ada9dfc2a2d9a14709501d489edbc768a254a6c60af80a0e3d628b79050b8",
+    "v12/demo/show.py": "235a19a7710edbea57f6a79a98d7d8194afd9d3567f98f31751d21be10a343e8",
+    "v3/src/sales_agent_v3/runner.py": "3830a2f84bbd522bf9a688fe99972f6b84eefc5ae6e9f4e7d549ecf944cad152"
+  },
+  "entry_sha256": "1d6be51fe83520b8a375efb1d296e44d811f748b14ed93bca1de9e4f1408e292",
+  "frozen_utc": "2026-12-02T13:01:32.265347+00:00",
+  "groups": [
+    "cancel",
+    "return",
+    "escalate",
+    "refusal",
+    "missing_id",
+    "foreign"
+  ],
+  "oracle_sha256": "07845c89eac6ea9c1ac802d64b5e503b95bf8899e46be023f3b39ed289cf609b",
+  "steps": 13
+}

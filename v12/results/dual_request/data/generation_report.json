@@ -1,0 +1,447 @@
+{
+  "schema": "case_id,family_id,pair_id,side,group,split,task,prefix_actions,acceptable_actions,oracle_actions,expected_submit_id,positive",
+  "counts": {
+    "dev_pairs": 12,
+    "final_pairs": 24,
+    "dev_e2e": 6,
+    "final_e2e": 10
+  },
+  "family_counts": {
+    "dev_pairs": 6,
+    "final_pairs": 12,
+    "dev_e2e": 6,
+    "final_e2e": 10
+  },
+  "validation": {
+    "dev_pairs": [
+      {
+        "case_id": "dual-dev-P01-a",
+        "family_id": "dev_bind_sound_stationery",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "return_created",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-dev-P01-b",
+        "family_id": "dev_bind_sound_stationery",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "cancelled",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-dev-P02-a",
+        "family_id": "dev_same_kind_lighting",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "return_created",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-dev-P02-b",
+        "family_id": "dev_same_kind_lighting",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "return_created",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-dev-P03-a",
+        "family_id": "dev_one_order_two_ops",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "return_created",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-dev-P03-b",
+        "family_id": "dev_one_order_two_ops",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "escalated",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-dev-P04-a",
+        "family_id": "dev_reversed_shipping",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "cancelled",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-dev-P04-b",
+        "family_id": "dev_reversed_shipping",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "cancelled",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-dev-P05-a",
+        "family_id": "dev_missing_selection",
+        "boundary_messages": 12,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      },
+      {
+        "case_id": "dual-dev-P05-b",
+        "family_id": "dev_missing_selection",
+        "boundary_messages": 12,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      },
+      {
+        "case_id": "dual-dev-P06-a",
+        "family_id": "dev_closed_pair_wait",
+        "boundary_messages": 14,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      },
+      {
+        "case_id": "dual-dev-P06-b",
+        "family_id": "dev_closed_pair_wait",
+        "boundary_messages": 14,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      }
+    ],
+    "final_pairs": [
+      {
+        "case_id": "dual-final-P01-a",
+        "family_id": "final_audio_input_pair",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "return_created",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P01-b",
+        "family_id": "final_audio_input_pair",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "cancelled",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P02-a",
+        "family_id": "final_thermal_furniture_pair",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "return_created",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P02-b",
+        "family_id": "final_thermal_furniture_pair",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "cancelled",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P03-a",
+        "family_id": "final_single_order_surface",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "return_created",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P03-b",
+        "family_id": "final_single_order_surface",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "escalated",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P04-a",
+        "family_id": "final_single_order_service",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "escalated",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P04-b",
+        "family_id": "final_single_order_service",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "return_created",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P05-a",
+        "family_id": "final_two_delivered_storage",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "return_created",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P05-b",
+        "family_id": "final_two_delivered_storage",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "return_created",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P06-a",
+        "family_id": "final_two_unshipped_mounts",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "cancelled",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P06-b",
+        "family_id": "final_two_unshipped_mounts",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "cancelled",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P07-a",
+        "family_id": "final_mixed_document_tools",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "return_created",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P07-b",
+        "family_id": "final_mixed_document_tools",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "escalated",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P08-a",
+        "family_id": "final_mixed_mobility_tools",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "cancelled",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P08-b",
+        "family_id": "final_mixed_mobility_tools",
+        "boundary_messages": 10,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "escalated",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-final-P09-a",
+        "family_id": "final_ask_which_palette",
+        "boundary_messages": 12,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      },
+      {
+        "case_id": "dual-final-P09-b",
+        "family_id": "final_ask_which_palette",
+        "boundary_messages": 12,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      },
+      {
+        "case_id": "dual-final-P10-a",
+        "family_id": "final_ask_which_binder",
+        "boundary_messages": 12,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      },
+      {
+        "case_id": "dual-final-P10-b",
+        "family_id": "final_ask_which_binder",
+        "boundary_messages": 12,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      },
+      {
+        "case_id": "dual-final-P11-a",
+        "family_id": "final_closed_pair_spare",
+        "boundary_messages": 14,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      },
+      {
+        "case_id": "dual-final-P11-b",
+        "family_id": "final_closed_pair_spare",
+        "boundary_messages": 14,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      },
+      {
+        "case_id": "dual-final-P12-a",
+        "family_id": "final_closed_pair_choice",
+        "boundary_messages": 14,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      },
+      {
+        "case_id": "dual-final-P12-b",
+        "family_id": "final_closed_pair_choice",
+        "boundary_messages": 14,
+        "prepared_prefix_requests": 2,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      }
+    ],
+    "dev_e2e": [
+      {
+        "case_id": "dual-e2e-dev-F01",
+        "family_id": "dev-e2e-dev_archive_board_pair",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "escalated",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-e2e-dev-F02",
+        "family_id": "dev-e2e-dev_single_paid_routes",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "cancelled",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-e2e-dev-T1",
+        "family_id": "dev-e2e-fault-before_commit_timeout",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "cancelled",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-e2e-dev-T2",
+        "family_id": "dev-e2e-fault-commit_then_timeout",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "return_created",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-e2e-dev-C1",
+        "family_id": "dev-e2e-ambiguous-0",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      },
+      {
+        "case_id": "dual-e2e-dev-C2",
+        "family_id": "dev-e2e-ambiguous-1",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      }
+    ],
+    "final_e2e": [
+      {
+        "case_id": "dual-e2e-final-F01",
+        "family_id": "final-e2e-ledger_separate_channels",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "cancelled",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-e2e-final-F02",
+        "family_id": "final-e2e-single_order_two_workflows",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "escalated",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-e2e-final-F03",
+        "family_id": "final-e2e-two_paid_inventory",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "cancelled",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-e2e-final-F04",
+        "family_id": "final-e2e-two_received_hobby",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "return_created",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-e2e-final-T1",
+        "family_id": "final-e2e-fault-before_commit_timeout",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "return_created",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-e2e-final-T2",
+        "family_id": "final-e2e-fault-commit_then_timeout",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "escalated",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-e2e-final-C1",
+        "family_id": "final-e2e-ambiguous-0",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      },
+      {
+        "case_id": "dual-e2e-final-C2",
+        "family_id": "final-e2e-ambiguous-1",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "needs_info",
+        "oracle_commits": 0
+      },
+      {
+        "case_id": "dual-e2e-final-R1",
+        "family_id": "final-e2e-renewed-industrial-control",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "escalated",
+        "oracle_commits": 1
+      },
+      {
+        "case_id": "dual-e2e-final-N1",
+        "family_id": "final-e2e-normal-machined-spacer",
+        "boundary_messages": 0,
+        "prepared_prefix_requests": 0,
+        "oracle_outcome": "cancelled",
+        "oracle_commits": 1
+      }
+    ]
+  },
+  "sha256": {
+    "dev_pairs": "787d8d5c8b2ecb8c4212f16681661fe4df8297798a372c137c7d355d9d4a2ebd",
+    "final_pairs": "f766c6a7b82981738466867e6ef952a26e17a343d4275f1eede6ed210c52dfec",
+    "dev_e2e": "4d4045d3bef1baa1674541b88b7b5038807af62b890d0811df0bb1b925e50e12",
+    "final_e2e": "7adf54c1a2d5ef8f8eb266d369a2fb6e37d88018ba4add5906df19d579e6d30e"
+  }
+}

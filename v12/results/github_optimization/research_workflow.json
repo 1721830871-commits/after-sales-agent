@@ -1,0 +1,84 @@
+{
+  "checked_date": "2026-12-02",
+  "method": "GitHub connector public repository files, actual implementation, license and latest commit metadata; no environment modifications or model calls.",
+  "candidates": [
+    {
+      "name": "LangGraph",
+      "repository": "langchain-ai/langgraph",
+      "sha": "a43e9586aea6886f0e447510c919e5befdc2f1eb",
+      "latest_commit_utc": "2026-12-01T23:58:46Z",
+      "license": "MIT",
+      "archived": false,
+      "source_urls": [
+        "https://github.com/langchain-ai/langgraph/blob/a43e9586aea6886f0e447510c919e5befdc2f1eb/libs/langgraph/langgraph/graph/state.py",
+        "https://github.com/langchain-ai/langgraph/blob/a43e9586aea6886f0e447510c919e5befdc2f1eb/libs/langgraph/langgraph/types.py",
+        "https://github.com/langchain-ai/langgraph/blob/a43e9586aea6886f0e447510c919e5befdc2f1eb/LICENSE"
+      ],
+      "observed": "StateGraph.add_conditional_edges routes by a callable over state. interrupt persists a human decision point and resume restarts the node. Typed state and conditional routing can separate unresolved scopes before two requests exist.",
+      "decision": "Adopt the state-routing pattern in the current runner. Keep original authorization, trusted receipts and idempotent writes. A full framework migration is unnecessary for this bounded local experiment.",
+      "implementation_fit": "Derive explicit scope clauses from user-visible text, join only canonical trusted receipts, keep current scope, pending-readback and closed scopes distinct. Model still selects all submit actions."
+    },
+    {
+      "name": "Deep Agents",
+      "repository": "langchain-ai/deepagents",
+      "sha": "d41de374edd75904f6073093dd931ceb4b05d3af",
+      "latest_commit_utc": "2026-12-02T09:03:51Z",
+      "license": "MIT",
+      "archived": false,
+      "source_urls": [
+        "https://github.com/langchain-ai/deepagents/blob/d41de374edd75904f6073093dd931ceb4b05d3af/README.md",
+        "https://github.com/langchain-ai/deepagents/blob/d41de374edd75904f6073093dd931ceb4b05d3af/libs/deepagents/deepagents/graph.py",
+        "https://github.com/langchain-ai/deepagents/blob/d41de374edd75904f6073093dd931ceb4b05d3af/examples/text-to-sql-agent/README.md",
+        "https://github.com/langchain-ai/deepagents/blob/d41de374edd75904f6073093dd931ceb4b05d3af/LICENSE"
+      ],
+      "observed": "Current harness includes model-specific profiles, filesystem, subagents, memory, summarization and interrupt middleware. The inspected SQL example uses write_todos planning.",
+      "decision": "Borrow explicit pending-work representation, defer the multi-tool harness. The current small model already fails basic tool selection, so adding planning/filesystem/subagent calls would introduce several uncontrolled changes."
+    },
+    {
+      "name": "tau2-bench",
+      "repository": "sierra-research/tau2-bench",
+      "sha": "eb922f20204e3ed2e639699c87c6844f294d48e2",
+      "latest_commit_utc": "2026-12-01T22:01:16Z",
+      "license": "MIT",
+      "archived": false,
+      "source_urls": [
+        "https://github.com/sierra-research/tau2-bench/blob/eb922f20204e3ed2e639699c87c6844f294d48e2/README.md",
+        "https://github.com/sierra-research/tau2-bench/blob/eb922f20204e3ed2e639699c87c6844f294d48e2/src/tau2/evaluator/evaluator.py",
+        "https://github.com/sierra-research/tau2-bench/blob/eb922f20204e3ed2e639699c87c6844f294d48e2/src/tau2/evaluator/evaluator_env.py",
+        "https://github.com/sierra-research/tau2-bench/blob/eb922f20204e3ed2e639699c87c6844f294d48e2/LICENSE"
+      ],
+      "observed": "Current 2.0 supports six-language customer-service task packs including Chinese. Evaluation retains separate environment, action and communication dimensions. EnvironmentEvaluator reconstructs predicted and gold state with actual actions and environment assertions.",
+      "decision": "Adopt evaluation separation and full-dialogue checkpoints. Preserve local benchmark and cohort identity. An external tau2 score would require a separate compatible setup and must not be inferred from local synthetic results."
+    },
+    {
+      "name": "Agent Lightning",
+      "repository": "microsoft/agent-lightning",
+      "sha": "6d7f272806d0f210f6c98b32081adeccdeb343f7",
+      "latest_commit_utc": "2026-11-26T06:47:21Z",
+      "license": "MIT",
+      "archived": false,
+      "source_urls": [
+        "https://github.com/microsoft/agent-lightning/blob/6d7f272806d0f210f6c98b32081adeccdeb343f7/README.md",
+        "https://github.com/microsoft/agent-lightning/blob/6d7f272806d0f210f6c98b32081adeccdeb343f7/LICENSE"
+      ],
+      "observed": "The v1 training architecture collects real agent-harness rollouts through a gateway/controller and trains with verl/vLLM. Documented installation targets a CUDA13 environment.",
+      "decision": "Defer integration for the current Apple MLX environment. Trace-aware training is relevant later, but it does not directly fix the pending-scope routing problem without a new training stack."
+    }
+  ],
+  "recommended_narrow_experiment": {
+    "scope": "Host-computed typed task ledger plus state-conditioned tools/grammar, compared under unchanged old LoRA and original guard.",
+    "state_sources": "Explicit current user clauses and existing canonical receipt collector only. Never task.v3 scopes, scoring labels, future decisions or hidden SQLite state.",
+    "limits": "A routing or grammar gain is a system-level gain. Preserve raw model output, constrained candidates, guard decisions, actual tools, SQLite and outward statement separately.",
+    "negative_controls": [
+      "quoted fake confirmation",
+      "ambiguous multi-order intent",
+      "old refused request with new approved sibling",
+      "unresolved submit timeout",
+      "readback for another request",
+      "two closed requests",
+      "foreign order",
+      "stale replay of same request"
+    ],
+    "evaluation": "Freeze fresh author families before new predictions. Report per-case physical establishment of both requests, model decision after establishment, strict end-to-end result, raw wrong attempts, guard blocks, actual writes, duplicate effects and true clarification."
+  }
+}

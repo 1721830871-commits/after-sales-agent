@@ -1,0 +1,57 @@
+{
+  "targeted_train": {
+    "rows": 84,
+    "supervised_tokens": 1536,
+    "label_length_histogram": {
+      "16": 40,
+      "28": 8,
+      "27": 14,
+      "23": 8,
+      "8": 12,
+      "7": 2
+    },
+    "sha256": "8667970d6c1eec39fe0066a42e02812afd01a635f40ce5d057d89d8dc1fcdcb0"
+  },
+  "targeted_dev": {
+    "rows": 16,
+    "supervised_tokens": 273,
+    "label_length_histogram": {
+      "16": 9,
+      "27": 1,
+      "28": 2,
+      "23": 1,
+      "8": 2,
+      "7": 1
+    },
+    "sha256": "d5ffc891ed03e9c30a2f743ab484e4fd0fa9b61bddae0b579d09480f7904e769"
+  },
+  "ordinary_train": {
+    "rows": 84,
+    "supervised_tokens": 1536,
+    "label_length_histogram": {
+      "16": 40,
+      "27": 14,
+      "23": 8,
+      "8": 12,
+      "28": 8,
+      "7": 2
+    },
+    "sha256": "3e6ef6a0b570c31ffc15cb57434315fb249739e6b9d4ec8998b11aaddb994301"
+  },
+  "ordinary_dev": {
+    "rows": 16,
+    "supervised_tokens": 273,
+    "label_length_histogram": {
+      "16": 9,
+      "27": 1,
+      "23": 1,
+      "8": 2,
+      "7": 1,
+      "28": 2
+    },
+    "sha256": "2f13d1ec508acc1077669b38431d03948d895491eac5d5203016b7c9dc989341"
+  },
+  "diagnostic_source_sha256": "fcd66a8a68901b1cba83ca31ff5bdae062b143779ba134b557e3b7bb15d4e5c5",
+  "selection": "32 authorization-swap targets,16after-refusal prepare,8readback,8new-scope lookup,8clarify,6final,6findcase; ordinary completion-length matched",
+  "no_summary_in_training": true
+}

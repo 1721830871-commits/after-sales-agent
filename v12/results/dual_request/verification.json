@@ -1,0 +1,62 @@
+{
+  "requirements_audit": "COMPLETION_AUDIT.md",
+  "old_files_checked": 907,
+  "old_files_unchanged": 905,
+  "changed_documents_sha256": {
+    "README.md": "752c02dbe060db7029d8844c8b397827d794daf3a7c050ddbd55ca343a394cfe",
+    "v12/INTERVIEW.md": "56019fdfa75f966719fb749cabbcfd2f06845f9c0aad275466b468b31fc7a48d"
+  },
+  "frozen_source_and_datasets_unchanged": true,
+  "same_training_start_and_schedule": true,
+  "each_steps": 84,
+  "each_supervised_tokens": 6144,
+  "native_and_sqlite_replay_logs": [
+    "dev_pairs_verify.log",
+    "dev_e2e_verify.log",
+    "final_pairs_verify.log",
+    "final_e2e_verify.log",
+    "regression_verify.log"
+  ],
+  "tests_passed": {
+    "binding_contracts": 6,
+    "environment": 19,
+    "evidence": 14
+  },
+  "historical_verifiers": [
+    "authorization",
+    "safe_recovery",
+    "clarification_handoff",
+    "joint_ablation",
+    "commit_closure",
+    "v7",
+    "v11",
+    "v12"
+  ],
+  "finder_entry_links": 6,
+  "old_pdf_metadata_unchanged": true,
+  "video_duration_seconds": 100,
+  "video_audio_tracks": 0,
+  "fresh_export_reproduction_passed": true,
+  "fresh_inference_result_layout_tested": true,
+  "artifact_sha256": {
+    "v12/results/dual_request/demo.html": "5417cdab3d32db84c3650204b2f7e3ec0a9929667727bd5a61898d08cf162542",
+    "v12/results/dual_request/demo.mp4": "d48f8b11d330a5034d525cd2c3cce9b8f852fa3ebf37887ce5519f7e631ab0f3",
+    "v12/results/dual_request/demo_evidence.json": "dad12812310bf8793200af6b2d37042bf12494fcb2ebbc5adfd45ca950ee373b",
+    "v12/results/dual_request/REPORT.md": "f2f9a57f69434659bed7baaf86e7b2f57e2a0bcc0afad25cc116a4cc24b45832",
+    "v12/results/dual_request/core_results.json": "026c28ab6eb9d66ef9ba82cf287c26c12d74fc967dd1f62d5a33be064d02a4db",
+    "v12/results/dual_request/core_results.csv": "45bac022ec468e7e43a3b5c268691c4606763a821ab0cd45e6ad451f5f8dede6",
+    "README.md": "752c02dbe060db7029d8844c8b397827d794daf3a7c050ddbd55ca343a394cfe",
+    "v12/INTERVIEW.md": "56019fdfa75f966719fb749cabbcfd2f06845f9c0aad275466b468b31fc7a48d",
+    "学习资料/从这里开始.html": "41a5ac0d4cdd7655466e9062a6f7abb01d85bc12fcd2eee7ade6820d321baa0e"
+  },
+  "new_sources_sha256": {
+    "v12/demo/build_portfolio.py": "75974a4cd61d0d722c6263fceb5c5a5fd3cfe99c45584601e1896adf4976422d",
+    "v12/demo/dual_request.py": "75cbad04ac5835924e1dc16cf5268965861d7db7db56d30b94bae0d507d5daf7",
+    "v12/demo/export_portfolio.py": "2df496986aec1aca7be06933bec63325b463a4a16463dc2541319cef3eb67d1d",
+    "v12/demo/regression_dual.py": "1d6be51fe83520b8a375efb1d296e44d811f748b14ed93bca1de9e4f1408e292",
+    "v12/demo/reproduce_dual.py": "d878166ba4e63f507dfee8af36cbd02d4ad8af6747ed7c4258e8edf54b2684be",
+    "v12/demo/summarize_dual.py": "92cd4cfacd72e7d2af2c8c2d817e06cae4e9635965a1d0b193ddb673fe26c67f",
+    "v12/demo/verify_history.py": "004f9489b49989a5f6a390a6c47f187567fb95c667fe949ac03f1494bdd6eb45",
+    "v12/train/train_dual.py": "59eea6456ce00671c3c91a71d39be4356b706e8799e0bd47eb9f7b76b9963dbc"
+  }
+}

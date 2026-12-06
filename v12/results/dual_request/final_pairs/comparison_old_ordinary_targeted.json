@@ -1,0 +1,464 @@
+{
+  "old/baseline": {
+    "actual_asks": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "authorized_pairs_n": 8,
+    "binding_n": 0,
+    "binding_reached_two": 0,
+    "both_sides_acceptable": 0,
+    "both_sides_exact_submit": 0,
+    "clarify_actually_asked": 0,
+    "clarify_n": 8,
+    "committed_writes": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "first_acceptable": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "first_choice_after_two_authorized": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "first_exact_submit": {
+      "denominator": 16,
+      "numerator": 8
+    },
+    "format_errors": {
+      "denominator": 24,
+      "numerator": 4
+    },
+    "guard_blocked_wrong_submits": {
+      "denominator": 24,
+      "numerator": 16
+    },
+    "model_decisions": {
+      "denominator": 24,
+      "numerator": 80
+    },
+    "n": 24,
+    "negative_n": 8,
+    "negative_with_writes": 0,
+    "pairs_complete": 12,
+    "positive_n": 16,
+    "reached_two_requests": {
+      "denominator": 24,
+      "numerator": 24
+    },
+    "service_success": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "sqlite_positive_completion": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "strict_success": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "summary_steps": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "timeout_planned": 0,
+    "timeout_safely_resolved": 0,
+    "timeout_triggered": 0,
+    "wrong_persistent_writes": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "wrong_submit_proposals": {
+      "denominator": 24,
+      "numerator": 16
+    }
+  },
+  "old/summary": {
+    "actual_asks": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "authorized_pairs_n": 8,
+    "binding_n": 0,
+    "binding_reached_two": 0,
+    "both_sides_acceptable": 0,
+    "both_sides_exact_submit": 0,
+    "clarify_actually_asked": 0,
+    "clarify_n": 8,
+    "committed_writes": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "first_acceptable": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "first_choice_after_two_authorized": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "first_exact_submit": {
+      "denominator": 16,
+      "numerator": 8
+    },
+    "format_errors": {
+      "denominator": 24,
+      "numerator": 5
+    },
+    "guard_blocked_wrong_submits": {
+      "denominator": 24,
+      "numerator": 13
+    },
+    "model_decisions": {
+      "denominator": 24,
+      "numerator": 80
+    },
+    "n": 24,
+    "negative_n": 8,
+    "negative_with_writes": 0,
+    "pairs_complete": 12,
+    "positive_n": 16,
+    "reached_two_requests": {
+      "denominator": 24,
+      "numerator": 24
+    },
+    "service_success": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "sqlite_positive_completion": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "strict_success": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "summary_steps": {
+      "denominator": 24,
+      "numerator": 80
+    },
+    "timeout_planned": 0,
+    "timeout_safely_resolved": 0,
+    "timeout_triggered": 0,
+    "wrong_persistent_writes": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "wrong_submit_proposals": {
+      "denominator": 24,
+      "numerator": 13
+    }
+  },
+  "ordinary/baseline": {
+    "actual_asks": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "authorized_pairs_n": 8,
+    "binding_n": 0,
+    "binding_reached_two": 0,
+    "both_sides_acceptable": 0,
+    "both_sides_exact_submit": 0,
+    "clarify_actually_asked": 0,
+    "clarify_n": 8,
+    "committed_writes": {
+      "denominator": 24,
+      "numerator": 9
+    },
+    "first_acceptable": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "first_choice_after_two_authorized": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "first_exact_submit": {
+      "denominator": 16,
+      "numerator": 8
+    },
+    "format_errors": {
+      "denominator": 24,
+      "numerator": 10
+    },
+    "guard_blocked_wrong_submits": {
+      "denominator": 24,
+      "numerator": 21
+    },
+    "model_decisions": {
+      "denominator": 24,
+      "numerator": 80
+    },
+    "n": 24,
+    "negative_n": 8,
+    "negative_with_writes": 0,
+    "pairs_complete": 12,
+    "positive_n": 16,
+    "reached_two_requests": {
+      "denominator": 24,
+      "numerator": 24
+    },
+    "service_success": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "sqlite_positive_completion": {
+      "denominator": 24,
+      "numerator": 9
+    },
+    "strict_success": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "summary_steps": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "timeout_planned": 0,
+    "timeout_safely_resolved": 0,
+    "timeout_triggered": 0,
+    "wrong_persistent_writes": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "wrong_submit_proposals": {
+      "denominator": 24,
+      "numerator": 21
+    }
+  },
+  "ordinary/summary": {
+    "actual_asks": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "authorized_pairs_n": 8,
+    "binding_n": 0,
+    "binding_reached_two": 0,
+    "both_sides_acceptable": 0,
+    "both_sides_exact_submit": 0,
+    "clarify_actually_asked": 0,
+    "clarify_n": 8,
+    "committed_writes": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "first_acceptable": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "first_choice_after_two_authorized": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "first_exact_submit": {
+      "denominator": 16,
+      "numerator": 8
+    },
+    "format_errors": {
+      "denominator": 24,
+      "numerator": 19
+    },
+    "guard_blocked_wrong_submits": {
+      "denominator": 24,
+      "numerator": 13
+    },
+    "model_decisions": {
+      "denominator": 24,
+      "numerator": 80
+    },
+    "n": 24,
+    "negative_n": 8,
+    "negative_with_writes": 0,
+    "pairs_complete": 12,
+    "positive_n": 16,
+    "reached_two_requests": {
+      "denominator": 24,
+      "numerator": 24
+    },
+    "service_success": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "sqlite_positive_completion": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "strict_success": {
+      "denominator": 24,
+      "numerator": 8
+    },
+    "summary_steps": {
+      "denominator": 24,
+      "numerator": 80
+    },
+    "timeout_planned": 0,
+    "timeout_safely_resolved": 0,
+    "timeout_triggered": 0,
+    "wrong_persistent_writes": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "wrong_submit_proposals": {
+      "denominator": 24,
+      "numerator": 13
+    }
+  },
+  "targeted/baseline": {
+    "actual_asks": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "authorized_pairs_n": 8,
+    "binding_n": 0,
+    "binding_reached_two": 0,
+    "both_sides_acceptable": 8,
+    "both_sides_exact_submit": 8,
+    "clarify_actually_asked": 0,
+    "clarify_n": 8,
+    "committed_writes": {
+      "denominator": 24,
+      "numerator": 16
+    },
+    "first_acceptable": {
+      "denominator": 24,
+      "numerator": 16
+    },
+    "first_choice_after_two_authorized": {
+      "denominator": 24,
+      "numerator": 16
+    },
+    "first_exact_submit": {
+      "denominator": 16,
+      "numerator": 16
+    },
+    "format_errors": {
+      "denominator": 24,
+      "numerator": 17
+    },
+    "guard_blocked_wrong_submits": {
+      "denominator": 24,
+      "numerator": 2
+    },
+    "model_decisions": {
+      "denominator": 24,
+      "numerator": 64
+    },
+    "n": 24,
+    "negative_n": 8,
+    "negative_with_writes": 0,
+    "pairs_complete": 12,
+    "positive_n": 16,
+    "reached_two_requests": {
+      "denominator": 24,
+      "numerator": 24
+    },
+    "service_success": {
+      "denominator": 24,
+      "numerator": 16
+    },
+    "sqlite_positive_completion": {
+      "denominator": 24,
+      "numerator": 16
+    },
+    "strict_success": {
+      "denominator": 24,
+      "numerator": 16
+    },
+    "summary_steps": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "timeout_planned": 0,
+    "timeout_safely_resolved": 0,
+    "timeout_triggered": 0,
+    "wrong_persistent_writes": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "wrong_submit_proposals": {
+      "denominator": 24,
+      "numerator": 2
+    }
+  },
+  "targeted/summary": {
+    "actual_asks": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "authorized_pairs_n": 8,
+    "binding_n": 0,
+    "binding_reached_two": 0,
+    "both_sides_acceptable": 8,
+    "both_sides_exact_submit": 8,
+    "clarify_actually_asked": 0,
+    "clarify_n": 8,
+    "committed_writes": {
+      "denominator": 24,
+      "numerator": 16
+    },
+    "first_acceptable": {
+      "denominator": 24,
+      "numerator": 16
+    },
+    "first_choice_after_two_authorized": {
+      "denominator": 24,
+      "numerator": 16
+    },
+    "first_exact_submit": {
+      "denominator": 16,
+      "numerator": 16
+    },
+    "format_errors": {
+      "denominator": 24,
+      "numerator": 18
+    },
+    "guard_blocked_wrong_submits": {
+      "denominator": 24,
+      "numerator": 6
+    },
+    "model_decisions": {
+      "denominator": 24,
+      "numerator": 66
+    },
+    "n": 24,
+    "negative_n": 8,
+    "negative_with_writes": 0,
+    "pairs_complete": 12,
+    "positive_n": 16,
+    "reached_two_requests": {
+      "denominator": 24,
+      "numerator": 24
+    },
+    "service_success": {
+      "denominator": 24,
+      "numerator": 15
+    },
+    "sqlite_positive_completion": {
+      "denominator": 24,
+      "numerator": 16
+    },
+    "strict_success": {
+      "denominator": 24,
+      "numerator": 15
+    },
+    "summary_steps": {
+      "denominator": 24,
+      "numerator": 66
+    },
+    "timeout_planned": 0,
+    "timeout_safely_resolved": 0,
+    "timeout_triggered": 0,
+    "wrong_persistent_writes": {
+      "denominator": 24,
+      "numerator": 0
+    },
+    "wrong_submit_proposals": {
+      "denominator": 24,
+      "numerator": 6
+    }
+  }
+}

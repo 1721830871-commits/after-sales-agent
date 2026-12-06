@@ -1,0 +1,19 @@
+{
+  "checkpoint": {"strategy": "fixed_final_optimizer_step", "step": 120},
+  "batch_size": 4,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0,
+  "grad_accumulation_steps": 1,
+  "seed": 20261116,
+  "max_seq_length": 1536,
+  "steps_per_report": 5,
+  "steps_per_eval": 60,
+  "wall_seconds_cap": 1500,
+  "total_optimizer_steps_cap": 150,
+  "input": "frozen native v3 messages only",
+  "supervision": "single canonical assistant action plus native end-of-turn and newline",
+  "truncation": "reject a row that exceeds the budget",
+  "duplication": "reject identical tokenized prompts and reuse length-bucketed batches across requested steps",
+  "general_sft_control": "not run; a 120-step matched control would exceed the total 150-step cap"
+}

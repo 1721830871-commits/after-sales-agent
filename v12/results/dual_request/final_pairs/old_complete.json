@@ -1,0 +1,65 @@
+{
+  "loads": [
+    {
+      "model": {
+        "adapter_files": {
+          "adapter_config.json": "2a7af9e30518fce2eb1067bf69e2fbb989619fd910deacc588e8d5cb30a4fd14",
+          "adapters.safetensors": "de479657d99d0577fdb87ac24fee6800a1ebc5010a1e0e1b8843dee2a2a3c77b"
+        },
+        "arm": "qwen25_lora",
+        "asset_check_seconds": 0.346792,
+        "available_adapters": {
+          "old": "de479657d99d0577fdb87ac24fee6800a1ebc5010a1e0e1b8843dee2a2a3c77b",
+          "target": "de479657d99d0577fdb87ac24fee6800a1ebc5010a1e0e1b8843dee2a2a3c77b"
+        },
+        "chat_template_strategy": "checkpoint_native",
+        "cold_init_scope": "fresh model initialization and tokenizer loading; excludes asset hash checks, Python imports, and OS-cache conditions",
+        "cold_init_seconds": 0.267941,
+        "device": {
+          "architecture": "applegpu_g17g",
+          "device_name": "Apple M5",
+          "max_buffer_length": 9534832640,
+          "max_recommended_working_set_size": 12713115648,
+          "memory_size": 17179869184,
+          "resource_limit": 499000
+        },
+        "enable_thinking": null,
+        "eos_token_ids": [
+          151643,
+          151645
+        ],
+        "files": {
+          "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+          "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+          "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+          "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+        },
+        "machine": "arm64",
+        "max_tokens": 80,
+        "memory_scope": "process-local MLX allocator bytes, including loaded weights; excludes process RSS and OS file cache",
+        "mlx_active_after_init_bytes": 988065544,
+        "mlx_peak_at_init_bytes": 988066200,
+        "mlx_peak_observed_bytes": 988066200,
+        "native_chat_template": true,
+        "precision": "bfloat16 + existing LoRA",
+        "repository": "Qwen/Qwen2.5-0.5B-Instruct",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+        "runtime": {
+          "mlx": "0.32.4",
+          "mlx-lm": "0.32.2",
+          "numpy": "2.5.4",
+          "transformers": "5.23.0"
+        },
+        "sampled_decisions": 0,
+        "sampling": "greedy",
+        "seed": 20261116,
+        "template_probe": null,
+        "trust_remote_code": false
+      },
+      "seconds": 1.398551
+    }
+  ],
+  "seconds": 45.79107695771381,
+  "sha256": "5b47df08cd1a8476fecde573f141ca5f8bbaff318792ac5a5472720d948fe261"
+}

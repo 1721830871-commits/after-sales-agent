@@ -1,0 +1,7 @@
+{
+  "actual_supervised_tokens": 6144,
+  "adapter_sha256": "c0b29f5a4ae7dd980047ddd7d8660bb558f31ae05075322f509d0ffffc4533d4",
+  "optimizer_steps": 84,
+  "status": "complete",
+  "wall_seconds": 71.4288
+}

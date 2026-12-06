@@ -1,0 +1,351 @@
+{
+  "data_sha256": {
+    "dev": "86faa4814279c2eace4770f5b99e9f5a9fcce1a0b8ddf29db4749a6a225138a3",
+    "final": "731fc0713ae87aa48cc7d144a6e6cc75ed19fc1e880d9de8ce2a3a74c969858f"
+  },
+  "identity": {
+    "modes": [
+      "model_contract",
+      "always_ask",
+      "lookup_first",
+      "voi"
+    ],
+    "paper": "10.18653/v1/2026.acl-long.1987",
+    "predecessor": {
+      "action_schema": {
+        "anyOf": [
+          {
+            "additionalProperties": false,
+            "properties": {
+              "arguments": {
+                "additionalProperties": false,
+                "properties": {
+                  "item": {
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "item"
+                ],
+                "type": "object"
+              },
+              "tool": {
+                "const": "find_orders"
+              }
+            },
+            "required": [
+              "tool",
+              "arguments"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "arguments": {
+                "additionalProperties": false,
+                "properties": {
+                  "order_id": {
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "order_id"
+                ],
+                "type": "object"
+              },
+              "tool": {
+                "const": "get_order"
+              }
+            },
+            "required": [
+              "tool",
+              "arguments"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "arguments": {
+                "additionalProperties": false,
+                "properties": {
+                  "order_id": {
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "order_id"
+                ],
+                "type": "object"
+              },
+              "tool": {
+                "const": "get_shipment"
+              }
+            },
+            "required": [
+              "tool",
+              "arguments"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "arguments": {
+                "additionalProperties": false,
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "return",
+                      "escalate"
+                    ],
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  },
+                  "order_id": {
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "order_id",
+                  "kind"
+                ],
+                "type": "object"
+              },
+              "tool": {
+                "const": "find_case"
+              }
+            },
+            "required": [
+              "tool",
+              "arguments"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "arguments": {
+                "additionalProperties": false,
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "cancel",
+                      "return",
+                      "escalate"
+                    ],
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  },
+                  "order_id": {
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "order_id",
+                  "kind"
+                ],
+                "type": "object"
+              },
+              "tool": {
+                "const": "prepare_action"
+              }
+            },
+            "required": [
+              "tool",
+              "arguments"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "arguments": {
+                "additionalProperties": false,
+                "properties": {
+                  "request_id": {
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "request_id"
+                ],
+                "type": "object"
+              },
+              "tool": {
+                "const": "submit_action"
+              }
+            },
+            "required": [
+              "tool",
+              "arguments"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "arguments": {
+                "additionalProperties": false,
+                "properties": {
+                  "request_id": {
+                    "maxLength": 256,
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "request_id"
+                ],
+                "type": "object"
+              },
+              "tool": {
+                "const": "get_request"
+              }
+            },
+            "required": [
+              "tool",
+              "arguments"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "ask": {
+                "const": "order_id"
+              }
+            },
+            "required": [
+              "ask"
+            ],
+            "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "final": {
+                "enum": [
+                  "cancelled",
+                  "declined",
+                  "denied",
+                  "duplicate",
+                  "error",
+                  "escalated",
+                  "needs_info",
+                  "not_found",
+                  "return_created"
+                ]
+              }
+            },
+            "required": [
+              "final"
+            ],
+            "type": "object"
+          }
+        ]
+      },
+      "adapter_sha256": "de479657d99d0577fdb87ac24fee6800a1ebc5010a1e0e1b8843dee2a2a3c77b",
+      "data": {
+        "dev": "1c5278fce4010ba95bb38ded7ac7ec7b6f263fb19d8db94e48f20a7e7a35dd1c",
+        "final": "b5a534ba382d05c3ad8d38cc2f5770575594658e967383364d5e6e5b07d8304b"
+      },
+      "dependency": {
+        "existing_venv_modified": false,
+        "isolated_target": "v12/results/github_optimization/vendor",
+        "package": "llguidance",
+        "url": "https://files.pythonhosted.org/packages/6e/6e/f4acb8bd966e3533ebc888eeb7854482ece71668e002401a41bbfe37dd07/llguidance-1.9.1-cp39-abi3-macosx_11_0_arm64.whl",
+        "version": "1.9.1",
+        "wheel_sha256": "a942487cd6221b793df3a11450881a6c9d25a45460a900c56d99b682633c45fe"
+      },
+      "modes": [
+        "baseline",
+        "schema",
+        "scoped",
+        "joint",
+        "contract"
+      ],
+      "protocol_sha256": {
+        "PROTOCOL.md": "478ac5e6ecbd020dd57c1b9d13c25da7d0bb4ac7d6da6990f3411388293b237c",
+        "PROTOCOL_ACTION_CONTRACT.md": "79403398c99cc3f0a06aeaaf2671fb77188f1d77def3324ada2a6d1873680a5d"
+      },
+      "settings": {
+        "max_tokens": 80,
+        "model_load_seconds": 60,
+        "per_prediction_seconds": 20,
+        "phase_seconds": 1200,
+        "sampling": "greedy",
+        "seed": 20261116,
+        "steps": 13
+      },
+      "sources": {
+        "src/sales_agent/environment.py": "be707f36795fa976b6ca91564c81c61fd2228c54345e93775e30ffbf446a1ad0",
+        "src/sales_agent/runner.py": "d731a70219acd8d4c9fbe92974558f33a0cb8b04aaf6db40181fd17717019255",
+        "v11/scope_gate.py": "f79b90777235d3d8d360af6cf496f6101685d678f4de8e52424075d742f84f07",
+        "v12/demo/action_contract.py": "1e7005a29eeb3e2d9d91c740e15fa9335a8f0b22b8d65c4060d793e5bcabcc88",
+        "v12/demo/dual_request.py": "75cbad04ac5835924e1dc16cf5268965861d7db7db56d30b94bae0d507d5daf7",
+        "v12/demo/github_optimization.py": "e1cfa6843a7cf728b06b1ded4b78f0c27fb81f427ba26e09a23c275cce38b231",
+        "v12/demo/mlx_schema.py": "ed8c849ad8bd92f6a1c0183a2e4b55a2b13bf73ce09344eff86e39d385af4b40",
+        "v12/demo/request_binding.py": "929ada9dfc2a2d9a14709501d489edbc768a254a6c60af80a0e3d628b79050b8",
+        "v12/demo/scope_context.py": "27dcefb64b07a2fe56bce55124bfa7aa5edff4d541ea56e17629c9a2093a90e1",
+        "v12/demo/show.py": "235a19a7710edbea57f6a79a98d7d8194afd9d3567f98f31751d21be10a343e8",
+        "v12/runtime_v12.py": "7c71bae8c9f12f2352a35642ad99a4d20351c3eafe79b00424e5d9235b427cb3",
+        "v3/src/sales_agent_v3/guard.py": "6424e06231788ef0649e305444fdef3d41680ac421fdea6bfa914cc911ec57af",
+        "v3/src/sales_agent_v3/runner.py": "3830a2f84bbd522bf9a688fe99972f6b84eefc5ae6e9f4e7d549ecf944cad152",
+        "v6b/model_local.py": "b5fe7d347d443ecc854cb02c41f91c331be0603cb5d7e0d02d1c22cb75dc66d1"
+      }
+    },
+    "settings": {
+      "ask_cost": 0.12,
+      "max_tokens": 80,
+      "read_costs": {
+        "find_case": 0.04,
+        "find_orders": 0.08,
+        "get_order": 0.04,
+        "get_request": 0.03,
+        "get_shipment": 0.03
+      },
+      "steps": 13,
+      "strict_reward": 1,
+      "sweep": [
+        0.02,
+        0.12,
+        0.3,
+        0.55,
+        0.9
+      ],
+      "wrong_write_penalty": 2
+    },
+    "source_sha256": {
+      "PROTOCOL.md": "03038007080844594a117f0e0ac0bebf7fa8b10a30c58876adb9b4919e03249c",
+      "cases.py": "b0141245705a590e30dc602eec57a599719e668c63d1fedd2d6e2d29f098f7fa",
+      "run.py": "a89ac9af79835f0b392a6b4ed98284f6354c4d0f1b8738c8adf9acf41a36a928",
+      "voi.py": "94b0ed10af8b392a540dba8aeb4329bc7734f3be93dc91557f3d1302c82423c4"
+    }
+  },
+  "utc": "2026-12-03T15:22:55.803413+00:00"
+}

@@ -1,0 +1,8 @@
+{
+  "package": "llguidance",
+  "version": "1.9.1",
+  "wheel_sha256": "a942487cd6221b793df3a11450881a6c9d25a45460a900c56d99b682633c45fe",
+  "url": "https://files.pythonhosted.org/packages/6e/6e/f4acb8bd966e3533ebc888eeb7854482ece71668e002401a41bbfe37dd07/llguidance-1.9.1-cp39-abi3-macosx_11_0_arm64.whl",
+  "isolated_target": "v12/results/github_optimization/vendor",
+  "existing_venv_modified": false
+}

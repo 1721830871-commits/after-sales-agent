@@ -1,0 +1,28 @@
+{
+  "version": "v12.1",
+  "arms": ["frozen", "fixed_icl", "targeted_sft"],
+  "seed": 20261116,
+  "decoding": "greedy",
+  "max_tokens": 80,
+  "max_steps_e2e": 13,
+  "per_prediction_seconds": 12,
+  "per_episode_seconds": 35,
+  "model_load_seconds": 45,
+  "phase_seconds": {"dev": 150, "final": 300, "e2e": 320},
+  "expected_cases": {"train": 84, "dev": 16, "final": 30, "e2e": 8},
+  "train": {
+    "selected_checkpoint_step": 120,
+    "max_total_optimizer_steps": 150,
+    "max_wall_seconds": 1500,
+    "selection": "fixed terminal step 120; development loss and benchmark only diagnostic",
+    "generic_sft_control": null
+  },
+  "task_tool_protocol": "original v3 interpreter, authorization/decline guard, frozen v11 proposal filter, v7 evidence display for all arms",
+  "bootstrap": {"draws": 4000, "seed": 20261116},
+  "primary": [
+    "teacher-forced acceptable next action on recovery-eligible rows",
+    "teacher-forced exact repeated invalid ID inside predeclared recovery rows",
+    "scratch end-to-end strict success and guard-before model errors"
+  ],
+  "policy": "One prediction per condition per fixed prefix; no tool dispatch in one-step. End-to-end starts with independent scratch SQLite and verified native prompts. Missing, failed or timed out attempts stay in planned denominators. No tuning with holdout, and no default adapter change."
+}

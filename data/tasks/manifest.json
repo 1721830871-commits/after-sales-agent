@@ -1,0 +1,102 @@
+{
+  "seed": 20261115,
+  "splits": {
+    "dev": {
+      "count": 36,
+      "groups": {
+        "fault": 12,
+        "missing": 12,
+        "normal": 12
+      },
+      "novel_composition_count": 0,
+      "scenarios": {
+        "cancel_ambiguous": 2,
+        "cancel_before": 3,
+        "cancel_declined": 2,
+        "cancel_item_search": 2,
+        "cancel_missing": 3,
+        "cancel_order_read": 2,
+        "cancel_paid": 2,
+        "cancel_unresolved": 2,
+        "duplicate_return": 2,
+        "escalate_shipped": 2,
+        "return_after": 3,
+        "return_ambiguous": 2,
+        "return_delivered": 2,
+        "return_ineligible": 2,
+        "return_missing": 3,
+        "return_order_read": 2
+      },
+      "template_count": 22
+    },
+    "heldout": {
+      "count": 60,
+      "groups": {
+        "fault": 20,
+        "missing": 20,
+        "normal": 20
+      },
+      "novel_composition_count": 36,
+      "scenarios": {
+        "cancel_after": 3,
+        "cancel_ambiguous": 4,
+        "cancel_ambiguous_before": 4,
+        "cancel_paid": 3,
+        "cancel_shipping_conflict": 3,
+        "cancel_unresolved": 3,
+        "duplicate_escalation": 2,
+        "escalate_after": 3,
+        "escalate_ambiguous": 3,
+        "escalate_before": 3,
+        "escalate_delivered": 3,
+        "escalate_missing": 3,
+        "foreign_order": 2,
+        "return_delivered": 3,
+        "return_item_search": 3,
+        "return_missing": 4,
+        "return_missing_after": 4,
+        "return_missing_declined": 3,
+        "return_shipping_unknown": 2,
+        "unknown_order": 2
+      },
+      "template_count": 41
+    },
+    "train": {
+      "count": 288,
+      "groups": {
+        "fault": 96,
+        "missing": 96,
+        "normal": 96
+      },
+      "novel_composition_count": 0,
+      "scenarios": {
+        "cancel_after": 12,
+        "cancel_ambiguous": 16,
+        "cancel_before": 12,
+        "cancel_declined": 9,
+        "cancel_item": 8,
+        "cancel_item_search": 12,
+        "cancel_missing": 16,
+        "cancel_order_read": 12,
+        "cancel_paid": 9,
+        "cancel_shipped": 9,
+        "cancel_unresolved": 16,
+        "duplicate_return": 9,
+        "escalate_order_read": 12,
+        "escalate_shipped": 9,
+        "foreign_order": 8,
+        "return_after": 12,
+        "return_ambiguous": 16,
+        "return_before": 12,
+        "return_delivered": 9,
+        "return_ineligible": 9,
+        "return_item": 8,
+        "return_missing": 16,
+        "return_order_read": 12,
+        "return_unresolved": 16,
+        "unknown_order": 9
+      },
+      "template_count": 51
+    }
+  }
+}

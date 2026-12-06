@@ -1,0 +1,17 @@
+{
+  "protocol_version": "v10.1",
+  "arms": ["baseline", "validator"],
+  "model_arm": "qwen25_lora",
+  "guarded_prefix": true,
+  "prompt_mode": "v3_system_plus_five_examples",
+  "decode": "greedy",
+  "seed": 20261116,
+  "max_prefix_plus_next_steps": 13,
+  "max_generated_steps_per_case": 1,
+  "max_tokens": 80,
+  "prediction_seconds": 12,
+  "model_load_seconds": 45,
+  "phase_seconds": {"dev": 150, "final": 240},
+  "intervention": "post-generation veto only for prepare_action and submit_action, original proposal preserved",
+  "bootstrap": {"draws": 4000, "seed": 20261116}
+}

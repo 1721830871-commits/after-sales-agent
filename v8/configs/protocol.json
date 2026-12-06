@@ -1,0 +1,17 @@
+{
+  "protocol_version": "v8.1",
+  "arms": ["baseline", "hint"],
+  "guarded": true,
+  "prompt_mode": "v3_system_plus_five_examples",
+  "decode": "greedy",
+  "seed": 20261116,
+  "max_steps": 13,
+  "max_tokens": 80,
+  "task_seconds": 35,
+  "model_load_seconds": 45,
+  "phase_seconds": {"dev": 200, "final": 420},
+  "bootstrap": {"draws": 4000, "seed": 20261116},
+  "hint_max_chars": 280,
+  "intervention": "one transient structured reminder appended to the current visible user message",
+  "arm_order": "baseline then hint, same case order"
+}

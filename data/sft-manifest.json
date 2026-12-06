@@ -1,0 +1,22 @@
+{
+  "seed": 20261115,
+  "prompt_mode": "few",
+  "supervision": "每个前缀只监督末尾一条 assistant 动作及 EOS",
+  "splits": {
+    "train": {
+      "episodes": 288,
+      "examples": 1586,
+      "sha256": "9a6799f3b0bc68daf99dd5e73a9d3d0590384946ed771610284c37de3baf3527"
+    },
+    "valid": {
+      "episodes": 36,
+      "examples": 211,
+      "sha256": "aa84d15bde26df6cfda8ba275b37b9345cb907200c5ce0aa7f52696b2f218d6d"
+    }
+  },
+  "tasks_sha256": {
+    "train": "963429664074a4edd8dd83751d57e9fcd3968c929c40adf37e7ff16b5c755ccd",
+    "dev": "72d3f5d7278cd535dcec10e982c37e6de9845c5cd8d1c7b541cd2712a7875d18",
+    "heldout": "07b4548dc2abc777152efa132a17efe9775449883d07fbb0312c39782e4feb38"
+  }
+}

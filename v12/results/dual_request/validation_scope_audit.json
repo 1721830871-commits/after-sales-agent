@@ -1,0 +1,12 @@
+{
+  "ordinary": {
+    "validation_examples": 16,
+    "id_normalized_train_overlap": 0,
+    "overlapping_task_ids": []
+  },
+  "targeted": {
+    "validation_examples": 16,
+    "id_normalized_train_overlap": 0,
+    "overlapping_task_ids": []
+  }
+}

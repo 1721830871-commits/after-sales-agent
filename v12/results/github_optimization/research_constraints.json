@@ -1,0 +1,67 @@
+{
+  "checked_date": "2026-12-02",
+  "local_runtime": {
+    "mlx-lm": "0.32.2",
+    "mlx": "0.32.4",
+    "transformers": "5.23.0",
+    "python": "3.12"
+  },
+  "selected": {
+    "project": "guidance-ai/llguidance",
+    "license": "MIT",
+    "version": "1.9.1",
+    "github_sha": "4b1bdd7eaab212dacdbcebcd71ad84d194dfc629",
+    "github_commit_date": "2026-11-18",
+    "wheel": "llguidance-1.9.1-cp39-abi3-macosx_11_0_arm64.whl",
+    "wheel_sha256": "a942487cd6221b793df3a11450881a6c9d25a45460a900c56d99b682633c45fe",
+    "wheel_url": "https://files.pythonhosted.org/packages/6e/6e/f4acb8bd966e3533ebc888eeb7854482ece71668e002401a41bbfe37dd07/llguidance-1.9.1-cp39-abi3-macosx_11_0_arm64.whl",
+    "requires_dist": null,
+    "integration": "LocalAgent original model and stream_generate logits_processors; direct LLGuidance JSON schema matcher and MLX mask",
+    "source_urls": [
+      "https://github.com/guidance-ai/llguidance/blob/4b1bdd7eaab212dacdbcebcd71ad84d194dfc629/python/llguidance/mlx.py",
+      "https://github.com/guidance-ai/llguidance/blob/4b1bdd7eaab212dacdbcebcd71ad84d194dfc629/python/llguidance/hf.py",
+      "https://github.com/guidance-ai/llguidance/blob/4b1bdd7eaab212dacdbcebcd71ad84d194dfc629/python/llguidance/_lib.pyi"
+    ]
+  },
+  "screened": [
+    {
+      "project": "ml-explore/mlx-lm",
+      "license": "MIT",
+      "sha": "3c5fda5c25b7a0822fbd5db7d4b9223a6f9a18ca",
+      "commit_date": "2026-12-01",
+      "source": "https://github.com/ml-explore/mlx-lm/blob/3c5fda5c25b7a0822fbd5db7d4b9223a6f9a18ca/mlx_lm/generate.py",
+      "finding": "Current upstream and installed0.32.2 both expose logits_processors; no runtime upgrade needed."
+    },
+    {
+      "project": "dottxt-ai/outlines",
+      "license": "Apache-2.0",
+      "version": "1.3.3",
+      "sha": "38a453c85ec108ab2e4e90c0323b94bebc386f06",
+      "commit_date": "2026-11-25",
+      "source": "https://github.com/dottxt-ai/outlines/blob/38a453c85ec108ab2e4e90c0323b94bebc386f06/src/outlines/models/mlxlm.py",
+      "backend": "https://github.com/dottxt-ai/outlines/blob/38a453c85ec108ab2e4e90c0323b94bebc386f06/src/outlines/backends/llguidance.py",
+      "finding": "Maintained MLXLM and LLGuidance integration verifies supported path. Direct LLGuidance avoids broader frontend dependencies and preserves current native input instrumentation."
+    },
+    {
+      "project": "mlc-ai/xgrammar",
+      "license": "Apache-2.0",
+      "version": "0.2.9",
+      "sha": "bd24341c1d2e850d5088acde13dec4a5f1a736ee",
+      "commit_date": "2026-12-01",
+      "source": "https://github.com/mlc-ai/xgrammar/tree/bd24341c1d2e850d5088acde13dec4a5f1a736ee",
+      "finding": "Supports MLX kernel via current Outlines backend, but current PyPI requires torch and apache-tvm-ffi; larger dependency surface for same immediate format goal."
+    }
+  ],
+  "api_notes": [
+    "hf.from_tokenizer(agent.tokenizer._tokenizer,n_vocab=actual_logit_width,eos_token=151645); local Qwen2 tokenizer is fast.",
+    "Local base vocab151643 and tokenizer length151665 differ; actual model logits can be padded to151936. Use actual model width for LLTokenizer n_vocab.",
+    "First logits processor call sees prompt tokens. Consume only generated suffix; fresh LLMatcher for each assistant action.",
+    "LLMatcher.grammar_from_json_schema(schema); allocate_token_bitmask(1,n_vocab); fill_next_token_bitmask; mlx.apply_token_bitmask.",
+    "Enforce exact tool argument names with additionalProperties=false and enums, while allowing a string request_id rather than injecting a correct ID."
+  ],
+  "limits": [
+    "Schema-valid generation does not establish authorization or successful task routing.",
+    "Keep original request scope/confirmation guard and SQLite audit. Evaluate actual full dialogue writes and wrong-id proposals separately.",
+    "80-token cap can still truncate an unfinished valid prefix; reject and log incomplete generation, without counting it as repaired."
+  ]
+}

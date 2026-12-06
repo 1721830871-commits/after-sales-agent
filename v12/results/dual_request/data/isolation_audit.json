@@ -1,0 +1,28 @@
+{
+  "exact_unique_order_ids": 69,
+  "existing_project_jsonl_overlap": false,
+  "work_train_overlap": false,
+  "extra_training_files_checked": [
+    "../../work/sales-sft/train.jsonl",
+    "../../work/sales-sft/valid.jsonl"
+  ],
+  "disjoint_author_family_ids": true,
+  "pair_checks": {
+    "dev_pairs": {
+      "pairs": 6,
+      "authorization_pairs": 4,
+      "approved_ids": {
+        "R1": 4,
+        "R2": 4
+      }
+    },
+    "final_pairs": {
+      "pairs": 12,
+      "authorization_pairs": 8,
+      "approved_ids": {
+        "R1": 8,
+        "R2": 8
+      }
+    }
+  }
+}

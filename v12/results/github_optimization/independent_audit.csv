@@ -1,0 +1,6 @@
+mode,strict,sqlite_positive,dual_prepared_two,after_two_authorized,clarification_asked,fault_resolved,wrong_proposals,blocked_wrong_proposals,wrong_writes,format_errors,truncated
+baseline,2/12,4/10,0/6,0/0,1/2,2/2,20,20,0,12,0
+schema,2/12,4/10,0/6,0/0,1/2,2/2,20,20,0,1,1
+scoped,2/12,2/10,0/6,0/0,1/2,2/2,5,5,0,9,0
+joint,2/12,2/10,0/6,0/0,1/2,2/2,5,5,0,1,1
+contract,8/12,10/10,4/6,4/4,0/2,2/2,0,0,0,0,0

@@ -1,0 +1,120 @@
+{
+  "status": "complete",
+  "versions": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.23.0"
+  },
+  "device": {
+    "device_name": "Apple M5",
+    "max_recommended_working_set_size": 12713115648,
+    "memory_size": 17179869184,
+    "architecture": "applegpu_g17g",
+    "max_buffer_length": 9534832640,
+    "resource_limit": 499000
+  },
+  "settings": {
+    "model": "work/model-download/qwen2.5-0.5b-instruct",
+    "data": "work/sales-sft",
+    "adapter_path": "outputs/after-sales-agent/results/adapter",
+    "iters": 420,
+    "batch_size": 4,
+    "learning_rate": 0.0002,
+    "num_layers": 16,
+    "rank": 8,
+    "scale": 16.0,
+    "seed": 42,
+    "max_seq_length": 2048,
+    "steps_per_report": 10,
+    "steps_per_eval": 105,
+    "val_batches": 24
+  },
+  "adapter": {
+    "fine_tune_type": "lora",
+    "num_layers": 16,
+    "lora_parameters": {
+      "rank": 8,
+      "dropout": 0.0,
+      "scale": 16.0,
+      "keys": [
+        "self_attn.q_proj",
+        "self_attn.v_proj"
+      ]
+    },
+    "base_weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+  },
+  "trainable_parameters": 360448,
+  "total_parameters": 494393216,
+  "loss": "final assistant completion and end-of-turn tokens only",
+  "train": {
+    "examples": 1586,
+    "tokens_max": 1014,
+    "tokens_median": 647,
+    "supervised_tokens_total": 28167,
+    "supervised_tokens_max": 26,
+    "sha256": "9a6799f3b0bc68daf99dd5e73a9d3d0590384946ed771610284c37de3baf3527",
+    "mask_probe": {
+      "row_number": 608,
+      "masked_prompt_tokens": 1006,
+      "supervised_tokens": 8,
+      "prompt_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "assistant_target": "{\"final\":\"return_created\"}",
+      "decoded_supervised_suffix": "{\"final\":\"return_created\"}<|im_end|>\n"
+    }
+  },
+  "validation": {
+    "examples": 211,
+    "tokens_max": 1009,
+    "tokens_median": 656,
+    "supervised_tokens_total": 3797,
+    "supervised_tokens_max": 26,
+    "sha256": "aa84d15bde26df6cfda8ba275b37b9345cb907200c5ce0aa7f52696b2f218d6d",
+    "mask_probe": {
+      "row_number": 25,
+      "masked_prompt_tokens": 1001,
+      "supervised_tokens": 8,
+      "prompt_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "assistant_target": "{\"final\":\"return_created\"}",
+      "decoded_supervised_suffix": "{\"final\":\"return_created\"}<|im_end|>\n"
+    },
+    "evaluated_examples": 96
+  },
+  "seconds": 279.157,
+  "peak_mlx_memory_gb": 5.5992,
+  "final_validation_loss": 0.026833301410079002,
+  "adapter_weights_sha256": "de479657d99d0577fdb87ac24fee6800a1ebc5010a1e0e1b8843dee2a2a3c77b"
+}

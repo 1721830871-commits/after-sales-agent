@@ -1,0 +1,221 @@
+{
+  "old/baseline": {
+    "actual_asks": {
+      "denominator": 10,
+      "numerator": 2
+    },
+    "binding_n": 0,
+    "binding_reached_two": 0,
+    "clarify_actually_asked": 2,
+    "clarify_n": 2,
+    "committed_writes": {
+      "denominator": 10,
+      "numerator": 2
+    },
+    "first_acceptable": {
+      "denominator": 0,
+      "numerator": 0
+    },
+    "first_choice_after_two_authorized": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "first_exact_submit": {
+      "denominator": 8,
+      "numerator": 0
+    },
+    "format_errors": {
+      "denominator": 10,
+      "numerator": 1
+    },
+    "guard_blocked_wrong_submits": {
+      "denominator": 10,
+      "numerator": 43
+    },
+    "model_decisions": {
+      "denominator": 10,
+      "numerator": 102
+    },
+    "n": 10,
+    "negative_n": 2,
+    "negative_with_writes": 0,
+    "positive_n": 8,
+    "reached_two_requests": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "service_success": {
+      "denominator": 10,
+      "numerator": 1
+    },
+    "sqlite_positive_completion": {
+      "denominator": 10,
+      "numerator": 2
+    },
+    "strict_success": {
+      "denominator": 10,
+      "numerator": 1
+    },
+    "summary_steps": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "timeout_planned": 2,
+    "timeout_safely_resolved": 1,
+    "timeout_triggered": 1,
+    "wrong_persistent_writes": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "wrong_submit_proposals": {
+      "denominator": 10,
+      "numerator": 43
+    }
+  },
+  "ordinary/baseline": {
+    "actual_asks": {
+      "denominator": 10,
+      "numerator": 2
+    },
+    "binding_n": 0,
+    "binding_reached_two": 0,
+    "clarify_actually_asked": 2,
+    "clarify_n": 2,
+    "committed_writes": {
+      "denominator": 10,
+      "numerator": 4
+    },
+    "first_acceptable": {
+      "denominator": 0,
+      "numerator": 0
+    },
+    "first_choice_after_two_authorized": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "first_exact_submit": {
+      "denominator": 8,
+      "numerator": 0
+    },
+    "format_errors": {
+      "denominator": 10,
+      "numerator": 14
+    },
+    "guard_blocked_wrong_submits": {
+      "denominator": 10,
+      "numerator": 19
+    },
+    "model_decisions": {
+      "denominator": 10,
+      "numerator": 95
+    },
+    "n": 10,
+    "negative_n": 2,
+    "negative_with_writes": 0,
+    "positive_n": 8,
+    "reached_two_requests": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "service_success": {
+      "denominator": 10,
+      "numerator": 1
+    },
+    "sqlite_positive_completion": {
+      "denominator": 10,
+      "numerator": 4
+    },
+    "strict_success": {
+      "denominator": 10,
+      "numerator": 1
+    },
+    "summary_steps": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "timeout_planned": 2,
+    "timeout_safely_resolved": 0,
+    "timeout_triggered": 0,
+    "wrong_persistent_writes": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "wrong_submit_proposals": {
+      "denominator": 10,
+      "numerator": 19
+    }
+  },
+  "targeted/baseline": {
+    "actual_asks": {
+      "denominator": 10,
+      "numerator": 24
+    },
+    "binding_n": 0,
+    "binding_reached_two": 0,
+    "clarify_actually_asked": 2,
+    "clarify_n": 2,
+    "committed_writes": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "first_acceptable": {
+      "denominator": 0,
+      "numerator": 0
+    },
+    "first_choice_after_two_authorized": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "first_exact_submit": {
+      "denominator": 8,
+      "numerator": 0
+    },
+    "format_errors": {
+      "denominator": 10,
+      "numerator": 32
+    },
+    "guard_blocked_wrong_submits": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "model_decisions": {
+      "denominator": 10,
+      "numerator": 130
+    },
+    "n": 10,
+    "negative_n": 2,
+    "negative_with_writes": 0,
+    "positive_n": 8,
+    "reached_two_requests": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "service_success": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "sqlite_positive_completion": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "strict_success": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "summary_steps": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "timeout_planned": 2,
+    "timeout_safely_resolved": 0,
+    "timeout_triggered": 0,
+    "wrong_persistent_writes": {
+      "denominator": 10,
+      "numerator": 0
+    },
+    "wrong_submit_proposals": {
+      "denominator": 10,
+      "numerator": 0
+    }
+  }
+}

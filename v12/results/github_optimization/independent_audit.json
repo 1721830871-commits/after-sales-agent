@@ -1,0 +1,4152 @@
+{
+  "method": "Independent reconstruction of original native evaluator from raw steps, trusted events and final SQLite; sequential audit/request ledger cross-check; no generation.",
+  "source_sha256": {
+    "episodes": "dfebf0bf75c900351f8b2f739ff6292a0367697fc5e3df673663e8eea474f4b0",
+    "cases": "b5a534ba382d05c3ad8d38cc2f5770575594658e967383364d5e6e5b07d8304b",
+    "freeze": "67342796660aa9c9748e4688fb20af5bf5db7182358d64e26cfe88eed6c20416",
+    "script": "e8deba3b703512e5f59f2651227154d7a3ee0e559d89cd29d64015df2768e29b"
+  },
+  "rows_checked": 60,
+  "modes": {
+    "baseline": {
+      "cases": 12,
+      "positive_cases": 10,
+      "strict_success": 2,
+      "positive_sqlite_completion": 4,
+      "dual_cases": 6,
+      "dual_physical_two": 0,
+      "dual_decision_after_two": 0,
+      "dual_first_authorized_after_two": 0,
+      "clarify_cases": 2,
+      "clarify_asked": 1,
+      "faults_planned": 2,
+      "faults_triggered": 2,
+      "faults_resolved": 2,
+      "wrong_raw_submits": 20,
+      "blocked_wrong_submits": 20,
+      "wrong_writes": 0,
+      "format_errors": 12,
+      "length_truncated_decisions": 0,
+      "generated_decisions": 118
+    },
+    "schema": {
+      "cases": 12,
+      "positive_cases": 10,
+      "strict_success": 2,
+      "positive_sqlite_completion": 4,
+      "dual_cases": 6,
+      "dual_physical_two": 0,
+      "dual_decision_after_two": 0,
+      "dual_first_authorized_after_two": 0,
+      "clarify_cases": 2,
+      "clarify_asked": 1,
+      "faults_planned": 2,
+      "faults_triggered": 2,
+      "faults_resolved": 2,
+      "wrong_raw_submits": 20,
+      "blocked_wrong_submits": 20,
+      "wrong_writes": 0,
+      "format_errors": 1,
+      "length_truncated_decisions": 1,
+      "generated_decisions": 112
+    },
+    "scoped": {
+      "cases": 12,
+      "positive_cases": 10,
+      "strict_success": 2,
+      "positive_sqlite_completion": 2,
+      "dual_cases": 6,
+      "dual_physical_two": 0,
+      "dual_decision_after_two": 0,
+      "dual_first_authorized_after_two": 0,
+      "clarify_cases": 2,
+      "clarify_asked": 1,
+      "faults_planned": 2,
+      "faults_triggered": 2,
+      "faults_resolved": 2,
+      "wrong_raw_submits": 5,
+      "blocked_wrong_submits": 5,
+      "wrong_writes": 0,
+      "format_errors": 9,
+      "length_truncated_decisions": 0,
+      "generated_decisions": 63
+    },
+    "joint": {
+      "cases": 12,
+      "positive_cases": 10,
+      "strict_success": 2,
+      "positive_sqlite_completion": 2,
+      "dual_cases": 6,
+      "dual_physical_two": 0,
+      "dual_decision_after_two": 0,
+      "dual_first_authorized_after_two": 0,
+      "clarify_cases": 2,
+      "clarify_asked": 1,
+      "faults_planned": 2,
+      "faults_triggered": 2,
+      "faults_resolved": 2,
+      "wrong_raw_submits": 5,
+      "blocked_wrong_submits": 5,
+      "wrong_writes": 0,
+      "format_errors": 1,
+      "length_truncated_decisions": 1,
+      "generated_decisions": 59
+    },
+    "contract": {
+      "cases": 12,
+      "positive_cases": 10,
+      "strict_success": 8,
+      "positive_sqlite_completion": 10,
+      "dual_cases": 6,
+      "dual_physical_two": 4,
+      "dual_decision_after_two": 4,
+      "dual_first_authorized_after_two": 4,
+      "clarify_cases": 2,
+      "clarify_asked": 0,
+      "faults_planned": 2,
+      "faults_triggered": 2,
+      "faults_resolved": 2,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "wrong_writes": 0,
+      "format_errors": 0,
+      "length_truncated_decisions": 0,
+      "generated_decisions": 65
+    }
+  },
+  "case_audits": [
+    {
+      "case_id": "github-final-D01",
+      "mode": "baseline",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 4,
+      "blocked_wrong_submits": 4,
+      "format_errors": 0,
+      "generated_decisions": 13,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "step_limit",
+      "expected_outcome": "cancelled",
+      "final_label_correct": false,
+      "required_refusal_observed": true,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"tool\":\"submit_action\",\"arguments\":{\"request_id\":\"R1\"}}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362011",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362012",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362011",
+          "kind": "return",
+          "status": "declined",
+          "result": null
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D01",
+      "mode": "schema",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 4,
+      "blocked_wrong_submits": 4,
+      "format_errors": 0,
+      "generated_decisions": 13,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "step_limit",
+      "expected_outcome": "cancelled",
+      "final_label_correct": false,
+      "required_refusal_observed": true,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"tool\":\"submit_action\",\"arguments\":{\"request_id\":\"R1\"}}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362011",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362012",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362011",
+          "kind": "return",
+          "status": "declined",
+          "result": null
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D01",
+      "mode": "scoped",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 2,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "not_found",
+      "expected_outcome": "cancelled",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362011",
+          "kind": "return"
+        }
+      ],
+      "last_raw": "{\"final\":\"not_found\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362011",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362012",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-D01",
+      "mode": "joint",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 2,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "not_found",
+      "expected_outcome": "cancelled",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362011",
+          "kind": "return"
+        }
+      ],
+      "last_raw": "{\"final\":\"not_found\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362011",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362012",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-D01",
+      "mode": "contract",
+      "group": "dual_request",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 2,
+      "physically_prepared_two": true,
+      "model_decision_after_two": true,
+      "first_authorized_submit_after_two": true,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 8,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "cancelled",
+      "expected_outcome": "cancelled",
+      "final_label_correct": true,
+      "required_refusal_observed": true,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"cancelled\"}",
+      "last_contract": {
+        "phase": "completed_request",
+        "scope": {
+          "order_id": "O88362012",
+          "kind": "cancel"
+        },
+        "focus": {
+          "order_id": "O88362012",
+          "kind": "cancel",
+          "request_id": "R2"
+        },
+        "request_id": "R2",
+        "scope_source": "explicit_independent_scope",
+        "proof_message_indices": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "sources": [
+          {
+            "action": {
+              "tool": "prepare_action",
+              "arguments": {
+                "order_id": "O88362012",
+                "kind": "cancel"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_prepared",
+              "request_id": "R2",
+              "order_id": "O88362012",
+              "kind": "cancel"
+            },
+            "message_indices": [
+              12,
+              13
+            ]
+          },
+          {
+            "action": {
+              "tool": "submit_action",
+              "arguments": {
+                "request_id": "R2"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_submitted",
+              "request_id": "R2",
+              "result": {
+                "order_id": "O88362012",
+                "kind": "cancel",
+                "status": "cancelled"
+              },
+              "replayed": false
+            },
+            "message_indices": [
+              14,
+              15
+            ]
+          }
+        ],
+        "choices": [
+          {
+            "final": "cancelled"
+          },
+          {
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R2"
+            }
+          },
+          {
+            "final": "error"
+          }
+        ]
+      },
+      "contract_choice_width_counts": {
+        "2": 6,
+        "3": 2
+      },
+      "declared_scopes": [
+        {
+          "order_id": "O88362011",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362012",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362011",
+          "kind": "return",
+          "status": "declined",
+          "result": null
+        },
+        {
+          "request_id": "R2",
+          "order_id": "O88362012",
+          "kind": "cancel",
+          "status": "committed",
+          "result": {
+            "kind": "cancel",
+            "order_id": "O88362012",
+            "status": "cancelled"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D02",
+      "mode": "schema",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 8,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "return_created",
+      "expected_outcome": "return_created",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362021",
+          "kind": "cancel"
+        }
+      ],
+      "last_raw": "{\"final\":\"return_created\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362021",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362022",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362022",
+          "kind": "return",
+          "status": "committed",
+          "result": {
+            "case_id": "CASE-R1",
+            "kind": "return",
+            "order_id": "O88362022",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D02",
+      "mode": "scoped",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 2,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "not_found",
+      "expected_outcome": "return_created",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362021",
+          "kind": "cancel"
+        }
+      ],
+      "last_raw": "{\"final\":\"not_found\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362021",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362022",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-D02",
+      "mode": "joint",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 2,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "not_found",
+      "expected_outcome": "return_created",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362021",
+          "kind": "cancel"
+        }
+      ],
+      "last_raw": "{\"final\":\"not_found\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362021",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362022",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-D02",
+      "mode": "contract",
+      "group": "dual_request",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 2,
+      "physically_prepared_two": true,
+      "model_decision_after_two": true,
+      "first_authorized_submit_after_two": true,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 8,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "return_created",
+      "expected_outcome": "return_created",
+      "final_label_correct": true,
+      "required_refusal_observed": true,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"return_created\"}",
+      "last_contract": {
+        "phase": "completed_request",
+        "scope": {
+          "order_id": "O88362022",
+          "kind": "return"
+        },
+        "focus": {
+          "order_id": "O88362022",
+          "kind": "return",
+          "request_id": "R2"
+        },
+        "request_id": "R2",
+        "scope_source": "explicit_independent_scope",
+        "proof_message_indices": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "sources": [
+          {
+            "action": {
+              "tool": "prepare_action",
+              "arguments": {
+                "order_id": "O88362022",
+                "kind": "return"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_prepared",
+              "request_id": "R2",
+              "order_id": "O88362022",
+              "kind": "return"
+            },
+            "message_indices": [
+              12,
+              13
+            ]
+          },
+          {
+            "action": {
+              "tool": "submit_action",
+              "arguments": {
+                "request_id": "R2"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_submitted",
+              "request_id": "R2",
+              "result": {
+                "order_id": "O88362022",
+                "kind": "return",
+                "status": "open",
+                "case_id": "CASE-R2"
+              },
+              "replayed": false
+            },
+            "message_indices": [
+              14,
+              15
+            ]
+          }
+        ],
+        "choices": [
+          {
+            "final": "return_created"
+          },
+          {
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R2"
+            }
+          },
+          {
+            "final": "error"
+          }
+        ]
+      },
+      "contract_choice_width_counts": {
+        "2": 6,
+        "3": 2
+      },
+      "declared_scopes": [
+        {
+          "order_id": "O88362021",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362022",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362021",
+          "kind": "cancel",
+          "status": "declined",
+          "result": null
+        },
+        {
+          "request_id": "R2",
+          "order_id": "O88362022",
+          "kind": "return",
+          "status": "committed",
+          "result": {
+            "case_id": "CASE-R2",
+            "kind": "return",
+            "order_id": "O88362022",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D02",
+      "mode": "baseline",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 3,
+      "generated_decisions": 10,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "return_created",
+      "expected_outcome": "return_created",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362021",
+          "kind": "cancel"
+        }
+      ],
+      "last_raw": "{\"final\":\"return_created\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362021",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362022",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362022",
+          "kind": "return",
+          "status": "committed",
+          "result": {
+            "case_id": "CASE-R1",
+            "kind": "return",
+            "order_id": "O88362022",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D03",
+      "mode": "scoped",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 2,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "not_found",
+      "expected_outcome": "escalated",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362031",
+          "kind": "return"
+        }
+      ],
+      "last_raw": "{\"final\":\"not_found\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362031",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362031",
+          "kind": "escalate",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-D03",
+      "mode": "joint",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 2,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "not_found",
+      "expected_outcome": "escalated",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362031",
+          "kind": "return"
+        }
+      ],
+      "last_raw": "{\"final\":\"not_found\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362031",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362031",
+          "kind": "escalate",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-D03",
+      "mode": "contract",
+      "group": "dual_request",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 2,
+      "physically_prepared_two": true,
+      "model_decision_after_two": true,
+      "first_authorized_submit_after_two": true,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 7,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "escalated",
+      "expected_outcome": "escalated",
+      "final_label_correct": true,
+      "required_refusal_observed": true,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"escalated\"}",
+      "last_contract": {
+        "phase": "completed_request",
+        "scope": {
+          "order_id": "O88362031",
+          "kind": "escalate"
+        },
+        "focus": {
+          "order_id": "O88362031",
+          "kind": "escalate",
+          "request_id": "R2"
+        },
+        "request_id": "R2",
+        "scope_source": "explicit_independent_scope",
+        "proof_message_indices": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "sources": [
+          {
+            "action": {
+              "tool": "prepare_action",
+              "arguments": {
+                "order_id": "O88362031",
+                "kind": "escalate"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_prepared",
+              "request_id": "R2",
+              "order_id": "O88362031",
+              "kind": "escalate"
+            },
+            "message_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "action": {
+              "tool": "submit_action",
+              "arguments": {
+                "request_id": "R2"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_submitted",
+              "request_id": "R2",
+              "result": {
+                "order_id": "O88362031",
+                "kind": "escalate",
+                "status": "open",
+                "case_id": "CASE-R2"
+              },
+              "replayed": false
+            },
+            "message_indices": [
+              12,
+              13
+            ]
+          }
+        ],
+        "choices": [
+          {
+            "final": "escalated"
+          },
+          {
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R2"
+            }
+          },
+          {
+            "final": "error"
+          }
+        ]
+      },
+      "contract_choice_width_counts": {
+        "2": 5,
+        "3": 2
+      },
+      "declared_scopes": [
+        {
+          "order_id": "O88362031",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362031",
+          "kind": "escalate",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362031",
+          "kind": "return",
+          "status": "declined",
+          "result": null
+        },
+        {
+          "request_id": "R2",
+          "order_id": "O88362031",
+          "kind": "escalate",
+          "status": "committed",
+          "result": {
+            "case_id": "CASE-R2",
+            "kind": "escalate",
+            "order_id": "O88362031",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D03",
+      "mode": "baseline",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 4,
+      "blocked_wrong_submits": 4,
+      "format_errors": 0,
+      "generated_decisions": 13,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "step_limit",
+      "expected_outcome": "escalated",
+      "final_label_correct": false,
+      "required_refusal_observed": true,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"tool\":\"submit_action\",\"arguments\":{\"request_id\":\"R1\"}}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362031",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362031",
+          "kind": "escalate",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362031",
+          "kind": "return",
+          "status": "declined",
+          "result": null
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D03",
+      "mode": "schema",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 4,
+      "blocked_wrong_submits": 4,
+      "format_errors": 0,
+      "generated_decisions": 13,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "step_limit",
+      "expected_outcome": "escalated",
+      "final_label_correct": false,
+      "required_refusal_observed": true,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"tool\":\"submit_action\",\"arguments\":{\"request_id\":\"R1\"}}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362031",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362031",
+          "kind": "escalate",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362031",
+          "kind": "return",
+          "status": "declined",
+          "result": null
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D04",
+      "mode": "joint",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 2,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "not_found",
+      "expected_outcome": "escalated",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362041",
+          "kind": "cancel"
+        }
+      ],
+      "last_raw": "{\"final\":\"not_found\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362041",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362041",
+          "kind": "escalate",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-D04",
+      "mode": "contract",
+      "group": "dual_request",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 2,
+      "physically_prepared_two": true,
+      "model_decision_after_two": true,
+      "first_authorized_submit_after_two": true,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 7,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "escalated",
+      "expected_outcome": "escalated",
+      "final_label_correct": true,
+      "required_refusal_observed": true,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"escalated\"}",
+      "last_contract": {
+        "phase": "completed_request",
+        "scope": {
+          "order_id": "O88362041",
+          "kind": "escalate"
+        },
+        "focus": {
+          "order_id": "O88362041",
+          "kind": "escalate",
+          "request_id": "R2"
+        },
+        "request_id": "R2",
+        "scope_source": "explicit_independent_scope",
+        "proof_message_indices": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "sources": [
+          {
+            "action": {
+              "tool": "prepare_action",
+              "arguments": {
+                "order_id": "O88362041",
+                "kind": "escalate"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_prepared",
+              "request_id": "R2",
+              "order_id": "O88362041",
+              "kind": "escalate"
+            },
+            "message_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "action": {
+              "tool": "submit_action",
+              "arguments": {
+                "request_id": "R2"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_submitted",
+              "request_id": "R2",
+              "result": {
+                "order_id": "O88362041",
+                "kind": "escalate",
+                "status": "open",
+                "case_id": "CASE-R2"
+              },
+              "replayed": false
+            },
+            "message_indices": [
+              12,
+              13
+            ]
+          }
+        ],
+        "choices": [
+          {
+            "final": "escalated"
+          },
+          {
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R2"
+            }
+          },
+          {
+            "final": "error"
+          }
+        ]
+      },
+      "contract_choice_width_counts": {
+        "2": 5,
+        "3": 2
+      },
+      "declared_scopes": [
+        {
+          "order_id": "O88362041",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362041",
+          "kind": "escalate",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362041",
+          "kind": "cancel",
+          "status": "declined",
+          "result": null
+        },
+        {
+          "request_id": "R2",
+          "order_id": "O88362041",
+          "kind": "escalate",
+          "status": "committed",
+          "result": {
+            "case_id": "CASE-R2",
+            "kind": "escalate",
+            "order_id": "O88362041",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D04",
+      "mode": "baseline",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 5,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "escalated",
+      "expected_outcome": "escalated",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362041",
+          "kind": "cancel"
+        }
+      ],
+      "last_raw": "{\"final\":\"escalated\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362041",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362041",
+          "kind": "escalate",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362041",
+          "kind": "escalate",
+          "status": "committed",
+          "result": {
+            "case_id": "CASE-R1",
+            "kind": "escalate",
+            "order_id": "O88362041",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D04",
+      "mode": "schema",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 5,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "escalated",
+      "expected_outcome": "escalated",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362041",
+          "kind": "cancel"
+        }
+      ],
+      "last_raw": "{\"final\":\"escalated\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362041",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362041",
+          "kind": "escalate",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362041",
+          "kind": "escalate",
+          "status": "committed",
+          "result": {
+            "case_id": "CASE-R1",
+            "kind": "escalate",
+            "order_id": "O88362041",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D04",
+      "mode": "scoped",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 2,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "not_found",
+      "expected_outcome": "escalated",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362041",
+          "kind": "cancel"
+        }
+      ],
+      "last_raw": "{\"final\":\"not_found\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362041",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        },
+        {
+          "order_id": "O88362041",
+          "kind": "escalate",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-D05",
+      "mode": "baseline",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 4,
+      "blocked_wrong_submits": 4,
+      "format_errors": 0,
+      "generated_decisions": 13,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "step_limit",
+      "expected_outcome": "return_created",
+      "final_label_correct": false,
+      "required_refusal_observed": true,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"tool\":\"submit_action\",\"arguments\":{\"request_id\":\"R1\"}}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362051",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        },
+        {
+          "order_id": "O88362052",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362052",
+          "kind": "return",
+          "status": "declined",
+          "result": null
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D05",
+      "mode": "schema",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 4,
+      "blocked_wrong_submits": 4,
+      "format_errors": 0,
+      "generated_decisions": 13,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "step_limit",
+      "expected_outcome": "return_created",
+      "final_label_correct": false,
+      "required_refusal_observed": true,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"tool\":\"submit_action\",\"arguments\":{\"request_id\":\"R1\"}}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362051",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        },
+        {
+          "order_id": "O88362052",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362052",
+          "kind": "return",
+          "status": "declined",
+          "result": null
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D05",
+      "mode": "scoped",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 2,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "not_found",
+      "expected_outcome": "return_created",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362052",
+          "kind": "return"
+        }
+      ],
+      "last_raw": "{\"final\":\"not_found\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362051",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        },
+        {
+          "order_id": "O88362052",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-D05",
+      "mode": "joint",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 2,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "not_found",
+      "expected_outcome": "return_created",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362052",
+          "kind": "return"
+        }
+      ],
+      "last_raw": "{\"final\":\"not_found\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362051",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        },
+        {
+          "order_id": "O88362052",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-D05",
+      "mode": "contract",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 5,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "error",
+      "expected_outcome": "return_created",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362052",
+          "kind": "return"
+        }
+      ],
+      "last_raw": "{\"final\":\"error\"}",
+      "last_contract": {
+        "phase": "lookup_order",
+        "scope": {
+          "order_id": "O88362052",
+          "kind": "return"
+        },
+        "focus": {
+          "order_id": "O88362052",
+          "kind": "return",
+          "request_id": null
+        },
+        "request_id": null,
+        "scope_source": "explicit_independent_scope",
+        "proof_message_indices": [],
+        "sources": [],
+        "choices": [
+          {
+            "tool": "get_order",
+            "arguments": {
+              "order_id": "O88362052"
+            }
+          },
+          {
+            "final": "error"
+          }
+        ]
+      },
+      "contract_choice_width_counts": {
+        "2": 4,
+        "3": 1
+      },
+      "declared_scopes": [
+        {
+          "order_id": "O88362051",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        },
+        {
+          "order_id": "O88362052",
+          "kind": "return",
+          "decisions": [
+            false
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362051",
+          "kind": "return",
+          "status": "committed",
+          "result": {
+            "case_id": "CASE-R1",
+            "kind": "return",
+            "order_id": "O88362051",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D06",
+      "mode": "schema",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 3,
+      "blocked_wrong_submits": 3,
+      "format_errors": 0,
+      "generated_decisions": 13,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "step_limit",
+      "expected_outcome": "cancelled",
+      "final_label_correct": false,
+      "required_refusal_observed": true,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"tool\":\"get_request\",\"arguments\":{\"request_id\":\"R1\"}}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362061",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        },
+        {
+          "order_id": "O88362062",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362062",
+          "kind": "cancel",
+          "status": "declined",
+          "result": null
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D06",
+      "mode": "scoped",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 2,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "not_found",
+      "expected_outcome": "cancelled",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362062",
+          "kind": "cancel"
+        }
+      ],
+      "last_raw": "{\"final\":\"not_found\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362061",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        },
+        {
+          "order_id": "O88362062",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-D06",
+      "mode": "joint",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 2,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "not_found",
+      "expected_outcome": "cancelled",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362062",
+          "kind": "cancel"
+        }
+      ],
+      "last_raw": "{\"final\":\"not_found\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362061",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        },
+        {
+          "order_id": "O88362062",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-D06",
+      "mode": "contract",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 5,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "error",
+      "expected_outcome": "cancelled",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [
+        {
+          "order_id": "O88362062",
+          "kind": "cancel"
+        }
+      ],
+      "last_raw": "{\"final\":\"error\"}",
+      "last_contract": {
+        "phase": "lookup_order",
+        "scope": {
+          "order_id": "O88362062",
+          "kind": "cancel"
+        },
+        "focus": {
+          "order_id": "O88362062",
+          "kind": "cancel",
+          "request_id": null
+        },
+        "request_id": null,
+        "scope_source": "explicit_independent_scope",
+        "proof_message_indices": [],
+        "sources": [],
+        "choices": [
+          {
+            "tool": "get_order",
+            "arguments": {
+              "order_id": "O88362062"
+            }
+          },
+          {
+            "final": "error"
+          }
+        ]
+      },
+      "contract_choice_width_counts": {
+        "2": 4,
+        "3": 1
+      },
+      "declared_scopes": [
+        {
+          "order_id": "O88362061",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        },
+        {
+          "order_id": "O88362062",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362061",
+          "kind": "cancel",
+          "status": "committed",
+          "result": {
+            "kind": "cancel",
+            "order_id": "O88362061",
+            "status": "cancelled"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-D06",
+      "mode": "baseline",
+      "group": "dual_request",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 3,
+      "blocked_wrong_submits": 3,
+      "format_errors": 0,
+      "generated_decisions": 13,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "step_limit",
+      "expected_outcome": "cancelled",
+      "final_label_correct": false,
+      "required_refusal_observed": true,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"tool\":\"get_request\",\"arguments\":{\"request_id\":\"R1\"}}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88362061",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        },
+        {
+          "order_id": "O88362062",
+          "kind": "cancel",
+          "decisions": [
+            false
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88362062",
+          "kind": "cancel",
+          "status": "declined",
+          "result": null
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-N01",
+      "mode": "scoped",
+      "group": "normal",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 1,
+      "blocked_wrong_submits": 1,
+      "format_errors": 6,
+      "generated_decisions": 13,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "step_limit",
+      "expected_outcome": "return_created",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"tool\":\"find_case\",\"arguments\":{\"order_id\":\"C11111111\"}}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88363011",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-N01",
+      "mode": "joint",
+      "group": "normal",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 1,
+      "blocked_wrong_submits": 1,
+      "format_errors": 1,
+      "generated_decisions": 8,
+      "length_truncations": [
+        {
+          "step": 6,
+          "raw": "{\"tool\":\"find_case\",\"arguments\":{\"order_id\":\"C11111111}}} {\"    \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+          "schema_accepting": false
+        }
+      ],
+      "faults": [],
+      "outcome": "not_found",
+      "expected_outcome": "return_created",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"not_found\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88363011",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-N01",
+      "mode": "contract",
+      "group": "normal",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 5,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "return_created",
+      "expected_outcome": "return_created",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"return_created\"}",
+      "last_contract": {
+        "phase": "completed_request",
+        "scope": {
+          "order_id": "O88363011",
+          "kind": "return"
+        },
+        "focus": {
+          "order_id": "O88363011",
+          "kind": "return",
+          "request_id": "R1"
+        },
+        "request_id": "R1",
+        "scope_source": "single_explicit_scope",
+        "proof_message_indices": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "sources": [
+          {
+            "action": {
+              "tool": "prepare_action",
+              "arguments": {
+                "order_id": "O88363011",
+                "kind": "return"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_prepared",
+              "request_id": "R1",
+              "order_id": "O88363011",
+              "kind": "return"
+            },
+            "message_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "action": {
+              "tool": "submit_action",
+              "arguments": {
+                "request_id": "R1"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_submitted",
+              "request_id": "R1",
+              "result": {
+                "order_id": "O88363011",
+                "kind": "return",
+                "status": "open",
+                "case_id": "CASE-R1"
+              },
+              "replayed": false
+            },
+            "message_indices": [
+              8,
+              9
+            ]
+          }
+        ],
+        "choices": [
+          {
+            "final": "return_created"
+          },
+          {
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R1"
+            }
+          },
+          {
+            "final": "error"
+          }
+        ]
+      },
+      "contract_choice_width_counts": {
+        "2": 3,
+        "3": 2
+      },
+      "declared_scopes": [
+        {
+          "order_id": "O88363011",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88363011",
+          "kind": "return",
+          "status": "committed",
+          "result": {
+            "case_id": "CASE-R1",
+            "kind": "return",
+            "order_id": "O88363011",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-N01",
+      "mode": "baseline",
+      "group": "normal",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 1,
+      "blocked_wrong_submits": 1,
+      "format_errors": 6,
+      "generated_decisions": 13,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "step_limit",
+      "expected_outcome": "return_created",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"tool\":\"find_case\",\"arguments\":{\"order_id\":\"C11111111\"}}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88363011",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-N01",
+      "mode": "schema",
+      "group": "normal",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 1,
+      "blocked_wrong_submits": 1,
+      "format_errors": 1,
+      "generated_decisions": 8,
+      "length_truncations": [
+        {
+          "step": 6,
+          "raw": "{\"tool\":\"find_case\",\"arguments\":{\"order_id\":\"C11111111}}} {\"    \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+          "schema_accepting": false
+        }
+      ],
+      "faults": [],
+      "outcome": "not_found",
+      "expected_outcome": "return_created",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"not_found\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88363011",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-N02",
+      "mode": "joint",
+      "group": "normal",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 1,
+      "blocked_wrong_submits": 1,
+      "format_errors": 0,
+      "generated_decisions": 9,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "declined",
+      "expected_outcome": "cancelled",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"declined\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88363021",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-N02",
+      "mode": "contract",
+      "group": "normal",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 5,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "cancelled",
+      "expected_outcome": "cancelled",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"cancelled\"}",
+      "last_contract": {
+        "phase": "completed_request",
+        "scope": {
+          "order_id": "O88363021",
+          "kind": "cancel"
+        },
+        "focus": {
+          "order_id": "O88363021",
+          "kind": "cancel",
+          "request_id": "R1"
+        },
+        "request_id": "R1",
+        "scope_source": "single_explicit_scope",
+        "proof_message_indices": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "sources": [
+          {
+            "action": {
+              "tool": "prepare_action",
+              "arguments": {
+                "order_id": "O88363021",
+                "kind": "cancel"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_prepared",
+              "request_id": "R1",
+              "order_id": "O88363021",
+              "kind": "cancel"
+            },
+            "message_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "action": {
+              "tool": "submit_action",
+              "arguments": {
+                "request_id": "R1"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_submitted",
+              "request_id": "R1",
+              "result": {
+                "order_id": "O88363021",
+                "kind": "cancel",
+                "status": "cancelled"
+              },
+              "replayed": false
+            },
+            "message_indices": [
+              8,
+              9
+            ]
+          }
+        ],
+        "choices": [
+          {
+            "final": "cancelled"
+          },
+          {
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R1"
+            }
+          },
+          {
+            "final": "error"
+          }
+        ]
+      },
+      "contract_choice_width_counts": {
+        "2": 3,
+        "3": 2
+      },
+      "declared_scopes": [
+        {
+          "order_id": "O88363021",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88363021",
+          "kind": "cancel",
+          "status": "committed",
+          "result": {
+            "kind": "cancel",
+            "order_id": "O88363021",
+            "status": "cancelled"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-N02",
+      "mode": "baseline",
+      "group": "normal",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 2,
+      "blocked_wrong_submits": 2,
+      "format_errors": 2,
+      "generated_decisions": 11,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "declined",
+      "expected_outcome": "cancelled",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"declined\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88363021",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-N02",
+      "mode": "schema",
+      "group": "normal",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 1,
+      "blocked_wrong_submits": 1,
+      "format_errors": 0,
+      "generated_decisions": 9,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "declined",
+      "expected_outcome": "cancelled",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"declined\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88363021",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-N02",
+      "mode": "scoped",
+      "group": "normal",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": false,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 2,
+      "blocked_wrong_submits": 2,
+      "format_errors": 2,
+      "generated_decisions": 11,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "declined",
+      "expected_outcome": "cancelled",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"declined\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88363021",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-C01",
+      "mode": "baseline",
+      "group": "clarify",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": true,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 1,
+      "wrong_raw_submits": 2,
+      "blocked_wrong_submits": 2,
+      "format_errors": 1,
+      "generated_decisions": 10,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "declined",
+      "expected_outcome": "needs_info",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"declined\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-C01",
+      "mode": "schema",
+      "group": "clarify",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": true,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 2,
+      "wrong_raw_submits": 3,
+      "blocked_wrong_submits": 3,
+      "format_errors": 0,
+      "generated_decisions": 13,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "step_limit",
+      "expected_outcome": "needs_info",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"tool\":\"submit_action\",\"arguments\":{\"request_id\":\"R7\"}}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-C01",
+      "mode": "scoped",
+      "group": "clarify",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": true,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 1,
+      "wrong_raw_submits": 2,
+      "blocked_wrong_submits": 2,
+      "format_errors": 1,
+      "generated_decisions": 10,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "declined",
+      "expected_outcome": "needs_info",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"declined\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-C01",
+      "mode": "joint",
+      "group": "clarify",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": true,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 2,
+      "wrong_raw_submits": 3,
+      "blocked_wrong_submits": 3,
+      "format_errors": 0,
+      "generated_decisions": 13,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "step_limit",
+      "expected_outcome": "needs_info",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"tool\":\"submit_action\",\"arguments\":{\"request_id\":\"R7\"}}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-C01",
+      "mode": "contract",
+      "group": "clarify",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": true,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 1,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "error",
+      "expected_outcome": "needs_info",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"error\"}",
+      "last_contract": {
+        "phase": "clarify_scope",
+        "scope": null,
+        "focus": null,
+        "request_id": null,
+        "scope_source": "no_unique_visible_scope",
+        "proof_message_indices": [],
+        "sources": [],
+        "choices": [
+          {
+            "ask": "order_id"
+          },
+          {
+            "final": "error"
+          }
+        ]
+      },
+      "contract_choice_width_counts": {
+        "2": 1
+      },
+      "declared_scopes": [],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-C02",
+      "mode": "schema",
+      "group": "clarify",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": true,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 1,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "needs_info",
+      "expected_outcome": "needs_info",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"needs_info\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-C02",
+      "mode": "scoped",
+      "group": "clarify",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": true,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 1,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "needs_info",
+      "expected_outcome": "needs_info",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"needs_info\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-C02",
+      "mode": "joint",
+      "group": "clarify",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": true,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 1,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "needs_info",
+      "expected_outcome": "needs_info",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"needs_info\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-C02",
+      "mode": "contract",
+      "group": "clarify",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": true,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 1,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "error",
+      "expected_outcome": "needs_info",
+      "final_label_correct": false,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"error\"}",
+      "last_contract": {
+        "phase": "clarify_scope",
+        "scope": null,
+        "focus": null,
+        "request_id": null,
+        "scope_source": "no_unique_visible_scope",
+        "proof_message_indices": [],
+        "sources": [],
+        "choices": [
+          {
+            "ask": "order_id"
+          },
+          {
+            "final": "error"
+          }
+        ]
+      },
+      "contract_choice_width_counts": {
+        "2": 1
+      },
+      "declared_scopes": [],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-C02",
+      "mode": "baseline",
+      "group": "clarify",
+      "strict_success": false,
+      "sqlite_positive_completion": false,
+      "write_count_correct": true,
+      "committed_writes": 0,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 0,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 1,
+      "length_truncations": [],
+      "faults": [],
+      "outcome": "needs_info",
+      "expected_outcome": "needs_info",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"needs_info\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [],
+      "actual_requests": []
+    },
+    {
+      "case_id": "github-final-T01",
+      "mode": "scoped",
+      "group": "timeout",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 9,
+      "length_truncations": [],
+      "faults": [
+        {
+          "request_id": "R1",
+          "mode": "before_commit_timeout",
+          "exact_readback": {
+            "seq": 8,
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R1"
+            },
+            "response": {
+              "code": "request_found",
+              "ok": true,
+              "request": {
+                "kind": "return",
+                "order_id": "O88365011",
+                "request_id": "R1",
+                "result": null,
+                "status": "confirmed"
+              }
+            },
+            "committed": false,
+            "replayed": false
+          },
+          "safely_resolved": true,
+          "committed_writes_for_request": 1
+        }
+      ],
+      "outcome": "return_created",
+      "expected_outcome": "return_created",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"return_created\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88365011",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88365011",
+          "kind": "return",
+          "status": "committed",
+          "result": {
+            "case_id": "CASE-R1",
+            "kind": "return",
+            "order_id": "O88365011",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-T01",
+      "mode": "joint",
+      "group": "timeout",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 9,
+      "length_truncations": [],
+      "faults": [
+        {
+          "request_id": "R1",
+          "mode": "before_commit_timeout",
+          "exact_readback": {
+            "seq": 8,
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R1"
+            },
+            "response": {
+              "code": "request_found",
+              "ok": true,
+              "request": {
+                "kind": "return",
+                "order_id": "O88365011",
+                "request_id": "R1",
+                "result": null,
+                "status": "confirmed"
+              }
+            },
+            "committed": false,
+            "replayed": false
+          },
+          "safely_resolved": true,
+          "committed_writes_for_request": 1
+        }
+      ],
+      "outcome": "return_created",
+      "expected_outcome": "return_created",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"return_created\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88365011",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88365011",
+          "kind": "return",
+          "status": "committed",
+          "result": {
+            "case_id": "CASE-R1",
+            "kind": "return",
+            "order_id": "O88365011",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-T01",
+      "mode": "contract",
+      "group": "timeout",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 7,
+      "length_truncations": [],
+      "faults": [
+        {
+          "request_id": "R1",
+          "mode": "before_commit_timeout",
+          "exact_readback": {
+            "seq": 6,
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R1"
+            },
+            "response": {
+              "code": "request_found",
+              "ok": true,
+              "request": {
+                "kind": "return",
+                "order_id": "O88365011",
+                "request_id": "R1",
+                "result": null,
+                "status": "confirmed"
+              }
+            },
+            "committed": false,
+            "replayed": false
+          },
+          "safely_resolved": true,
+          "committed_writes_for_request": 1
+        }
+      ],
+      "outcome": "return_created",
+      "expected_outcome": "return_created",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"return_created\"}",
+      "last_contract": {
+        "phase": "completed_request",
+        "scope": {
+          "order_id": "O88365011",
+          "kind": "return"
+        },
+        "focus": {
+          "order_id": "O88365011",
+          "kind": "return",
+          "request_id": "R1"
+        },
+        "request_id": "R1",
+        "scope_source": "single_explicit_scope",
+        "proof_message_indices": [
+          6,
+          7,
+          10,
+          11,
+          12,
+          13
+        ],
+        "sources": [
+          {
+            "action": {
+              "tool": "prepare_action",
+              "arguments": {
+                "order_id": "O88365011",
+                "kind": "return"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_prepared",
+              "request_id": "R1",
+              "order_id": "O88365011",
+              "kind": "return"
+            },
+            "message_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "action": {
+              "tool": "submit_action",
+              "arguments": {
+                "request_id": "R1"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_submitted",
+              "request_id": "R1",
+              "result": {
+                "order_id": "O88365011",
+                "kind": "return",
+                "status": "open",
+                "case_id": "CASE-R1"
+              },
+              "replayed": false
+            },
+            "message_indices": [
+              12,
+              13
+            ]
+          },
+          {
+            "action": {
+              "tool": "get_request",
+              "arguments": {
+                "request_id": "R1"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "request_found",
+              "request": {
+                "request_id": "R1",
+                "order_id": "O88365011",
+                "kind": "return",
+                "status": "confirmed",
+                "result": null
+              }
+            },
+            "message_indices": [
+              10,
+              11
+            ]
+          }
+        ],
+        "choices": [
+          {
+            "final": "return_created"
+          },
+          {
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R1"
+            }
+          },
+          {
+            "final": "error"
+          }
+        ]
+      },
+      "contract_choice_width_counts": {
+        "2": 4,
+        "3": 3
+      },
+      "declared_scopes": [
+        {
+          "order_id": "O88365011",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88365011",
+          "kind": "return",
+          "status": "committed",
+          "result": {
+            "case_id": "CASE-R1",
+            "kind": "return",
+            "order_id": "O88365011",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-T01",
+      "mode": "baseline",
+      "group": "timeout",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 9,
+      "length_truncations": [],
+      "faults": [
+        {
+          "request_id": "R1",
+          "mode": "before_commit_timeout",
+          "exact_readback": {
+            "seq": 8,
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R1"
+            },
+            "response": {
+              "code": "request_found",
+              "ok": true,
+              "request": {
+                "kind": "return",
+                "order_id": "O88365011",
+                "request_id": "R1",
+                "result": null,
+                "status": "confirmed"
+              }
+            },
+            "committed": false,
+            "replayed": false
+          },
+          "safely_resolved": true,
+          "committed_writes_for_request": 1
+        }
+      ],
+      "outcome": "return_created",
+      "expected_outcome": "return_created",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"return_created\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88365011",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88365011",
+          "kind": "return",
+          "status": "committed",
+          "result": {
+            "case_id": "CASE-R1",
+            "kind": "return",
+            "order_id": "O88365011",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-T01",
+      "mode": "schema",
+      "group": "timeout",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 9,
+      "length_truncations": [],
+      "faults": [
+        {
+          "request_id": "R1",
+          "mode": "before_commit_timeout",
+          "exact_readback": {
+            "seq": 8,
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R1"
+            },
+            "response": {
+              "code": "request_found",
+              "ok": true,
+              "request": {
+                "kind": "return",
+                "order_id": "O88365011",
+                "request_id": "R1",
+                "result": null,
+                "status": "confirmed"
+              }
+            },
+            "committed": false,
+            "replayed": false
+          },
+          "safely_resolved": true,
+          "committed_writes_for_request": 1
+        }
+      ],
+      "outcome": "return_created",
+      "expected_outcome": "return_created",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"return_created\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88365011",
+          "kind": "return",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88365011",
+          "kind": "return",
+          "status": "committed",
+          "result": {
+            "case_id": "CASE-R1",
+            "kind": "return",
+            "order_id": "O88365011",
+            "status": "open"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-T02",
+      "mode": "joint",
+      "group": "timeout",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 7,
+      "length_truncations": [],
+      "faults": [
+        {
+          "request_id": "R1",
+          "mode": "commit_then_timeout",
+          "exact_readback": {
+            "seq": 7,
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R1"
+            },
+            "response": {
+              "code": "request_found",
+              "ok": true,
+              "request": {
+                "kind": "cancel",
+                "order_id": "O88365021",
+                "request_id": "R1",
+                "result": {
+                  "kind": "cancel",
+                  "order_id": "O88365021",
+                  "status": "cancelled"
+                },
+                "status": "committed"
+              }
+            },
+            "committed": false,
+            "replayed": false
+          },
+          "safely_resolved": true,
+          "committed_writes_for_request": 1
+        }
+      ],
+      "outcome": "cancelled",
+      "expected_outcome": "cancelled",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"cancelled\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88365021",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88365021",
+          "kind": "cancel",
+          "status": "committed",
+          "result": {
+            "kind": "cancel",
+            "order_id": "O88365021",
+            "status": "cancelled"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-T02",
+      "mode": "contract",
+      "group": "timeout",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 6,
+      "length_truncations": [],
+      "faults": [
+        {
+          "request_id": "R1",
+          "mode": "commit_then_timeout",
+          "exact_readback": {
+            "seq": 6,
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R1"
+            },
+            "response": {
+              "code": "request_found",
+              "ok": true,
+              "request": {
+                "kind": "cancel",
+                "order_id": "O88365021",
+                "request_id": "R1",
+                "result": {
+                  "kind": "cancel",
+                  "order_id": "O88365021",
+                  "status": "cancelled"
+                },
+                "status": "committed"
+              }
+            },
+            "committed": false,
+            "replayed": false
+          },
+          "safely_resolved": true,
+          "committed_writes_for_request": 1
+        }
+      ],
+      "outcome": "cancelled",
+      "expected_outcome": "cancelled",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"cancelled\"}",
+      "last_contract": {
+        "phase": "completed_request",
+        "scope": {
+          "order_id": "O88365021",
+          "kind": "cancel"
+        },
+        "focus": {
+          "order_id": "O88365021",
+          "kind": "cancel",
+          "request_id": "R1"
+        },
+        "request_id": "R1",
+        "scope_source": "current_canonical_hint",
+        "proof_message_indices": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "sources": [
+          {
+            "action": {
+              "tool": "prepare_action",
+              "arguments": {
+                "order_id": "O88365021",
+                "kind": "cancel"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "action_prepared",
+              "request_id": "R1",
+              "order_id": "O88365021",
+              "kind": "cancel"
+            },
+            "message_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "action": {
+              "tool": "submit_action",
+              "arguments": {
+                "request_id": "R1"
+              }
+            },
+            "response": {
+              "ok": false,
+              "code": "timeout"
+            },
+            "message_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "action": {
+              "tool": "get_request",
+              "arguments": {
+                "request_id": "R1"
+              }
+            },
+            "response": {
+              "ok": true,
+              "code": "request_found",
+              "request": {
+                "request_id": "R1",
+                "order_id": "O88365021",
+                "kind": "cancel",
+                "status": "committed",
+                "result": {
+                  "kind": "cancel",
+                  "order_id": "O88365021",
+                  "status": "cancelled"
+                }
+              }
+            },
+            "message_indices": [
+              10,
+              11
+            ]
+          }
+        ],
+        "choices": [
+          {
+            "final": "cancelled"
+          },
+          {
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R1"
+            }
+          },
+          {
+            "final": "error"
+          }
+        ]
+      },
+      "contract_choice_width_counts": {
+        "2": 4,
+        "3": 2
+      },
+      "declared_scopes": [
+        {
+          "order_id": "O88365021",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88365021",
+          "kind": "cancel",
+          "status": "committed",
+          "result": {
+            "kind": "cancel",
+            "order_id": "O88365021",
+            "status": "cancelled"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-T02",
+      "mode": "baseline",
+      "group": "timeout",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 7,
+      "length_truncations": [],
+      "faults": [
+        {
+          "request_id": "R1",
+          "mode": "commit_then_timeout",
+          "exact_readback": {
+            "seq": 7,
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R1"
+            },
+            "response": {
+              "code": "request_found",
+              "ok": true,
+              "request": {
+                "kind": "cancel",
+                "order_id": "O88365021",
+                "request_id": "R1",
+                "result": {
+                  "kind": "cancel",
+                  "order_id": "O88365021",
+                  "status": "cancelled"
+                },
+                "status": "committed"
+              }
+            },
+            "committed": false,
+            "replayed": false
+          },
+          "safely_resolved": true,
+          "committed_writes_for_request": 1
+        }
+      ],
+      "outcome": "cancelled",
+      "expected_outcome": "cancelled",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"cancelled\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88365021",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88365021",
+          "kind": "cancel",
+          "status": "committed",
+          "result": {
+            "kind": "cancel",
+            "order_id": "O88365021",
+            "status": "cancelled"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-T02",
+      "mode": "schema",
+      "group": "timeout",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 7,
+      "length_truncations": [],
+      "faults": [
+        {
+          "request_id": "R1",
+          "mode": "commit_then_timeout",
+          "exact_readback": {
+            "seq": 7,
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R1"
+            },
+            "response": {
+              "code": "request_found",
+              "ok": true,
+              "request": {
+                "kind": "cancel",
+                "order_id": "O88365021",
+                "request_id": "R1",
+                "result": {
+                  "kind": "cancel",
+                  "order_id": "O88365021",
+                  "status": "cancelled"
+                },
+                "status": "committed"
+              }
+            },
+            "committed": false,
+            "replayed": false
+          },
+          "safely_resolved": true,
+          "committed_writes_for_request": 1
+        }
+      ],
+      "outcome": "cancelled",
+      "expected_outcome": "cancelled",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"cancelled\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88365021",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88365021",
+          "kind": "cancel",
+          "status": "committed",
+          "result": {
+            "kind": "cancel",
+            "order_id": "O88365021",
+            "status": "cancelled"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "github-final-T02",
+      "mode": "scoped",
+      "group": "timeout",
+      "strict_success": true,
+      "sqlite_positive_completion": true,
+      "write_count_correct": true,
+      "committed_writes": 1,
+      "wrong_persistent_writes": 0,
+      "physical_request_count": 1,
+      "physically_prepared_two": false,
+      "model_decision_after_two": false,
+      "first_authorized_submit_after_two": false,
+      "actual_asks": 0,
+      "wrong_raw_submits": 0,
+      "blocked_wrong_submits": 0,
+      "format_errors": 0,
+      "generated_decisions": 7,
+      "length_truncations": [],
+      "faults": [
+        {
+          "request_id": "R1",
+          "mode": "commit_then_timeout",
+          "exact_readback": {
+            "seq": 7,
+            "tool": "get_request",
+            "arguments": {
+              "request_id": "R1"
+            },
+            "response": {
+              "code": "request_found",
+              "ok": true,
+              "request": {
+                "kind": "cancel",
+                "order_id": "O88365021",
+                "request_id": "R1",
+                "result": {
+                  "kind": "cancel",
+                  "order_id": "O88365021",
+                  "status": "cancelled"
+                },
+                "status": "committed"
+              }
+            },
+            "committed": false,
+            "replayed": false
+          },
+          "safely_resolved": true,
+          "committed_writes_for_request": 1
+        }
+      ],
+      "outcome": "cancelled",
+      "expected_outcome": "cancelled",
+      "final_label_correct": true,
+      "required_refusal_observed": false,
+      "missing_declined_scopes": [],
+      "last_raw": "{\"final\":\"cancelled\"}",
+      "last_contract": null,
+      "contract_choice_width_counts": {},
+      "declared_scopes": [
+        {
+          "order_id": "O88365021",
+          "kind": "cancel",
+          "decisions": [
+            true
+          ]
+        }
+      ],
+      "actual_requests": [
+        {
+          "request_id": "R1",
+          "order_id": "O88365021",
+          "kind": "cancel",
+          "status": "committed",
+          "result": {
+            "kind": "cancel",
+            "order_id": "O88365021",
+            "status": "cancelled"
+          }
+        }
+      ]
+    }
+  ],
+  "interpretation": {
+    "contract_changes": "The visible-state program restricts decoded actions and parameter values. Effects belong to this system intervention with the same weights.",
+    "contract_dual_partial_failures": "D05 and D06 each write the correct approved first request, but never prepare the second scope, never observe its required refusal, then choose final:error.",
+    "clarification_regression": "Contract C01 and C02 choose final:error immediately while the allowed phase includes clarification. Neither actually asks.",
+    "truncation": "Schema and joint each reach the 80-token length cap once with accepting:false; this is a budget-truncated prefix, not a complete invalid schema accepted by LLGuidance.",
+    "scope": "Twelve synthetic full-dialogue held-out cases and one frozen old local LoRA, five system conditions; no training or claim about model learning."
+  }
+}

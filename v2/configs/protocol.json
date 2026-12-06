@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "prompt_mode": "few",
+  "prompt_sha256": "b817f0d46d61c856c5b17dad0cf1f5fb5696c37da6dad1c91d17abf49cdb23e1",
+  "scoring_version": 3,
+  "max_steps": 13,
+  "max_tokens": 80,
+  "decode": "greedy",
+  "model_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "adapter_sha256": "de479657d99d0577fdb87ac24fee6800a1ebc5010a1e0e1b8843dee2a2a3c77b",
+  "arms": ["base_raw", "base_schema", "lora_raw", "lora_schema"],
+  "bootstrap": {"draws": 4000, "seed": 20261116},
+  "primary_metric": "strict_success"
+}

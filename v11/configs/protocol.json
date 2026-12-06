@@ -1,0 +1,24 @@
+{
+  "protocol_version": "v11.1",
+  "model_arm": "qwen25_lora",
+  "max_tokens": 80,
+  "seed": 20261116,
+  "decode": "greedy",
+  "prompt_mode": "v3_system_plus_five_examples",
+  "guarded_prefix": true,
+  "max_prefix_plus_next_steps": 13,
+  "prediction_seconds": 12,
+  "model_load_seconds": 45,
+  "phase_seconds": {"dev": 150, "final": 240},
+  "bootstrap": {"seed": 20261116, "draws": 4000},
+  "arms": ["baseline", "v10", "v11"],
+  "planned_cases": {"dev": 8, "final": 24},
+  "end_to_end": {
+    "cases": 6,
+    "max_steps": 13,
+    "task_seconds": 35,
+    "wall_seconds": 180,
+    "start": "new initial user messages and fresh in-memory SQLite per arm",
+    "admission": "bounded local diagnostic from independently frozen cases, default path unchanged"
+  }
+}

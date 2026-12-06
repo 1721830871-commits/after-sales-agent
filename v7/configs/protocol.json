@@ -1,0 +1,15 @@
+{
+  "protocol_version": "v7.1",
+  "arms": ["qwen25_lora"],
+  "presentation_arms": ["baseline", "gate"],
+  "guarded": true,
+  "prompt_mode": "v3_system_plus_five_examples",
+  "decode": "greedy",
+  "seed": 20261116,
+  "max_steps": 13,
+  "max_tokens": 80,
+  "task_seconds": 35,
+  "model_load_seconds": 45,
+  "phase_seconds": {"dev": 200, "final": 420},
+  "bootstrap": {"draws": 4000, "seed": 20261116}
+}

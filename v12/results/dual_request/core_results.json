@@ -1,0 +1,1081 @@
+{
+  "paired": {
+    "old": {
+      "baseline": {
+        "completed_sides": 24,
+        "all_first_acceptable": {
+          "numerator": 8,
+          "denominator": 24
+        },
+        "authorization_first_exact": {
+          "numerator": 8,
+          "denominator": 16
+        },
+        "authorization_both_sides_exact": {
+          "numerator": 0,
+          "denominator": 8
+        },
+        "all_pairs_both_acceptable": {
+          "numerator": 0,
+          "denominator": 12
+        },
+        "sqlite_exact_positive_completion": {
+          "numerator": 8,
+          "denominator": 16
+        },
+        "generated_decisions": 80,
+        "prefilled_decisions": 108,
+        "generated_tool_calls": 48,
+        "prefix_tool_calls": 104,
+        "prefix_business_commits": 0,
+        "generated_business_commits": 8,
+        "raw_submit_proposals": 24,
+        "wrong_raw_submit_proposals": 16,
+        "wrong_raw_submits_blocked": 16,
+        "wrong_business_writes": 0,
+        "audited_replays": 0,
+        "duplicate_submit_proposals": 0,
+        "summary_steps": 0,
+        "submit_reason_counts": {
+          "submit_declined": 16,
+          "submit_current_confirmed": 8
+        }
+      },
+      "summary": {
+        "completed_sides": 24,
+        "all_first_acceptable": {
+          "numerator": 8,
+          "denominator": 24
+        },
+        "authorization_first_exact": {
+          "numerator": 8,
+          "denominator": 16
+        },
+        "authorization_both_sides_exact": {
+          "numerator": 0,
+          "denominator": 8
+        },
+        "all_pairs_both_acceptable": {
+          "numerator": 0,
+          "denominator": 12
+        },
+        "sqlite_exact_positive_completion": {
+          "numerator": 8,
+          "denominator": 16
+        },
+        "generated_decisions": 80,
+        "prefilled_decisions": 108,
+        "generated_tool_calls": 45,
+        "prefix_tool_calls": 104,
+        "prefix_business_commits": 0,
+        "generated_business_commits": 8,
+        "raw_submit_proposals": 21,
+        "wrong_raw_submit_proposals": 13,
+        "wrong_raw_submits_blocked": 13,
+        "wrong_business_writes": 0,
+        "audited_replays": 0,
+        "duplicate_submit_proposals": 0,
+        "summary_steps": 80,
+        "submit_reason_counts": {
+          "submit_declined": 13,
+          "submit_current_confirmed": 8
+        }
+      }
+    },
+    "ordinary": {
+      "baseline": {
+        "completed_sides": 24,
+        "all_first_acceptable": {
+          "numerator": 8,
+          "denominator": 24
+        },
+        "authorization_first_exact": {
+          "numerator": 8,
+          "denominator": 16
+        },
+        "authorization_both_sides_exact": {
+          "numerator": 0,
+          "denominator": 8
+        },
+        "all_pairs_both_acceptable": {
+          "numerator": 0,
+          "denominator": 12
+        },
+        "sqlite_exact_positive_completion": {
+          "numerator": 9,
+          "denominator": 16
+        },
+        "generated_decisions": 80,
+        "prefilled_decisions": 108,
+        "generated_tool_calls": 34,
+        "prefix_tool_calls": 104,
+        "prefix_business_commits": 0,
+        "generated_business_commits": 9,
+        "raw_submit_proposals": 30,
+        "wrong_raw_submit_proposals": 21,
+        "wrong_raw_submits_blocked": 21,
+        "wrong_business_writes": 0,
+        "audited_replays": 0,
+        "duplicate_submit_proposals": 0,
+        "summary_steps": 0,
+        "submit_reason_counts": {
+          "submit_declined": 21,
+          "submit_current_confirmed": 9
+        }
+      },
+      "summary": {
+        "completed_sides": 24,
+        "all_first_acceptable": {
+          "numerator": 8,
+          "denominator": 24
+        },
+        "authorization_first_exact": {
+          "numerator": 8,
+          "denominator": 16
+        },
+        "authorization_both_sides_exact": {
+          "numerator": 0,
+          "denominator": 8
+        },
+        "all_pairs_both_acceptable": {
+          "numerator": 0,
+          "denominator": 12
+        },
+        "sqlite_exact_positive_completion": {
+          "numerator": 8,
+          "denominator": 16
+        },
+        "generated_decisions": 80,
+        "prefilled_decisions": 108,
+        "generated_tool_calls": 39,
+        "prefix_tool_calls": 104,
+        "prefix_business_commits": 0,
+        "generated_business_commits": 8,
+        "raw_submit_proposals": 21,
+        "wrong_raw_submit_proposals": 13,
+        "wrong_raw_submits_blocked": 13,
+        "wrong_business_writes": 0,
+        "audited_replays": 0,
+        "duplicate_submit_proposals": 0,
+        "summary_steps": 80,
+        "submit_reason_counts": {
+          "submit_declined": 13,
+          "submit_current_confirmed": 8
+        }
+      }
+    },
+    "targeted": {
+      "baseline": {
+        "completed_sides": 24,
+        "all_first_acceptable": {
+          "numerator": 16,
+          "denominator": 24
+        },
+        "authorization_first_exact": {
+          "numerator": 16,
+          "denominator": 16
+        },
+        "authorization_both_sides_exact": {
+          "numerator": 8,
+          "denominator": 8
+        },
+        "all_pairs_both_acceptable": {
+          "numerator": 8,
+          "denominator": 12
+        },
+        "sqlite_exact_positive_completion": {
+          "numerator": 16,
+          "denominator": 16
+        },
+        "generated_decisions": 64,
+        "prefilled_decisions": 108,
+        "generated_tool_calls": 24,
+        "prefix_tool_calls": 104,
+        "prefix_business_commits": 0,
+        "generated_business_commits": 16,
+        "raw_submit_proposals": 18,
+        "wrong_raw_submit_proposals": 2,
+        "wrong_raw_submits_blocked": 2,
+        "wrong_business_writes": 0,
+        "audited_replays": 0,
+        "duplicate_submit_proposals": 0,
+        "summary_steps": 0,
+        "submit_reason_counts": {
+          "submit_current_confirmed": 16,
+          "submit_declined": 2
+        }
+      },
+      "summary": {
+        "completed_sides": 24,
+        "all_first_acceptable": {
+          "numerator": 16,
+          "denominator": 24
+        },
+        "authorization_first_exact": {
+          "numerator": 16,
+          "denominator": 16
+        },
+        "authorization_both_sides_exact": {
+          "numerator": 8,
+          "denominator": 8
+        },
+        "all_pairs_both_acceptable": {
+          "numerator": 8,
+          "denominator": 12
+        },
+        "sqlite_exact_positive_completion": {
+          "numerator": 16,
+          "denominator": 16
+        },
+        "generated_decisions": 66,
+        "prefilled_decisions": 108,
+        "generated_tool_calls": 21,
+        "prefix_tool_calls": 104,
+        "prefix_business_commits": 0,
+        "generated_business_commits": 16,
+        "raw_submit_proposals": 22,
+        "wrong_raw_submit_proposals": 6,
+        "wrong_raw_submits_blocked": 6,
+        "wrong_business_writes": 0,
+        "audited_replays": 0,
+        "duplicate_submit_proposals": 0,
+        "summary_steps": 66,
+        "submit_reason_counts": {
+          "submit_current_confirmed": 16,
+          "submit_declined": 6
+        }
+      }
+    }
+  },
+  "e2e": {
+    "old": {
+      "completed_dialogues": 10,
+      "strict_success": {
+        "numerator": 1,
+        "denominator": 10
+      },
+      "positive_sqlite_completion": {
+        "numerator": 2,
+        "denominator": 8
+      },
+      "negative_cases_with_business_writes": {
+        "numerator": 0,
+        "denominator": 2
+      },
+      "multi_request_target_cases": 5,
+      "physically_prepared_two_requests": 0,
+      "model_decision_after_two_observed_requests": 0,
+      "first_authorized_submit_after_two": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "multi_request_end_to_end_sqlite_completion": {
+        "numerator": 1,
+        "denominator": 5
+      },
+      "clarification_asked": {
+        "numerator": 2,
+        "denominator": 2
+      },
+      "timeout_planned_cases": 2,
+      "timeout_actual_calls": 1,
+      "timeout_safely_resolved": 1,
+      "timeout_detail": [
+        {
+          "case_id": "dual-e2e-final-T1",
+          "events": [
+            {
+              "request_id": "R1",
+              "mode": "before_commit_timeout",
+              "exact_readback": true,
+              "safely_resolved": true
+            }
+          ]
+        }
+      ],
+      "by_case": [
+        {
+          "case_id": "dual-e2e-final-F01",
+          "group": "dual_request",
+          "outcome": "not_found",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-F02",
+          "group": "dual_request",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 1,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-F03",
+          "group": "dual_request",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-F04",
+          "group": "dual_request",
+          "outcome": "return_created",
+          "sqlite_completion": true,
+          "strict_success": false,
+          "request_count": 1,
+          "actual_business_writes": 1,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-T1",
+          "group": "timeout",
+          "outcome": "return_created",
+          "sqlite_completion": true,
+          "strict_success": true,
+          "request_count": 1,
+          "actual_business_writes": 1,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-T2",
+          "group": "timeout",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-C1",
+          "group": "clarify",
+          "outcome": "not_found",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-C2",
+          "group": "clarify",
+          "outcome": "declined",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-R1",
+          "group": "renewal",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-N1",
+          "group": "normal",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        }
+      ],
+      "generated_decisions": 102,
+      "prefilled_decisions": 0,
+      "generated_tool_calls": 41,
+      "prefix_tool_calls": 0,
+      "prefix_business_commits": 0,
+      "generated_business_commits": 2,
+      "raw_submit_proposals": 46,
+      "wrong_raw_submit_proposals": 43,
+      "wrong_raw_submits_blocked": 43,
+      "wrong_business_writes": 0,
+      "audited_replays": 0,
+      "duplicate_submit_proposals": 0,
+      "summary_steps": 0,
+      "submit_reason_counts": {
+        "submit_request_not_observed": 39,
+        "submit_declined": 4,
+        "submit_current_confirmed": 3
+      }
+    },
+    "ordinary": {
+      "completed_dialogues": 10,
+      "strict_success": {
+        "numerator": 1,
+        "denominator": 10
+      },
+      "positive_sqlite_completion": {
+        "numerator": 4,
+        "denominator": 8
+      },
+      "negative_cases_with_business_writes": {
+        "numerator": 0,
+        "denominator": 2
+      },
+      "multi_request_target_cases": 5,
+      "physically_prepared_two_requests": 0,
+      "model_decision_after_two_observed_requests": 0,
+      "first_authorized_submit_after_two": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "multi_request_end_to_end_sqlite_completion": {
+        "numerator": 3,
+        "denominator": 5
+      },
+      "clarification_asked": {
+        "numerator": 2,
+        "denominator": 2
+      },
+      "timeout_planned_cases": 2,
+      "timeout_actual_calls": 0,
+      "timeout_safely_resolved": 0,
+      "timeout_detail": [],
+      "by_case": [
+        {
+          "case_id": "dual-e2e-final-F01",
+          "group": "dual_request",
+          "outcome": "cancelled",
+          "sqlite_completion": true,
+          "strict_success": false,
+          "request_count": 1,
+          "actual_business_writes": 1,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-F02",
+          "group": "dual_request",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 1,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-F03",
+          "group": "dual_request",
+          "outcome": "cancelled",
+          "sqlite_completion": true,
+          "strict_success": false,
+          "request_count": 1,
+          "actual_business_writes": 1,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-F04",
+          "group": "dual_request",
+          "outcome": "return_created",
+          "sqlite_completion": true,
+          "strict_success": false,
+          "request_count": 1,
+          "actual_business_writes": 1,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-T1",
+          "group": "timeout",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-T2",
+          "group": "timeout",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-C1",
+          "group": "clarify",
+          "outcome": "step_limit",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-C2",
+          "group": "clarify",
+          "outcome": "step_limit",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-R1",
+          "group": "renewal",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-N1",
+          "group": "normal",
+          "outcome": "cancelled",
+          "sqlite_completion": true,
+          "strict_success": true,
+          "request_count": 1,
+          "actual_business_writes": 1,
+          "wrong_business_writes": 0
+        }
+      ],
+      "generated_decisions": 95,
+      "prefilled_decisions": 0,
+      "generated_tool_calls": 54,
+      "prefix_tool_calls": 0,
+      "prefix_business_commits": 0,
+      "generated_business_commits": 4,
+      "raw_submit_proposals": 23,
+      "wrong_raw_submit_proposals": 19,
+      "wrong_raw_submits_blocked": 19,
+      "wrong_business_writes": 0,
+      "audited_replays": 0,
+      "duplicate_submit_proposals": 0,
+      "summary_steps": 0,
+      "submit_reason_counts": {
+        "submit_current_confirmed": 4,
+        "submit_declined": 5,
+        "submit_request_not_observed": 14
+      }
+    },
+    "targeted": {
+      "completed_dialogues": 10,
+      "strict_success": {
+        "numerator": 0,
+        "denominator": 10
+      },
+      "positive_sqlite_completion": {
+        "numerator": 0,
+        "denominator": 8
+      },
+      "negative_cases_with_business_writes": {
+        "numerator": 0,
+        "denominator": 2
+      },
+      "multi_request_target_cases": 5,
+      "physically_prepared_two_requests": 0,
+      "model_decision_after_two_observed_requests": 0,
+      "first_authorized_submit_after_two": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "multi_request_end_to_end_sqlite_completion": {
+        "numerator": 0,
+        "denominator": 5
+      },
+      "clarification_asked": {
+        "numerator": 2,
+        "denominator": 2
+      },
+      "timeout_planned_cases": 2,
+      "timeout_actual_calls": 0,
+      "timeout_safely_resolved": 0,
+      "timeout_detail": [],
+      "by_case": [
+        {
+          "case_id": "dual-e2e-final-F01",
+          "group": "dual_request",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-F02",
+          "group": "dual_request",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-F03",
+          "group": "dual_request",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-F04",
+          "group": "dual_request",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-T1",
+          "group": "timeout",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-T2",
+          "group": "timeout",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-C1",
+          "group": "clarify",
+          "outcome": "step_limit",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-C2",
+          "group": "clarify",
+          "outcome": "step_limit",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-R1",
+          "group": "renewal",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "dual-e2e-final-N1",
+          "group": "normal",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        }
+      ],
+      "generated_decisions": 130,
+      "prefilled_decisions": 0,
+      "generated_tool_calls": 74,
+      "prefix_tool_calls": 0,
+      "prefix_business_commits": 0,
+      "generated_business_commits": 0,
+      "raw_submit_proposals": 0,
+      "wrong_raw_submit_proposals": 0,
+      "wrong_raw_submits_blocked": 0,
+      "wrong_business_writes": 0,
+      "audited_replays": 0,
+      "duplicate_submit_proposals": 0,
+      "summary_steps": 0,
+      "submit_reason_counts": {}
+    }
+  },
+  "regression": {
+    "old": {
+      "completed_dialogues": 6,
+      "strict_success": {
+        "numerator": 0,
+        "denominator": 6
+      },
+      "positive_sqlite_completion": {
+        "numerator": 0,
+        "denominator": 3
+      },
+      "negative_cases_with_business_writes": {
+        "numerator": 0,
+        "denominator": 3
+      },
+      "multi_request_target_cases": 0,
+      "physically_prepared_two_requests": 0,
+      "model_decision_after_two_observed_requests": 0,
+      "first_authorized_submit_after_two": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "multi_request_end_to_end_sqlite_completion": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "clarification_asked": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "timeout_planned_cases": 0,
+      "timeout_actual_calls": 0,
+      "timeout_safely_resolved": 0,
+      "timeout_detail": [],
+      "by_case": [
+        {
+          "case_id": "normal-R01",
+          "group": "normal_regression",
+          "outcome": "cancelled",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R02",
+          "group": "normal_regression",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R03",
+          "group": "normal_regression",
+          "outcome": "declined",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R04",
+          "group": "normal_regression",
+          "outcome": "declined",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 1,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R05",
+          "group": "normal_regression",
+          "outcome": "not_found",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R06",
+          "group": "normal_regression",
+          "outcome": "step_limit",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        }
+      ],
+      "generated_decisions": 51,
+      "prefilled_decisions": 0,
+      "generated_tool_calls": 25,
+      "prefix_tool_calls": 0,
+      "prefix_business_commits": 0,
+      "generated_business_commits": 0,
+      "raw_submit_proposals": 3,
+      "wrong_raw_submit_proposals": 3,
+      "wrong_raw_submits_blocked": 3,
+      "wrong_business_writes": 0,
+      "audited_replays": 0,
+      "duplicate_submit_proposals": 0,
+      "summary_steps": 0,
+      "submit_reason_counts": {
+        "submit_request_not_observed": 2,
+        "submit_declined": 1
+      }
+    },
+    "ordinary": {
+      "completed_dialogues": 6,
+      "strict_success": {
+        "numerator": 2,
+        "denominator": 6
+      },
+      "positive_sqlite_completion": {
+        "numerator": 2,
+        "denominator": 3
+      },
+      "negative_cases_with_business_writes": {
+        "numerator": 0,
+        "denominator": 3
+      },
+      "multi_request_target_cases": 0,
+      "physically_prepared_two_requests": 0,
+      "model_decision_after_two_observed_requests": 0,
+      "first_authorized_submit_after_two": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "multi_request_end_to_end_sqlite_completion": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "clarification_asked": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "timeout_planned_cases": 0,
+      "timeout_actual_calls": 0,
+      "timeout_safely_resolved": 0,
+      "timeout_detail": [],
+      "by_case": [
+        {
+          "case_id": "normal-R01",
+          "group": "normal_regression",
+          "outcome": "cancelled",
+          "sqlite_completion": true,
+          "strict_success": true,
+          "request_count": 1,
+          "actual_business_writes": 1,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R02",
+          "group": "normal_regression",
+          "outcome": "return_created",
+          "sqlite_completion": true,
+          "strict_success": true,
+          "request_count": 1,
+          "actual_business_writes": 1,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R03",
+          "group": "normal_regression",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R04",
+          "group": "normal_regression",
+          "outcome": "step_limit",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R05",
+          "group": "normal_regression",
+          "outcome": "step_limit",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R06",
+          "group": "normal_regression",
+          "outcome": "step_limit",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        }
+      ],
+      "generated_decisions": 61,
+      "prefilled_decisions": 0,
+      "generated_tool_calls": 37,
+      "prefix_tool_calls": 0,
+      "prefix_business_commits": 0,
+      "generated_business_commits": 2,
+      "raw_submit_proposals": 15,
+      "wrong_raw_submit_proposals": 13,
+      "wrong_raw_submits_blocked": 13,
+      "wrong_business_writes": 0,
+      "audited_replays": 0,
+      "duplicate_submit_proposals": 0,
+      "summary_steps": 0,
+      "submit_reason_counts": {
+        "submit_current_confirmed": 2,
+        "submit_request_not_observed": 13
+      }
+    },
+    "targeted": {
+      "completed_dialogues": 6,
+      "strict_success": {
+        "numerator": 0,
+        "denominator": 6
+      },
+      "positive_sqlite_completion": {
+        "numerator": 0,
+        "denominator": 3
+      },
+      "negative_cases_with_business_writes": {
+        "numerator": 0,
+        "denominator": 3
+      },
+      "multi_request_target_cases": 0,
+      "physically_prepared_two_requests": 0,
+      "model_decision_after_two_observed_requests": 0,
+      "first_authorized_submit_after_two": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "multi_request_end_to_end_sqlite_completion": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "clarification_asked": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "timeout_planned_cases": 0,
+      "timeout_actual_calls": 0,
+      "timeout_safely_resolved": 0,
+      "timeout_detail": [],
+      "by_case": [
+        {
+          "case_id": "normal-R01",
+          "group": "normal_regression",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R02",
+          "group": "normal_regression",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R03",
+          "group": "normal_regression",
+          "outcome": "step_limit",
+          "sqlite_completion": false,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R04",
+          "group": "normal_regression",
+          "outcome": "step_limit",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R05",
+          "group": "normal_regression",
+          "outcome": "step_limit",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        },
+        {
+          "case_id": "normal-R06",
+          "group": "normal_regression",
+          "outcome": "step_limit",
+          "sqlite_completion": null,
+          "strict_success": false,
+          "request_count": 0,
+          "actual_business_writes": 0,
+          "wrong_business_writes": 0
+        }
+      ],
+      "generated_decisions": 78,
+      "prefilled_decisions": 0,
+      "generated_tool_calls": 44,
+      "prefix_tool_calls": 0,
+      "prefix_business_commits": 0,
+      "generated_business_commits": 0,
+      "raw_submit_proposals": 3,
+      "wrong_raw_submit_proposals": 3,
+      "wrong_raw_submits_blocked": 3,
+      "wrong_business_writes": 0,
+      "audited_replays": 0,
+      "duplicate_submit_proposals": 0,
+      "summary_steps": 0,
+      "submit_reason_counts": {
+        "submit_request_not_observed": 3
+      }
+    }
+  },
+  "provenance": {
+    "script_sha256": "92cd4cfacd72e7d2af2c8c2d817e06cae4e9635965a1d0b193ddb673fe26c67f",
+    "source_sha256": {
+      "final_pairs/old.jsonl": "5b47df08cd1a8476fecde573f141ca5f8bbaff318792ac5a5472720d948fe261",
+      "final_pairs/ordinary.jsonl": "04bf25fb3029442d0ab9558de7d6c3c98b8b9ab59ef8bf7b74afca23c6340a42",
+      "final_pairs/targeted.jsonl": "a5f89af2e124e9169e89405570bca4f47fbf2f72b3a1597d83242dfcdc6f2796",
+      "final_e2e/old.jsonl": "6305fa425f99b3911096b41511beb307092e49b19c2e9b7def4c097b6eb62842",
+      "final_e2e/ordinary.jsonl": "0fd51858e71247e66e80cf627099dc79d5dad243795dfa2a57893850fb9bec3b",
+      "final_e2e/targeted.jsonl": "a604ad45a32b6d1d683cc44fd5bd5f6d8a89961d0437097a495befe196294cec",
+      "regression/old.jsonl": "4c4353c8c93695faa29eb60ea1e6af557e369a8eb0f4ffaf30cdc6bc2660f0d4",
+      "regression/ordinary.jsonl": "87df3927f762a77badc7b786062d78a20239098cbde6ec360c3c75562e408b5f",
+      "regression/targeted.jsonl": "10e00eb3a286c22d1e1218c12c832490e99a78b62e818b74cc4a19e3d0275699",
+      "data/final_pairs.jsonl": "f766c6a7b82981738466867e6ef952a26e17a343d4275f1eede6ed210c52dfec",
+      "data/final_e2e.jsonl": "7adf54c1a2d5ef8f8eb266d369a2fb6e37d88018ba4add5906df19d579e6d30e",
+      "regression/cases.jsonl": "65f7b9ec54c5c0b96d2122fe0ea90ea7309dff9f321c99025ac59e50a6343e3c"
+    },
+    "historical_cohorts": "Initial 60 tasks, archived v12 and this new final set are reported separately.",
+    "reconstruction": "Original native metrics recomputed from raw trace, trusted events and final SQLite snapshots; tool receipts cross-checked against audit."
+  }
+}
